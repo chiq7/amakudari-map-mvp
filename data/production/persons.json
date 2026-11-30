@@ -13909,5 +13909,24 @@
     "sources": [
       "cabinet-office-r06-3-1-20250926"
     ]
+  },
+  {
+    "person_slug": "person-415f1e9d229618a7",
+    "name": "栗田 照久",
+    "fromMinistry": "金融庁",
+    "previousPosition": "金融庁長官",
+    "corporationSlug": "corporation-fd6f7bd2c98ce254",
+    "corporationName": "TMI総合法律事務所",
+    "newPosition": "顧問",
+    "retirementDate": "2024-07-05",
+    "reemploymentDate": "2024-12-01",
+    "waitingDays": 149,
+    "tags": [
+      "金融庁",
+      "再就職情報"
+    ],
+    "sources": [
+      "cabinet-office-r06-3-1-20250926"
+    ]
   }
 ]
