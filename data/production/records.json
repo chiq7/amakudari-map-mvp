@@ -14206,5 +14206,21 @@
     "waitingDays": 149,
     "sourceId": "cabinet-office-r06-3-1-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "bd1a44acd3900df759dfe348aff6d494862bd3700649944e93551f1970bb787f",
+    "dedupeKey": "a4e6f9ea519a9e0e2377d6f1b3add234c3856a4c99cf29cb9405c3900379cd53",
+    "personSlug": "person-415f1e9d229618a7",
+    "name": "栗田 照久",
+    "fromMinistry": "金融庁",
+    "previousPosition": "金融庁長官",
+    "corporationSlug": "corporation-5972dfdf04e5dd7c",
+    "corporationName": "自営業",
+    "newPosition": "-",
+    "retirementDate": "2024-07-05",
+    "reemploymentDate": "2025-01-01",
+    "waitingDays": 180,
+    "sourceId": "cabinet-office-r06-3-1-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]

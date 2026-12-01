@@ -28596,12 +28596,12 @@
       "count": 5
     },
     "counts": {
-      "publicRecords": 6,
+      "publicRecords": 7,
       "nextDay": 2,
       "within30Days": 2
     },
     "waitingDays": {
-      "average": 113
+      "average": 123
     },
     "relatedPersons": [
       "person-33dc4d7679a508ac",
@@ -28609,7 +28609,8 @@
       "person-bcc7c83a43067651",
       "person-344db8db9d4be655",
       "person-9a7ac10ed6147a6c",
-      "person-65ef021872ea0754"
+      "person-65ef021872ea0754",
+      "person-415f1e9d229618a7"
     ],
     "sources": [
       "cabinet-office-r06-3-1-20250926"
