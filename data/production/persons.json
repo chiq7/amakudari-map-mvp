@@ -13928,5 +13928,24 @@
     "sources": [
       "cabinet-office-r06-3-1-20250926"
     ]
+  },
+  {
+    "person_slug": "person-6a7829932a605049",
+    "name": "田邊 亮二",
+    "fromMinistry": "金融庁",
+    "previousPosition": "金融庁総合政策局リスク分析総括課主任統括検査官",
+    "corporationSlug": "corporation-7ae91a0f068e98b5",
+    "corporationName": "株式会社肥後銀行",
+    "newPosition": "理事",
+    "retirementDate": "2024-07-12",
+    "reemploymentDate": "2024-10-01",
+    "waitingDays": 81,
+    "tags": [
+      "金融庁",
+      "再就職情報"
+    ],
+    "sources": [
+      "cabinet-office-r06-3-1-20250926"
+    ]
   }
 ]

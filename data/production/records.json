@@ -14222,5 +14222,21 @@
     "waitingDays": 180,
     "sourceId": "cabinet-office-r06-3-1-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "c110bddb326dec84d6ef9f69943a24fb79405f1baa4f2c6303b55b128cdcdc9f",
+    "dedupeKey": "0059c5f79b62e2e0057001771dd44ced1bde63d48fba7fac531ef01a85ffd555",
+    "personSlug": "person-6a7829932a605049",
+    "name": "田邊 亮二",
+    "fromMinistry": "金融庁",
+    "previousPosition": "金融庁総合政策局リスク分析総括課主任統括検査官",
+    "corporationSlug": "corporation-7ae91a0f068e98b5",
+    "corporationName": "株式会社肥後銀行",
+    "newPosition": "理事",
+    "retirementDate": "2024-07-12",
+    "reemploymentDate": "2024-10-01",
+    "waitingDays": 81,
+    "sourceId": "cabinet-office-r06-3-1-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]
