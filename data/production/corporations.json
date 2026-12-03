@@ -43498,6 +43498,31 @@
     "topics": []
   },
   {
+    "slug": "corporation-82ae159da6ee951b",
+    "name": "全国信用協同組合連合会",
+    "type": "未分類",
+    "prefecture": "不明",
+    "ministry": {
+      "name": "金融庁",
+      "count": 1
+    },
+    "counts": {
+      "publicRecords": 1,
+      "nextDay": 0,
+      "within30Days": 0
+    },
+    "waitingDays": {
+      "average": 62
+    },
+    "relatedPersons": [
+      "person-908ff03263f9e0a9"
+    ],
+    "sources": [
+      "cabinet-office-r06-3-1-20250926"
+    ],
+    "topics": []
+  },
+  {
     "slug": "corporation-luup",
     "name": "株式会社Luup",
     "aliases": [

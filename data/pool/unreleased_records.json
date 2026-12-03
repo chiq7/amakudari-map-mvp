@@ -5,7 +5,7 @@
   "inputCount": 1366,
   "productionDuplicateCount": 176,
   "poolDuplicateCount": 0,
-  "remainingCount": 474,
+  "remainingCount": 473,
   "sources": [
     {
       "id": "cabinet-office-106-25-1-r05-files4",
@@ -49,35 +49,6 @@
     }
   ],
   "records": [
-    {
-      "rawId": "ca441abfb7c9aac72ac912e76f960ce629fc0ad3e71e2d88b67acdc9c603d919",
-      "dedupeKey": "6ca59dd907c065b20656de7dd9ea31ddfd6db821b164d144d6b89947098962c2",
-      "personName": "町井 智",
-      "originMinistry": "金融庁",
-      "titleAtRetirement": "金融庁監督局銀行第二課地域銀行モニタリング室金融証券検査官（金融庁監督局銀行第二課地域銀行モニタリング室主任統括検査官）",
-      "retirementDate": "2024-07-31",
-      "reemploymentDate": "2024-10-01",
-      "waitingDays": 62,
-      "corporationName": "全国信用協同組合連合会",
-      "corporationType": "",
-      "newPosition": "嘱託エキスパート職（監査士）",
-      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・離職後の事後届出",
-      "sourceName": "国家公務員の再就職状況（令和6年度分）・離職後の事後届出",
-      "sourceId": "cabinet-office-r06-3-1-20250926",
-      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
-      "publishedDate": "2025-09-26",
-      "flags": {
-        "nextDay": false,
-        "within30Days": false
-      },
-      "status": "draft",
-      "approved": false,
-      "notes": [
-        "Origin ministry was inferred from the retirement title.",
-        "Corporation type source column was not found and could not be inferred."
-      ],
-      "fromMinistry": "金融庁"
-    },
     {
       "rawId": "f575e3b8d32aab5ec3eb757a0ef2b324271793b431abe04c9538db0c11e397a1",
       "dedupeKey": "e83be24600757cf93968463784db414177b9638bc354ff8281359fa462f09f61",
