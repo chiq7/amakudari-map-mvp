@@ -14254,5 +14254,21 @@
     "waitingDays": 62,
     "sourceId": "cabinet-office-r06-3-1-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "f575e3b8d32aab5ec3eb757a0ef2b324271793b431abe04c9538db0c11e397a1",
+    "dedupeKey": "e83be24600757cf93968463784db414177b9638bc354ff8281359fa462f09f61",
+    "personSlug": "person-bce09c3f0dfa14c0",
+    "name": "増田 泰伸",
+    "fromMinistry": "金融庁",
+    "previousPosition": "金融庁総合政策局リスク分析総括課専門検査官 兼 監督局銀行第二課課付 兼 監督局総務課課付 兼 監督局銀行第一課課付",
+    "corporationSlug": "corporation-4351c0748285e638",
+    "corporationName": "日本住宅ローン株式会社",
+    "newPosition": "契約社員",
+    "retirementDate": "2024-12-31",
+    "reemploymentDate": "2025-02-03",
+    "waitingDays": 34,
+    "sourceId": "cabinet-office-r06-3-1-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]
