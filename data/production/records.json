@@ -14270,5 +14270,21 @@
     "waitingDays": 34,
     "sourceId": "cabinet-office-r06-3-1-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "33e5d09640d6194a4066bb616349d66084d77f7b66e1c7ad7fcf1c5010ffa159",
+    "dedupeKey": "3ecf83da91613f8a3a5415de05b9cbcd71f2a205baabceeddd85b83024fba800",
+    "personSlug": "person-bd86ed08659ff6c5",
+    "name": "伊藤 明子",
+    "fromMinistry": "消費者庁",
+    "previousPosition": "消費者庁長官",
+    "corporationSlug": "corporation-0daa62abea6ddd1b",
+    "corporationName": "株式会社WECARS",
+    "newPosition": "取締役",
+    "retirementDate": "2022-07-01",
+    "reemploymentDate": "2024-05-01",
+    "waitingDays": 670,
+    "sourceId": "cabinet-office-r06-3-1-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]

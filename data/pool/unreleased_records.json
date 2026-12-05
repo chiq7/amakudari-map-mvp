@@ -5,7 +5,7 @@
   "inputCount": 1366,
   "productionDuplicateCount": 176,
   "poolDuplicateCount": 0,
-  "remainingCount": 472,
+  "remainingCount": 471,
   "sources": [
     {
       "id": "cabinet-office-106-25-1-r05-files4",
@@ -49,35 +49,6 @@
     }
   ],
   "records": [
-    {
-      "rawId": "33e5d09640d6194a4066bb616349d66084d77f7b66e1c7ad7fcf1c5010ffa159",
-      "dedupeKey": "3ecf83da91613f8a3a5415de05b9cbcd71f2a205baabceeddd85b83024fba800",
-      "personName": "伊藤 明子",
-      "originMinistry": "消費者庁",
-      "titleAtRetirement": "消費者庁長官",
-      "retirementDate": "2022-07-01",
-      "reemploymentDate": "2024-05-01",
-      "waitingDays": 670,
-      "corporationName": "株式会社WECARS",
-      "corporationType": "営利法人",
-      "newPosition": "取締役",
-      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・離職後の事後届出",
-      "sourceName": "国家公務員の再就職状況（令和6年度分）・離職後の事後届出",
-      "sourceId": "cabinet-office-r06-3-1-20250926",
-      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
-      "publishedDate": "2025-09-26",
-      "flags": {
-        "nextDay": false,
-        "within30Days": false
-      },
-      "status": "draft",
-      "approved": false,
-      "notes": [
-        "Origin ministry was inferred from the retirement title.",
-        "Corporation type was inferred from the corporation name."
-      ],
-      "fromMinistry": "消費者庁"
-    },
     {
       "rawId": "db505157f8b593a76d35de3d1b44e3e927921275990d0cab160c147123b85622",
       "dedupeKey": "9e4531ad3b371070723428e06cde15588bce01817a391ff5d90c6c97a9f75c52",
