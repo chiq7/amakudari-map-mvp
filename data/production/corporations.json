@@ -34306,15 +34306,16 @@
       "count": 1
     },
     "counts": {
-      "publicRecords": 1,
+      "publicRecords": 2,
       "nextDay": 0,
       "within30Days": 0
     },
     "waitingDays": {
-      "average": 92
+      "average": 106
     },
     "relatedPersons": [
-      "person-9be27e901fd83c23"
+      "person-9be27e901fd83c23",
+      "person-4ef9bb28e1c18fc8"
     ],
     "sources": [
       "cabinet-office-r06-3-1-20250926",

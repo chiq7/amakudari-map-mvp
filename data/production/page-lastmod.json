@@ -4,15 +4,15 @@
     "/ministries/meti": "2026-11-05",
     "/data-policy": "2026-07-28T18:25:27+09:00",
     "/retirement-estimator": "2026-08-03T17:00:00+09:00",
-    "/": "2026-12-06T02:12:19.309Z",
-    "/rankings": "2026-12-06T02:12:19.309Z",
-    "/corporations": "2026-12-06T02:12:19.309Z",
+    "/": "2026-12-07T02:23:46.082Z",
+    "/rankings": "2026-12-07T02:23:46.082Z",
+    "/corporations": "2026-12-07T02:23:46.082Z",
     "/ministries/npa": "2026-08-20T18:36:03+09:00",
     "/ministries/mic": "2026-08-20T18:36:03+09:00",
     "/persons/person-976d95e664e0913e": "2026-10-30T00:43:07.837Z",
     "/persons/person-52ff2a4059e36a01": "2026-08-20T18:36:03+09:00",
-    "/persons": "2026-12-06T02:12:19.309Z",
-    "/organizations": "2026-12-06T02:12:19.309Z",
+    "/persons": "2026-12-07T02:23:46.082Z",
+    "/organizations": "2026-12-07T02:23:46.082Z",
     "/persons/person-b14a2349e05a9a96": "2026-07-28T22:11:43.541Z",
     "/corporations/corporation-422fcd4b721a97db": "2026-08-03T22:13:08.607Z",
     "/corporations/corporation-83ba7ab290ca473c": "2026-08-03T22:13:08.607Z",
@@ -1127,7 +1127,7 @@
     "/corporations/corporation-cbe7ca0e678714d7": "2026-11-26T14:51:12.470Z",
     "/corporations/corporation-973399d9f9f3e653": "2026-11-26T14:51:12.470Z",
     "/corporations/corporation-7126abbc92d1c821": "2026-11-26T14:51:12.470Z",
-    "/corporations/corporation-3fffe6eeee3b466b": "2026-11-26T14:51:12.470Z",
+    "/corporations/corporation-3fffe6eeee3b466b": "2026-12-07T02:23:46.082Z",
     "/corporations/corporation-825e878aab959b0c": "2026-11-26T14:51:12.470Z",
     "/corporations/corporation-db76c956253cf1d4": "2026-11-26T14:51:12.470Z",
     "/corporations/corporation-8f79de2fa329cbd9": "2026-11-26T14:51:12.470Z",
@@ -1355,6 +1355,7 @@
     "/persons/person-bd86ed08659ff6c5": "2026-12-05T02:50:54.379Z",
     "/corporations/corporation-0daa62abea6ddd1b": "2026-12-05T02:50:54.379Z",
     "/persons/person-d55ce93e2631a120": "2026-12-06T02:12:19.309Z",
-    "/corporations/corporation-0e644a7431bd85d7": "2026-12-06T02:12:19.309Z"
+    "/corporations/corporation-0e644a7431bd85d7": "2026-12-06T02:12:19.309Z",
+    "/persons/person-4ef9bb28e1c18fc8": "2026-12-07T02:23:46.082Z"
   }
 }
