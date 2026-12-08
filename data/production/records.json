@@ -14318,5 +14318,21 @@
     "waitingDays": 119,
     "sourceId": "cabinet-office-r06-3-1-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "26b384301cf15c7d84852bbb01b3e92f05bc3e543b87c6b3cfd43b1550e63f97",
+    "dedupeKey": "ae8740e6e07bc99836d5e8d7bc944bfea71b7e8e5e3b9b4d6a8e834ed81f69b6",
+    "personSlug": "person-a95a1fd86017cd51",
+    "name": "佐々木 祐二",
+    "fromMinistry": "総務省",
+    "previousPosition": "総務省総務審議官",
+    "corporationSlug": "corporation-30be630ae1881848",
+    "corporationName": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "newPosition": "常務執行役員",
+    "retirementDate": "2022-06-28",
+    "reemploymentDate": "2024-06-13",
+    "waitingDays": 716,
+    "sourceId": "cabinet-office-r06-3-1-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]

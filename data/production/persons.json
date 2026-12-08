@@ -14042,5 +14042,24 @@
     "sources": [
       "cabinet-office-r06-3-1-20250926"
     ]
+  },
+  {
+    "person_slug": "person-a95a1fd86017cd51",
+    "name": "佐々木 祐二",
+    "fromMinistry": "総務省",
+    "previousPosition": "総務省総務審議官",
+    "corporationSlug": "corporation-30be630ae1881848",
+    "corporationName": "エヌ・ティ・ティ・コミュニケーションズ株式会社",
+    "newPosition": "常務執行役員",
+    "retirementDate": "2022-06-28",
+    "reemploymentDate": "2024-06-13",
+    "waitingDays": 716,
+    "tags": [
+      "総務省",
+      "再就職情報"
+    ],
+    "sources": [
+      "cabinet-office-r06-3-1-20250926"
+    ]
   }
 ]
