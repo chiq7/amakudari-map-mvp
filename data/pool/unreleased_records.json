@@ -5,7 +5,7 @@
   "inputCount": 1366,
   "productionDuplicateCount": 176,
   "poolDuplicateCount": 0,
-  "remainingCount": 468,
+  "remainingCount": 467,
   "sources": [
     {
       "id": "cabinet-office-106-25-1-r05-files4",
@@ -49,35 +49,6 @@
     }
   ],
   "records": [
-    {
-      "rawId": "3873261c7813b6cdfffd9b27738ab8b775e8e7e380d88915825276dc640a612a",
-      "dedupeKey": "a7b3ebae58c3d80f75697f6ddb32fa01a461bb2f36ef68fa83b24a2b270c5b51",
-      "personName": "吉開 正治郎",
-      "originMinistry": "総務省",
-      "titleAtRetirement": "総務省政策統括官（統計制度担当）、（恩給担当）",
-      "retirementDate": "2022-08-19",
-      "reemploymentDate": "2024-04-01",
-      "waitingDays": 591,
-      "corporationName": "総務省",
-      "corporationType": "",
-      "newPosition": "行政不服審査会委員",
-      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・離職後の事後届出",
-      "sourceName": "国家公務員の再就職状況（令和6年度分）・離職後の事後届出",
-      "sourceId": "cabinet-office-r06-3-1-20250926",
-      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
-      "publishedDate": "2025-09-26",
-      "flags": {
-        "nextDay": false,
-        "within30Days": false
-      },
-      "status": "draft",
-      "approved": false,
-      "notes": [
-        "Origin ministry was inferred from the retirement title.",
-        "Corporation type source column was not found and could not be inferred."
-      ],
-      "fromMinistry": "総務省"
-    },
     {
       "rawId": "1a46888c1eeb0bc33a9fa06efb0428a26195678c6f0fa3722df0f029d3f510dc",
       "dedupeKey": "70c1aeb94592a4ecf8d82b8af1f160e12265db0e96996afb0c918076e680ded3",
