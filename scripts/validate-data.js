@@ -1,6 +1,7 @@
 (() => {
 const fs = require("node:fs");
 const path = require("node:path");
+const { loadSuppression } = require("../lib/suppressed-records.js");
 
 const productionDirectory = path.join(process.cwd(), "data", "production");
 const editorialDirectory = path.join(process.cwd(), "data", "editorial");
@@ -127,6 +128,12 @@ function validateData() {
 
   for (const dedupeKey of findDuplicates(recordDedupeKeys)) {
     errors.push(`Duplicate record dedupeKey: ${dedupeKey}`);
+  }
+
+  // 本人の申し出などで非表示にした記録が戻っていないか
+  const isSuppressed = loadSuppression();
+  for (const record of records.filter(isSuppressed)) {
+    errors.push(`Suppressed record must not be published: ${record.rawId}`);
   }
 
   corporations.forEach((corporation, index) => {

@@ -1,0 +1,13 @@
+{
+  "description": "掲載しない記録（本人からの申し出などで非表示にしたもの）。dedupeKey と rawId で照合し、候補の取り込み・プール作成から除外する。氏名は書かない。",
+  "records": [
+    {
+      "dedupeKey": "c638667f46c0e66834363cae5d215fcb7e775865ffdc44b890759ef81b51ea37",
+      "rawIds": [
+        "ef010510d2191c7211e8938a07e1ed675bcb0800a7f8a14e14c4a39dadeb8d86",
+        "337044ff2f22fd9f6ee13c817e972adb0b0879d019cd968b3994504b3a7de73f"
+      ],
+      "suppressedAt": "2026-12-09"
+    }
+  ]
+}

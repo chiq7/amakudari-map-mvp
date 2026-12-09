@@ -1,6 +1,7 @@
 (() => {
 const fs = require("node:fs");
 const path = require("node:path");
+const { loadSuppression } = require("../lib/suppressed-records.js");
 
 const DEFAULT_COUNT = 20;
 
@@ -116,7 +117,13 @@ function pickFromPool(options) {
   let productionDuplicateCount = 0;
   let poolDuplicateCount = 0;
   const eligibleIdentities = new Set();
+  const isSuppressed = loadSuppression(root);
+  let suppressedCount = 0;
   for (const record of pool.records ?? []) {
+    if (isSuppressed(record)) {
+      suppressedCount += 1;
+      continue;
+    }
     if (
       productionRawIds.has(record.rawId) ||
       productionDedupeKeys.has(record.dedupeKey) ||
@@ -182,6 +189,7 @@ function pickFromPool(options) {
   }
   console.log(`- production duplicates skipped: ${productionDuplicateCount}`);
   console.log(`- pool duplicates skipped: ${poolDuplicateCount}`);
+  console.log(`- suppressed records skipped: ${suppressedCount}`);
   console.log(`- remaining records: ${eligible.length - picked.length}`);
   console.log(`- output: ${path.relative(root, outputPath)}`);
   if (options.dryRun) console.log("- dry run: pool was not modified");

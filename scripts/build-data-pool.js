@@ -1,6 +1,7 @@
 (() => {
 const fs = require("node:fs");
 const path = require("node:path");
+const { loadSuppression } = require("../lib/suppressed-records.js");
 
 function readJson(filePath) {
   return JSON.parse(fs.readFileSync(filePath, "utf8"));
@@ -54,6 +55,7 @@ function buildPool() {
   const seenRawIds = new Set();
   const seenDedupeKeys = new Set();
 
+  const isSuppressed = loadSuppression(root);
   for (const fileName of processedFiles) {
     const document = readJson(path.join(processedDirectory, fileName));
     for (const source of document.sources ?? []) {
@@ -61,6 +63,7 @@ function buildPool() {
     }
     for (const record of document.records ?? []) {
       inputCount += 1;
+      if (isSuppressed(record)) continue;
       if (
         productionRawIds.has(record.rawId) ||
         productionDedupeKeys.has(record.dedupeKey)
