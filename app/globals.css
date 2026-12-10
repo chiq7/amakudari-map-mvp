@@ -15,6 +15,39 @@ html {
   scroll-behavior: smooth;
 }
 
+/* トップの登場・スクロールの動き（Reveal.tsx が .in を付ける） */
+:root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 600ms var(--ease-out), transform 600ms var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 60ms);
+}
+.js [data-reveal].in { opacity: 1; transform: none; }
+.rise { animation: rise 700ms var(--ease-out) both; animation-delay: calc(var(--i, 0) * 90ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+.bar i { display: block; height: 100%; background: #3559a8; border-radius: inherit; transform-origin: left; }
+.js .bar i { transform: scaleX(0); transition: transform 900ms var(--ease-out); transition-delay: calc(var(--i, 0) * 50ms); }
+.js .bar.in i, .js .in .bar i { transform: scaleX(1); }
+.flow-arrow::before {
+  content: ""; width: 100%; height: 3px; background: #182033;
+  transform: scaleX(0); transform-origin: left; transition: transform 700ms var(--ease-out) 500ms;
+}
+.flow-arrow::after {
+  content: ""; position: absolute; right: -1px; width: 12px; height: 12px;
+  border-top: 3px solid #182033; border-right: 3px solid #182033; transform: rotate(45deg);
+  opacity: 0; transition: opacity 200ms 1100ms;
+}
+.in .flow-arrow::before { transform: scaleX(1); }
+.in .flow-arrow::after { opacity: 1; }
+@media (max-width: 1023px) {
+  .flow-arrow::before { width: 3px; height: 100%; transform: scaleY(0); transform-origin: top; }
+  .in .flow-arrow::before { transform: scaleY(1); }
+  .flow-arrow::after { right: auto; bottom: 0; transform: rotate(135deg); }
+}
+.press { transition: transform 160ms var(--ease-out); }
+.press:active { transform: scale(0.97); }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
@@ -22,6 +55,10 @@ html {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+  .js [data-reveal] { transform: none; }
+  .js .bar i { transform: none; }
+  .flow-arrow::before { transform: none !important; }
+  .flow-arrow::after { opacity: 1 !important; }
 }
 
 ::selection {

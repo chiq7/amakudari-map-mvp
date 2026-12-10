@@ -61,6 +61,10 @@ export default function RootLayout({
 
   return (
     <html lang="ja" data-scroll-behavior="smooth">
+      <head>
+        {/* 動きの前提。スクリプトが動かない環境では区画を隠さない */}
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+      </head>
       <body className="flex min-h-screen flex-col overflow-x-hidden bg-background text-on-background antialiased">
         <AnalyticsListener />
         <SiteHeader />
