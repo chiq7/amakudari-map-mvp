@@ -11,6 +11,7 @@ import "./globals.css";
 const title = "天下りマップ";
 const description =
   "政府・各省庁等が公表する再就職情報を、人・法人・省庁のつながりからたどるデータベースです。";
+const ADSENSE_CLIENT_ID = "ca-pub-3079010919771931";
 const googleSiteVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
 const bingSiteVerification =
   process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION?.trim() ||
@@ -48,6 +49,9 @@ export const metadata: Metadata = {
   verification: {
     google: googleSiteVerification || undefined,
     other: bingSiteVerification ? { "msvalidate.01": bingSiteVerification } : undefined,
+  },
+  other: {
+    "google-adsense-account": ADSENSE_CLIENT_ID,
   },
 };
 
