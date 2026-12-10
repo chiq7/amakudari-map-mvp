@@ -300,7 +300,10 @@ export interface CorporationEditorialContext {
 export interface Person {
   slug: string;
   name: string;
+  // 人物の所属として出す名前（都道府県警察は「千葉県警察」などの具体名）
   ministry: string;
+  // 一覧でまとめるときの出身（記録の fromMinistry と同じ）
+  ministryGroup: string;
   formerPosition: string;
   corporationSlug: string;
   corporationName: string;

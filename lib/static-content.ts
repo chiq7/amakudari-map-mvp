@@ -22,6 +22,7 @@ import type {
 } from "@/lib/types";
 import metaData from "@/data/production/meta.json";
 import publicSpendingData from "@/data/production/public-spending.json";
+import { ministryDisplayName } from "@/lib/ministry-pages";
 
 const rawCorporations = corporationsData as CorporationData[];
 const rawPersons = personsData as PersonData[];
@@ -60,6 +61,8 @@ const tagsByCorporation = new Map<string, Set<string>>();
 records.forEach((record) => {
   const ministries = ministriesByCorporation.get(record.corporationSlug) ?? new Set<string>();
   ministries.add(record.fromMinistry);
+  // 「千葉県警察」などの具体名でも法人一覧を絞り込めるようにする
+  ministries.add(ministryDisplayName(record.fromMinistry, record.previousPosition));
   ministriesByCorporation.set(record.corporationSlug, ministries);
 });
 rawPersons.forEach((person) => {
@@ -116,7 +119,8 @@ export const persons: Person[] = rawPersons.map((person) => {
   return {
     slug: person.person_slug,
     name: person.name,
-    ministry: person.fromMinistry,
+    ministry: ministryDisplayName(person.fromMinistry, person.previousPosition),
+    ministryGroup: person.fromMinistry,
     formerPosition: person.previousPosition,
     corporationSlug: person.corporationSlug,
     corporationName: corporationDisplayName(person.corporationName),

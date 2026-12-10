@@ -535,7 +535,7 @@ function convertRow(
       resolvedMinistry?.source === "neighbors"
         ? "Origin ministry was inferred from neighboring rows (the sheet is ordered by ministry)."
         : resolvedMinistry?.source === "sheet"
-          ? "Origin ministry was set from the sheet type (特定地方警務官 = 警察庁)."
+          ? "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察)."
           : "Origin ministry was inferred from the retirement title.",
     );
   } else if (columnMap.originMinistry === undefined) {
@@ -744,8 +744,9 @@ function importExcel(filePath, options) {
     .slice(headerRowIndex + 1)
     .filter((row) => isDataRow(row, columnMap));
   // 府省庁の列が無い表では、官職名で決め、決まらない行は前後の行から決める。
-  // 特定地方警務官の表（県警の幹部）は、すべて警察庁とする。
-  const sheetDefaultMinistry = /特定地方警務官/.test(sheetName) ? "警察庁" : "";
+  // 特定地方警務官の表（都道府県警察の幹部）は、警察庁と分けて「都道府県警察」とする。
+  // 国の公表でも別の表になっており、警察庁の記録と混ぜない（2026-12-10 オーナー判断）。
+  const isPrefecturalPoliceSheet = /特定地方警務官/.test(sheetName);
   const titleMinistries = dataRows.map((row) =>
     columnMap.originMinistry === undefined
       ? inferOriginMinistry(cleanString(rowValue(row, columnMap, "titleAtRetirement")))
@@ -757,11 +758,11 @@ function importExcel(filePath, options) {
       : { ministries: titleMinistries, fromNeighbors: new Set() };
   const resolvedMinistries = dataRows.map((_, index) => {
     if (columnMap.originMinistry !== undefined) return null;
+    if (isPrefecturalPoliceSheet) return { ministry: "都道府県警察", source: "sheet" };
     if (titleMinistries[index]) return { ministry: titleMinistries[index], source: "title" };
     if (neighborResult.fromNeighbors.has(index)) {
       return { ministry: neighborResult.ministries[index], source: "neighbors" };
     }
-    if (sheetDefaultMinistry) return { ministry: sheetDefaultMinistry, source: "sheet" };
     return null;
   });
 

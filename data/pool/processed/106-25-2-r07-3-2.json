@@ -20,10 +20,10 @@
   ],
   "records": [
     {
-      "rawId": "71ab1cbeb90d46cd2095304f64c28e097693b7c14818d75ab7e6a6251def6c42",
-      "dedupeKey": "bf989ecfe391d3bace124ab6c2d5dd4db4bd80660a66e12a99c209bc63db31cb",
+      "rawId": "caca72ed1ea8df1d27a6a43847cf3ead022d19f18c16924b1c23140b446f51f2",
+      "dedupeKey": "10fa85e15b9808f9e8705eded242d32ebae6b2909cc7f7e81e4cc8f17ac370b5",
       "personName": "蒔苗 敏之",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "北海道警察旭川方面本部長",
       "retirementDate": "2023-03-24",
       "reemploymentDate": "2024-06-19",
@@ -43,15 +43,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "08a3368d5a546066ede3dbf9b218e2ad7145750dcbb814a2bc240f7782112b42",
-      "dedupeKey": "938ed4fd574936da6b2b68f273ede2390be6f2f61a93f5522899729c05415988",
+      "rawId": "165ef7100f1561a6ec87c2559d0716687b2f5e2c098db6dc63b651547010405e",
+      "dedupeKey": "6a1cc6a8ed68d039154ab59425a5f825d49fb8611474f592937c8b9d9f041c57",
       "personName": "栗城 研生",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁渋谷警察署長",
       "retirementDate": "2023-08-28",
       "reemploymentDate": "2024-04-01",
@@ -71,15 +71,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "8d3d4b71a74c9087fe820cc53ebd951ac561671b0a9e4b1ec7c4dad0b26ff0da",
-      "dedupeKey": "abfd90fb5087174f5028bb009fe4aa35ecb953c52d725ed75568076b28ea27da",
+      "rawId": "f6b39b638435587ad46a17cd85b55a6bdb48143754a2d8ebc89797b3cdae49f2",
+      "dedupeKey": "8c230bd4c84a3b29aa060fc2f112f1fc5359838fb4742b880d0286dda2dddca4",
       "personName": "島貫 匡",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁町田警察署長",
       "retirementDate": "2023-08-28",
       "reemploymentDate": "2024-10-01",
@@ -99,15 +99,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "8a32f6ab97bd73c4296577342ecc8a03eb22d8550e9dcc4f01829e6a071edf86",
-      "dedupeKey": "65a6e500890f05dc31c00159884b2c55c691c9b0ac09b5ed12a082a08c87c0cc",
+      "rawId": "4f4870359e202ce4e4150c5a2965ad21de3a0bed23ddd2e3daa0a64ddc300a25",
+      "dedupeKey": "4e4bb84727a952cb0f2e585465bd346620668e19638f5dcb84fd47bdd5a0c984",
       "personName": "廣木 利信",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "埼玉県警察本部生活安全部長",
       "retirementDate": "2023-09-14",
       "reemploymentDate": "2024-04-01",
@@ -127,15 +127,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type source column was not found and could not be inferred."
       ]
     },
     {
-      "rawId": "beaca37fdf422ceb551cff4b9b744dd71ceb22ecdc3b2197109cab01daa8ae5a",
-      "dedupeKey": "d7b047ae0b43384ddcb2aba8c67e0715f05e9b66c24cb8819a48ecc94e155c04",
+      "rawId": "5dd828be698915b61554b1109879da97b9e9e234ebab09f6e74a210ef68fdd42",
+      "dedupeKey": "6c5e3e3d3d3102f3b34cb70b48af7532da7a91e685b15fd287318ad29c5004e9",
       "personName": "井上 卓彦",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "岡山県警察本部交通部長",
       "retirementDate": "2024-01-26",
       "reemploymentDate": "2024-04-01",
@@ -155,15 +155,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "9a87dc588751bd9535583bda59d97a4fc0eacee31d85027e458f34712335a71c",
-      "dedupeKey": "f96f7cc772550931aeb95c293a0eeb0cd7e5bedfd86bf43618d8a27df9c75bd7",
+      "rawId": "cb38ac21efeb9f0da26f9107d115c8b3ee23e8545e9dd5fe550514dbb9da3d53",
+      "dedupeKey": "0263130dbf4fac96ea8c03e805531f4422ff10ccadf00c20a9326ddfac3bd38e",
       "personName": "大月 正司",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁丸の内警察署長",
       "retirementDate": "2024-02-19",
       "reemploymentDate": "2024-04-01",
@@ -183,15 +183,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "81d98022f0e1b6fa469f8a370d64ec935ef1a46d0863e1563180b299c7e4b763",
-      "dedupeKey": "ff2e618c11ac8f549a12cc12edcac619ba75a67a32122bbff92481d73c2cfaf3",
+      "rawId": "f3e5383d588b9e27eb5f29f14ea94adcf91d72213433cfe9a742f68f380c8b79",
+      "dedupeKey": "b9ca17c876eda8ab4548be75f53e9c7c97bd88fa5b04f693ad67eeca81c238a4",
       "personName": "大庭 徹",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁警察学校長",
       "retirementDate": "2024-02-19",
       "reemploymentDate": "2024-04-01",
@@ -211,15 +211,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "965c0ae49fd8ecbd818369658f3ccb4d006dd4ded4b0b2c68bd09f1af27a35a8",
-      "dedupeKey": "8ad5b2781ba1751c33f1a39c8912ad893f1522568f74e94526d46123398c42bd",
+      "rawId": "f9184c8f60ee460b180de8ae4d653c1246faf09c94b65221522d958742f475ea",
+      "dedupeKey": "f2c4e5ae4d9ecd3c4e9f6c868b34c680e12c90fd270c5f79b150932cf3d53b94",
       "personName": "坂倉 英一",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁運転免許本部長",
       "retirementDate": "2024-02-19",
       "reemploymentDate": "2024-04-01",
@@ -239,15 +239,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "b622aae779f243dda309a9b285f66111d9562a83dcc1633bde39328b06c5ba28",
-      "dedupeKey": "668961a8e4e066dd1c0bd2004890745db1591d6c1c7fa9c5e5e1755578e514bb",
+      "rawId": "5088d9bb4a71e49118ddd8bed0091d1cdc837ef3b007dcbdc626bb08a1259904",
+      "dedupeKey": "03479341c71cf38be6f33dd287689c965082e2bdf763502186d5f1dce7a47856",
       "personName": "渋谷 泰明",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁蒲田警察署長",
       "retirementDate": "2024-02-19",
       "reemploymentDate": "2024-04-01",
@@ -267,15 +267,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type source column was not found and could not be inferred."
       ]
     },
     {
-      "rawId": "a85a19a76a1e5da9c714c2dc90c7fe383ff1326c1f881a1dda2ed7395f033863",
-      "dedupeKey": "29e1ee412691e1c4e9b80c96b41492f0474c6ace5b85415cf78268f943b45f36",
+      "rawId": "c4f5fd691aedc708123fdd976e1ea3897acc958a4fad83ab83a80c1959ca7311",
+      "dedupeKey": "1be1f40339c03dd01071aa204ff71e5c0c68d3bd0d9612e6ab9d3bae8edad571",
       "personName": "副島 賢二",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁築地警察署長",
       "retirementDate": "2024-02-19",
       "reemploymentDate": "2024-04-01",
@@ -295,15 +295,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "3a440e11f2c97a55eca222f6eebcb84bda3baa6eaf8ee321021e9b3715264723",
-      "dedupeKey": "abcc5ff5314549c9e51d8b625402a43fa9860d0d6b8210050275b0932f079ef4",
+      "rawId": "776f9e712c609722ef9e1155b80134de84194b4d2b719bcf94177be5aed1548e",
+      "dedupeKey": "019d3272e24c2b2501426f99b543f9a71be71abbe897b7fafc61de5a930f5d02",
       "personName": "髙口 雅人",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁地域部長",
       "retirementDate": "2024-02-19",
       "reemploymentDate": "2024-04-01",
@@ -323,15 +323,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type source column was not found and could not be inferred."
       ]
     },
     {
-      "rawId": "26f494400af51fbcab50d3b08ec8012f7686db844bc7dd0b66e6d0350c6a5e88",
-      "dedupeKey": "03bd974512183acdc484b900849c81d9959f1a0ab1ebfa1cd329524fde2d0b42",
+      "rawId": "8e74c01bcb4d9f38a625d790db21f05034d216109b28b33d8aabd7c8b9241980",
+      "dedupeKey": "b8e07635360c5fa918d6774986c76163f623ba606a784f0befc63b14f01db377",
       "personName": "寺田 守孝",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁第四方面本部長 兼 警務部参事官",
       "retirementDate": "2024-02-19",
       "reemploymentDate": "2024-04-01",
@@ -351,15 +351,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type source column was not found and could not be inferred."
       ]
     },
     {
-      "rawId": "b6d5f0814da1ece42c248903a86d3d0c98ba3e86434df0edd78457fc19fb8624",
-      "dedupeKey": "6946e7eba319f86c0f97ddae4b3d0093e507692563308a496bdb5a7bc72ed1d0",
+      "rawId": "fdde85cc04ec7c558a24dc47d082f6ed978704e2d179f0d4cf90fe1101d49c0e",
+      "dedupeKey": "2b0c6f2c7f3a383ba3373f7fe00bc0b4cf7ac51fdbdecbaa8e1b493ac735c836",
       "personName": "中西 大和",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁生活安全部参事官",
       "retirementDate": "2024-02-19",
       "reemploymentDate": "2024-04-01",
@@ -379,15 +379,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "7f03eddc05276c522b8c7ac409ee987a6a3bac40bd7a3434d5c2bf642c498969",
-      "dedupeKey": "4dccb92278c94d39a64ea0698b13fafb93626662d23271c9bfb2cc36fca7f3f5",
+      "rawId": "4f01ea902b875f0f65c5b3c353a42612e501e499cfb1f206fabc629e58263b2c",
+      "dedupeKey": "c1697cc0a109f38c5620b94eafcb7cdd404de63dc6f26de66674b34f0a0799e6",
       "personName": "西原 剛",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁人身安全関連事案総合対策本部副本部長",
       "retirementDate": "2024-02-19",
       "reemploymentDate": "2024-04-01",
@@ -407,15 +407,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "9a899f46ba4dc3d5bd3a279285a04ac089395fe4f45b93e17aaa4173fd85af3f",
-      "dedupeKey": "026492d8182ccc67db4a0c0de271477134da6845b6b265ee2624c995ed5e32c5",
+      "rawId": "846de6f7cbc808ec5eb23821e754d305d27ed15cbf784cae2ea347d6c20430bd",
+      "dedupeKey": "6a2e5cec6b3813fe7d4e63524565b9a61111650e2229d11b6cde65882c8d13ee",
       "personName": "東田 修一",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁第五方面本部長 兼 警務部参事官",
       "retirementDate": "2024-02-19",
       "reemploymentDate": "2024-04-01",
@@ -435,15 +435,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "1d956ce2ad24474c95df39182ba1812ebc099023c63995a5d82d371d90329612",
-      "dedupeKey": "a4844eac27d466337667524b7bf15b8fc2ec24c4d7dd2ffb34a2e736c4bf04b7",
+      "rawId": "b35c44441a61f49ef295a2f8fac4fc8cb8d0bd9ca67bb4dd0ce303f7737684fe",
+      "dedupeKey": "8b19bd008a03b25d92aef1d2177c20a606aa6477ebb56d96df3c2a8629916c89",
       "personName": "藤原 靖浩",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁第七方面本部長",
       "retirementDate": "2024-02-19",
       "reemploymentDate": "2024-04-01",
@@ -463,15 +463,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "5a21cc210934398f45a5b98f14a0d3ea67af881b2f25247500ea968f107f52ed",
-      "dedupeKey": "c9a0b541192192ba388a3b9251c2432757de93a1b54ded9917ea421ba19b426f",
+      "rawId": "08392e090465b7fd30708e3a6072c649e7a4ca425b2c87fcda1f2c87df4a625c",
+      "dedupeKey": "0d5c347796e73308ca3a405dd6aa1ea2f3a8ec99eb7d2ee947eb552a0507cee0",
       "personName": "林 秀典",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "熊本県警察本部刑事部長",
       "retirementDate": "2024-03-01",
       "reemploymentDate": "2024-04-01",
@@ -491,15 +491,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type source column was not found and could not be inferred."
       ]
     },
     {
-      "rawId": "f5cf7ee6a15fdba9eb160c0f7ed52debee2de4dc20f613a4d26ab47747b54e2a",
-      "dedupeKey": "c08b5dd3e4cae1df78ba95adfc34cd561541045e38bb8f64f8f9bb54d3d12e1c",
+      "rawId": "c27a3e17b2a476d52017b766ae83c1565f72cc352f05d0ab4e5d98d2d6966eda",
+      "dedupeKey": "66c754ca11b0bde6a760acbec8a731bef7ef59036bcbe103f36c7a8c52edaf4d",
       "personName": "射場 重人",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "三重県警察本部刑事部長",
       "retirementDate": "2024-03-18",
       "reemploymentDate": "2024-04-01",
@@ -519,15 +519,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type source column was not found and could not be inferred."
       ]
     },
     {
-      "rawId": "791940538467044b896652e67b3588a99702885e6fb660bfe4202eb7cfc2cb28",
-      "dedupeKey": "a3df315af37cda5a980815198fadfe2198203bae21e419a71ce6e9e36cffb06f",
+      "rawId": "2692d3fe19b15759303edf4d12d08516ba985ca74bbddecae64210b49171da79",
+      "dedupeKey": "cd90b5635969f3a6ee28db032b1f557b1c566a731452a429fd0be940250c5115",
       "personName": "上杉 克也",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "香川県警察本部刑事部長",
       "retirementDate": "2024-03-18",
       "reemploymentDate": "2024-04-01",
@@ -547,15 +547,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "8b91093de807cffc79aac89e7a1ab0307a4eebadb153321431df321b45b59f9e",
-      "dedupeKey": "6d089c80aebf081196d898fbd228ce2fd772cb64accaa3f2706602e6890e6b9c",
+      "rawId": "5c233d7317a60606f109064cfa35086a4ab00d0ef8627e8231395c8d605dce70",
+      "dedupeKey": "ad233ce8f2b25e38f3df1502d0226da6b7d5ec66d4dd7177d7ada55bc0c223ac",
       "personName": "小谷 寛",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "三重県警察本部交通部長",
       "retirementDate": "2024-03-18",
       "reemploymentDate": "2024-04-01",
@@ -575,15 +575,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type source column was not found and could not be inferred."
       ]
     },
     {
-      "rawId": "a75ff0de9ce9214aa5c671f0a62b6e279510bd3e90b515fb5e445002a19bafd5",
-      "dedupeKey": "74bb58c16c8f4e6013aaa876c74e686bfa192279f24203097082eff758bb9a6b",
+      "rawId": "98b622d0daa28b2e4bd8236de6252d7f711daa42238b34910ae38142b2ef15c7",
+      "dedupeKey": "f8d7c6d5e829d0889dd65dbaa11beaf6ae6356a7eea52c997cf00be102809c17",
       "personName": "大野 矢雄",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "和歌山県和歌山西警察署長",
       "retirementDate": "2024-03-25",
       "reemploymentDate": "2024-04-01",
@@ -603,15 +603,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type source column was not found and could not be inferred."
       ]
     },
     {
-      "rawId": "39abeb318d5f313511d40ac40a9ece3a1105d5347ba54c44e50068bf0d7a6771",
-      "dedupeKey": "ee8fb73323849b570762c4b52374cdf2cc38a0535a411c96f89602a9e7357ebf",
+      "rawId": "83a872d31a0f271dd715d45026d28a9e7e31aecf0c85c1712570c306ee31ac8c",
+      "dedupeKey": "1e044209b1ac5a00c664fae2aff2e139fa49c5513990bf4503d896cf78967bc4",
       "personName": "髙田 重栄",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "北海道警察本部地域部長",
       "retirementDate": "2024-03-25",
       "reemploymentDate": "2024-05-01",
@@ -631,15 +631,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type source column was not found and could not be inferred."
       ]
     },
     {
-      "rawId": "7db7bf40bf631b3f40de45e106f9f926442fbdf8c92557ac501409ac40ebfab4",
-      "dedupeKey": "2f8fa734ba073f5fa666aad310db1e5f143a67dc5d82d7e59d986e8c9ec95a43",
+      "rawId": "69087b21c83bd3711f41ce5c270041ae13be0a2f57ef460d1d0269258c24b1b8",
+      "dedupeKey": "02ccc1dd03521d5b22813ccb2c9f8cf140aa1afb0231b464e6c6681655a338cc",
       "personName": "樋渡 公義",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "鹿児島県鹿児島中央警察署長",
       "retirementDate": "2024-03-25",
       "reemploymentDate": "2024-05-21",
@@ -659,15 +659,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "0d5ee48e02962f8081286ad55d22d270451dbe5d9a0e6f7208b495a13f7730bd",
-      "dedupeKey": "1582020babad9f5e77eb28f6fbe6fbf6522b1832bb363f07ade1ce563fa6fe1b",
+      "rawId": "cbfe4c00c8befdac3f6167010d62229315129d2e11564c3319ee71148e69b0b4",
+      "dedupeKey": "03a55209cf598cf58fb00149177080b3f52f78c72a942cf6236a86084762ed69",
       "personName": "浪花 和志",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "兵庫県警察本部総務部長",
       "retirementDate": "2024-03-26",
       "reemploymentDate": "2025-02-01",
@@ -687,15 +687,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "2234e008193fc684972bbc7308df63af1ac2d05714e74e4be320b09f2a09ce36",
-      "dedupeKey": "1890177fd6403d29e0fe70c7e31b45d1e4d72094b7393d6ba148545d97ad85db",
+      "rawId": "03bca96f49a218b23ef50fe8a6083e6e6ae6a9b673f0bbe6503bc50a33c8fd2c",
+      "dedupeKey": "4f8ccc26440ef2c35e8d09c9919ce49ccec36a457c3f32d31b2ad8fb622f8ce6",
       "personName": "浪花 和志",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "兵庫県警察本部総務部長",
       "retirementDate": "2024-03-26",
       "reemploymentDate": "2025-02-01",
@@ -715,15 +715,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "bc02dc1fe57eb2ca0dc779cd1bc2793535571107eec1fea300450d2aeb61155a",
-      "dedupeKey": "1a3677d67738d3ab0a1851d3c0a0e7fcab9162d25ed11e85fb4f032cdd89dc6f",
+      "rawId": "7bea296fd885bf132837d75f6034054295c6b508abd6f02ff5bd2dd5cbb965d4",
+      "dedupeKey": "55c4568b5c6b342f5e51a2fa9a9fe852ba565f3bf18766292fde3a1ee648c74d",
       "personName": "宮城 貴",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "沖縄県警察本部生活安全部長",
       "retirementDate": "2024-03-26",
       "reemploymentDate": "2024-04-01",
@@ -743,15 +743,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type source column was not found and could not be inferred."
       ]
     },
     {
-      "rawId": "1ab490247142d161ae04bccb1bbfe86c8a9ed263ee48bbf906b4b03eb260e8c0",
-      "dedupeKey": "e573c91563dbba5cff4f800dcefbbf06c6c4f11fade37cb331c63a288bab5bbb",
+      "rawId": "d80ef37032515eaab2a75a047a14b26f0aa5973afdb9eff2a449f7a68712f5b6",
+      "dedupeKey": "966e6100cb1f1252a847fade766462ec30193aff965c75847eb0be1f807aa369",
       "personName": "岡田 宗久",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "茨城県警察本部刑事部長",
       "retirementDate": "2024-03-27",
       "reemploymentDate": "2024-06-01",
@@ -771,15 +771,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "a5353d131e49f0cc139a4a310e37352106e001e65315b5d1055b0eb3a709b64a",
-      "dedupeKey": "748398dfcaea7cc8ca8ac1929c437dbdabc56d2730e2cc12fa68a22b6b64d861",
+      "rawId": "628173b80486b235c5b2fd28267b6fe4084e09fd440831c0919242f186aea66d",
+      "dedupeKey": "611a47c89f1fda28ff184a6c90ff449c6fcbd1eef0fa452d96cfe85b27b0e58b",
       "personName": "三森 祐敦",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "茨城県警察本部生活安全部長",
       "retirementDate": "2024-03-27",
       "reemploymentDate": "2024-06-14",
@@ -799,15 +799,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "befd28bd7e0890407f1ac1e301f482a6880030c7b4b9c804280674fc82ea801a",
-      "dedupeKey": "4437b42898ba352c5aa049203b98899e09dbd17e45873255e58ed3837857d8b1",
+      "rawId": "1203ea4f6cca40d568eb843c4715ec25d76ab46d95cd94ded30ae7b7d646cfa9",
+      "dedupeKey": "3f0284f4b85ef85219ebf3c5c70cafada739530b296757a99dbad50a55ae2e6f",
       "personName": "後藤 安彦",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "愛知県警察本部生活安全部長",
       "retirementDate": "2024-03-29",
       "reemploymentDate": "2024-12-01",
@@ -827,15 +827,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type source column was not found and could not be inferred."
       ]
     },
     {
-      "rawId": "9209d7d4300cbb8c565fb82cf1daf427157f2db1425652889b230c39043abe3e",
-      "dedupeKey": "e77ba58aa31cb33c7659dd47f8c9f9227bbeb824e3cfc2c1d8f4007135b3d869",
+      "rawId": "14e5e3864f8661a1d5b962f0ee0d94fe0f79570875707c1d15f0a097e85d1127",
+      "dedupeKey": "b04977be6eb4e274a8dc7b93edaf7b97ad3ea5ad6299521a9a8b60840d830773",
       "personName": "石川 誠",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁第八方面本部長 兼 警務部参事官",
       "retirementDate": "2024-08-26",
       "reemploymentDate": "2024-10-01",
@@ -855,15 +855,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "f113d86711bcfd8bf7c6c24d72174f55a25589f606efba5004d74899261b4872",
-      "dedupeKey": "a40ddb83b9c32840631d4c1eb80c6cef44012e62f40b0fa3e4f279887d926a2b",
+      "rawId": "10e1f0402eebcf79bdae127407b116825bbea4c915f08b7cca2bec9d2f533497",
+      "dedupeKey": "034d0196c4b986a59de25b060b7630da3fa1dfcd926928b8d21d2c17d15c894e",
       "personName": "伊藤 雅一",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁池袋警察署長",
       "retirementDate": "2024-08-26",
       "reemploymentDate": "2024-10-01",
@@ -883,15 +883,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "15f7beb7df83740ca61d5f2ffe0c1728b7b1e5b191bd526629281e3a81531e83",
-      "dedupeKey": "3e7c9031d5317672f5504f3f15d610308570e1ad7c38d336da5347a998f92730",
+      "rawId": "08bdedc698793d5f6d24ceef0ad0d8c3ffbf135ecc872a93069e58058fb22382",
+      "dedupeKey": "0d9bc9533917928ffef1157aad0693fc5051140616f5e84294f1ab02532f1da2",
       "personName": "大越 周一",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁板橋警察署長",
       "retirementDate": "2024-08-26",
       "reemploymentDate": "2024-10-01",
@@ -911,15 +911,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type source column was not found and could not be inferred."
       ]
     },
     {
-      "rawId": "7391663de034aed1fb9ce32189cd1935b7397decfdcfc815154a084654576825",
-      "dedupeKey": "98ae753ee4f3f7f912ed3cd1a4bf542ca040898d1befc34e0067e9dbaabba100",
+      "rawId": "d19cd1bf16e8e56ce5f6769beb8cd30ff72254901d18f715f324976f9bbbf3ef",
+      "dedupeKey": "b353a43270ead84c2f531596ae1e4e58653d4801aa7cf4cb8863efcc5b94edd3",
       "personName": "大橋 良則",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁第四方面本部長 兼 警務部参事官",
       "retirementDate": "2024-08-26",
       "reemploymentDate": "2024-10-01",
@@ -939,15 +939,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "1c01a7e972c3cf38d737c72b9ef7a185aeb561298fc2086d44ac7894b54a8392",
-      "dedupeKey": "39b92099f1735de905dec62f9a1d2dd1264596a1145757bd36434634fc16c2b5",
+      "rawId": "aebe9b578faaacf02d97bce0ede1c628ae5d6cc7b05d7817c12b2d2f70b023c5",
+      "dedupeKey": "81da981924b3ab99b9a40f8b4a6657c909f7f56f00a2079d2943cc7819465bf4",
       "personName": "川﨑 和己",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁町田警察署長",
       "retirementDate": "2024-08-26",
       "reemploymentDate": "2024-10-01",
@@ -967,15 +967,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "8a41150195ffd0496c95af72b48226fb5c2fb9827bb927035b69f7daee035073",
-      "dedupeKey": "7c5136757feb4d5d37b4d28c42448b5b3edd51813c6b4f996347c91a1952e0d1",
+      "rawId": "4818e688de3a5973a5f5f1da001e276043c2e0e9846786176916159b4bda21b8",
+      "dedupeKey": "b4d020934c2e41897dd972fa79a4b46cd5f6e9bbf138d5e56fad5ce4c0622de1",
       "personName": "酒林 利男",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁第六方面本部長",
       "retirementDate": "2024-08-26",
       "reemploymentDate": "2024-10-01",
@@ -995,15 +995,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "1ea3f0c74bf20d3ee7705c93441afd8fb3d508094dbb276f9dd61da01cd111f7",
-      "dedupeKey": "78f681bbeb2c44170373946f90216a1d24222ef07c3866fd3de722b58162e49c",
+      "rawId": "cdc2c78ffb67108c7e85b311b1cab7785d4cff7d5ea6b6d06935de16b3a84d93",
+      "dedupeKey": "6cd37bbe079fd36b5d0e059577a311bb3a8127baf1ef9aeab306a40ae1499050",
       "personName": "長坂 雄太",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁組織犯罪対策部長",
       "retirementDate": "2024-08-26",
       "reemploymentDate": "2024-10-01",
@@ -1023,15 +1023,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "052d01e08d419b30c2ca24c4808c69d5152e0e938ad2998652f2414ec34d1280",
-      "dedupeKey": "9730751c50cbeb43a267e08d5f0f28f3f14a8ff858b9a1fbf042d0a79806efb5",
+      "rawId": "1d0062492876e9172221acfda404c4b07ab56d1df1788f18256e27e4e2087983",
+      "dedupeKey": "378271f24ef1a48f31341d250b23ff90d7612c19da89a8f44114351431b15ea2",
       "personName": "湯浅 誠",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁刑事部刑事総務課長",
       "retirementDate": "2024-08-26",
       "reemploymentDate": "2024-10-01",
@@ -1051,15 +1051,15 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     },
     {
-      "rawId": "99ba2484801b5d381fc66b5b52b891b3e567572eb8a34efa8f8513105ba30f06",
-      "dedupeKey": "13917e5b3b13eda3c6aa98deb49032be26713b4540b13cc0fbba0d6dd39cef1c",
+      "rawId": "f0ffd2a94fac3259a1cebcc92a6fb3f20d25cf6c32ba5d62e5c567d5958e958f",
+      "dedupeKey": "1cd1c816a3be0dbdb77415e6bc2734c3430a5e1e44a3da4792bda038cf4c293d",
       "personName": "渡邊 清隆",
-      "originMinistry": "警察庁",
+      "originMinistry": "都道府県警察",
       "titleAtRetirement": "警視庁特殊詐欺対策本部副本部長",
       "retirementDate": "2024-08-26",
       "reemploymentDate": "2024-10-01",
@@ -1079,7 +1079,7 @@
       "status": "draft",
       "approved": false,
       "notes": [
-        "Origin ministry was inferred from the retirement title.",
+        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
         "Corporation type was inferred from the corporation name."
       ]
     }

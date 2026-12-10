@@ -4,7 +4,7 @@ import { SearchBox } from "@/components/ui";
 
 const ministryGroups = Array.from(
   persons.reduce<Map<string, Array<(typeof persons)[number]>>>((groups, person) => {
-    const ministry = person.ministry.trim() || "所属省庁不明";
+    const ministry = person.ministryGroup.trim() || "所属省庁不明";
     const group = groups.get(ministry) ?? [];
     group.push(person);
     groups.set(ministry, group);

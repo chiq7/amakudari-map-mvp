@@ -15,6 +15,23 @@ export const ministryPages = [
   { slug: "jftc", name: "公正取引委員会" },
 ] as const;
 
+// 特定地方警務官（都道府県警察の幹部）の記録は、出身を「都道府県警察」にまとめる。
+// 人物の所属としては、離職時の官職から「千葉県警察」「警視庁」のように具体名で出す。
+export const PREFECTURAL_POLICE = "都道府県警察";
+
+export function prefecturalPoliceName(position: string) {
+  const title = position.trim();
+  if (title.startsWith("警視庁")) return "警視庁";
+  const prefecture = title.match(/^(北海道|東京都|(?:京都|大阪)府|.{2,3}?県)/)?.[1];
+  if (!prefecture) return "";
+  return prefecture === "東京都" ? "警視庁" : `${prefecture}警察`;
+}
+
+export function ministryDisplayName(ministry: string, position: string) {
+  if (ministry !== PREFECTURAL_POLICE) return ministry;
+  return prefecturalPoliceName(position) || PREFECTURAL_POLICE;
+}
+
 export function getMinistryPath(name: string) {
   const ministry = ministryPages.find((candidate) => candidate.name === name);
   return ministry ? `/ministries/${ministry.slug}` : `/corporations?ministry=${encodeURIComponent(name)}`;
