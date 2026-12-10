@@ -2,6 +2,7 @@
 const crypto = require("node:crypto");
 const fs = require("node:fs");
 const path = require("node:path");
+const { recordMatchKey } = require("../lib/record-match.js");
 
 const DEFAULT_SOURCE_ID = "cabinet-office-annual-2024";
 
@@ -93,6 +94,8 @@ function loadExistingDraftRecords(productionDirectory) {
   return records.map((record) => ({
     rawId: record.rawId,
     dedupeKey: record.dedupeKey,
+    // 公開済みの人物ページのURLを変えないため、今の番号を持ち回る
+    personSlug: record.personSlug,
     personName: record.name,
     originMinistry: record.fromMinistry,
     titleAtRetirement: record.previousPosition,
@@ -114,10 +117,17 @@ function mergeRecords(existingRecords, draftRecords) {
   );
   const merged = [...existingRecords];
   const seen = new Set(productionDedupeKeys);
+  // 資料が違うと dedupeKey が変わるので、氏名・再就職先・再就職日でも照らす
+  const seenMatchKeys = new Set(
+    existingRecords.map(recordMatchKey).filter(Boolean),
+  );
 
   for (const record of draftRecords) {
+    const matchKey = recordMatchKey(record);
     if (seen.has(record.dedupeKey)) continue;
+    if (matchKey && seenMatchKeys.has(matchKey)) continue;
     seen.add(record.dedupeKey);
+    if (matchKey) seenMatchKeys.add(matchKey);
     merged.push(record);
   }
 
@@ -154,13 +164,22 @@ function generateCandidate(options) {
   const corporationSlugByName = new Map();
   const personSlugByIdentity = new Map();
 
+  // 公開済みの記録は今の人物番号を使う（出身府省庁の直しなどで名寄せの材料が
+  // 変わっても、人物ページのURLを変えない）。新しい記録は従来どおり材料から作る。
+  for (const record of draftRecords) {
+    if (record.personSlug && !personSlugByIdentity.has(draftIdentity(record))) {
+      personSlugByIdentity.set(draftIdentity(record), record.personSlug);
+    }
+  }
   for (const record of draftRecords) {
     corporationSlugByName.set(
       record.corporationName,
       stableSlug("corporation", record.corporationName),
     );
     const identity = draftIdentity(record);
-    personSlugByIdentity.set(identity, stableSlug("person", identity));
+    if (!personSlugByIdentity.has(identity)) {
+      personSlugByIdentity.set(identity, stableSlug("person", identity));
+    }
   }
 
   const records = draftRecords.map((record) => {

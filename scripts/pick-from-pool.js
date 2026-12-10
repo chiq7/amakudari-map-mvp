@@ -2,6 +2,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { loadSuppression } = require("../lib/suppressed-records.js");
+const { recordMatchKey } = require("../lib/record-match.js");
 
 const DEFAULT_COUNT = 20;
 
@@ -112,6 +113,9 @@ function pickFromPool(options) {
     productionRecords.map((record) => record.dedupeKey),
   );
   const productionIdentities = new Set(productionRecords.map(recordIdentity));
+  const productionMatchKeys = new Set(
+    productionRecords.map(recordMatchKey).filter(Boolean),
+  );
 
   const eligible = [];
   let productionDuplicateCount = 0;
@@ -127,7 +131,8 @@ function pickFromPool(options) {
     if (
       productionRawIds.has(record.rawId) ||
       productionDedupeKeys.has(record.dedupeKey) ||
-      productionIdentities.has(recordIdentity(record))
+      productionIdentities.has(recordIdentity(record)) ||
+      productionMatchKeys.has(recordMatchKey(record))
     ) {
       productionDuplicateCount += 1;
       continue;

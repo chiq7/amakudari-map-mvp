@@ -1,0 +1,4307 @@
+{
+  "sourceType": "cabinet-office-annual-excel",
+  "status": "draft",
+  "approved": false,
+  "createdAt": "2026-12-10",
+  "limit": 153,
+  "rowsRead": 153,
+  "draftCount": 153,
+  "skippedCount": 0,
+  "duplicateCandidateCount": 0,
+  "sources": [
+    {
+      "id": "cabinet-office-r06-1-2-20250926",
+      "title": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "publisher": "内閣官房",
+      "url": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedAt": "2025-09-26",
+      "memo": "国家公務員法第106条の25第1項等に基づく報告"
+    }
+  ],
+  "records": [
+    {
+      "rawId": "cf1ed3145baa384da6d0de5202e743f90d68f4b5f8b7bdc4ac61ad685233430c",
+      "dedupeKey": "cd3085124ee7c8b9fde01856320c5dfc10aa80dfd4a34856c1815dea3368fae6",
+      "personName": "杵渕 賢二",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "千葉県警察本部総務部長",
+      "retirementDate": "2025-03-03",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 29,
+      "corporationName": "成田国際空港株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "嘱託",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "3fbac255d3352999f9486bd691d4077fcf6dc3fe54f1e7343091f4969c16e5f2",
+      "dedupeKey": "6800560a27615f227d6b463e88b0993d8aa30e093a60e718ee391a51e5427683",
+      "personName": "齋藤 誠",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "千葉県警察本部地域部長",
+      "retirementDate": "2025-03-03",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 29,
+      "corporationName": "日本郵便株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "関東支社経営管理本部総務部企画役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "f68a7bdd5aa8340c7c1a4c29506e6d9596435f756dc05ab0b48e432b5c0aa0c6",
+      "dedupeKey": "341d4fce0e4038000fe55ba51ca73e321004d26e6f6668e9e01655f05fa59fe5",
+      "personName": "高原 清久",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "千葉県柏警察署長",
+      "retirementDate": "2025-03-03",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 29,
+      "corporationName": "セコム株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "東関東本部顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "99835cdefc40641d1de2a46d4be5cfb5822d59db5573bf4eeefc7131e78c4065",
+      "dedupeKey": "5e0473958546036371bd15267b70f6fced9cd5685502a38f8a9f7dd1ea97b4e9",
+      "personName": "田中 健一",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "千葉県警察本部生活安全部長",
+      "retirementDate": "2025-03-03",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 29,
+      "corporationName": "株式会社千葉興業銀行",
+      "corporationType": "営利法人",
+      "newPosition": "総務部顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "9b0d149277bccdc1d865fd2f8ac59fd95b45bf4123008cb7a3e3af565a93c9c5",
+      "dedupeKey": "a6f947d36e5fe8bef72efa65d6d36a567003f326d1d4ea7656f8b74719c8554a",
+      "personName": "右田 和実",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "千葉県警察学校長",
+      "retirementDate": "2025-03-03",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 29,
+      "corporationName": "学校法人東京歯科大学",
+      "corporationType": "学校法人",
+      "newPosition": "参与",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "a75c0f0dd0622fa3b51beea9d4f9fb6d63a218564541b69d95b913ea8c6613ea",
+      "dedupeKey": "3709d5e20070acd6a34d43d05b7f98e41da936781c0ce76a11cb751bace6f558",
+      "personName": "磯辺 芳文",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福岡県小倉北警察署長",
+      "retirementDate": "2025-03-04",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 28,
+      "corporationName": "株式会社JR博多シティ",
+      "corporationType": "営利法人",
+      "newPosition": "社長付顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "09c732c54c578b91f4ef6a19912e451421264cff6d81b77e532e045516a9182f",
+      "dedupeKey": "4ed80590932d774216102fe6c203cfd45bbef4ee20723135f2194fa581ff73dd",
+      "personName": "大津 良祐",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福岡県警察北九州市警察部長 兼 福岡県警察本部総務部付 兼 生活安全部付 兼 刑事部付 兼 暴力団対策部付",
+      "retirementDate": "2025-03-04",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 28,
+      "corporationName": "公益財団法人日本道路交通情報センター",
+      "corporationType": "公益財団法人",
+      "newPosition": "福岡事務所長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "985f5d9788d9bb41defd98177d4d0f322c110dba4bc5f65827635e3ba853dcbc",
+      "dedupeKey": "6ffb2082dcb57bdac724e27f81f57bc9c9400f5db5989ca84dc0cfb50b483c76",
+      "personName": "岡村 成生",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福岡県警察本部総務部長",
+      "retirementDate": "2025-03-04",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 28,
+      "corporationName": "九州旅客鉄道株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "総務部担当部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "cec2e22f22f526dbd67ab1242ff74c10a57a7608a3642e891cced8873020debd",
+      "dedupeKey": "bd593e817a067bc35e66a9591ac135b087febf711d28e60c9e297a91c9a51366",
+      "personName": "南島 彰夫",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福岡県警察本部生活安全部長",
+      "retirementDate": "2025-03-04",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 28,
+      "corporationName": "株式会社たいよう共済",
+      "corporationType": "営利法人",
+      "newPosition": "福岡支店長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "5e253205fd8d8994db022059a89c36a97b0b4d5743147c3a6f58325e1b43af5b",
+      "dedupeKey": "65a7bdacab57a208d31eb6841f6a9ba80d7aa2572bda9519c2984be068b0c703",
+      "personName": "林 礼二",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福岡県警察本部地域部長",
+      "retirementDate": "2025-03-04",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 28,
+      "corporationName": "日産自動車九州株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "人事渉外部部長付",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "1517e6adeb99c61af8a3687ef583fa2ca1b3d78dece1606943f8fc841fd51eff",
+      "dedupeKey": "6db86fabca30fb416c9a8e4dcccfdcf05b28b589260ff5c6b5495069669ad5b9",
+      "personName": "福田 英髙",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福岡県警察学校長",
+      "retirementDate": "2025-03-04",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 28,
+      "corporationName": "日本郵便株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "九州支社経営管理本部総務部企画役（スペシャリスト契約社員）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "6c08e85554f64d40c4e83b4db1b678b5c5144aad33cf9b7b61676b113f5e5a78",
+      "dedupeKey": "40de292e75e8c659880a211b3d901379b0caa766c7bb4a0a9963272eb364fa1c",
+      "personName": "望月 聖史",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福岡県博多警察署長",
+      "retirementDate": "2025-03-04",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 28,
+      "corporationName": "野村證券株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "福岡支店参与",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "0daeff3931c0aed8ec7b1621c5e101911e2f267768268851da3c8911f28c51ca",
+      "dedupeKey": "de06b7cb577eecaf19810b7342ff0de51e63a0dc871e6f919f917fb50384caf8",
+      "personName": "佐藤 雅宏",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "秋田県秋田中央警察署長",
+      "retirementDate": "2025-03-07",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 25,
+      "corporationName": "株式会社たいよう共済",
+      "corporationType": "営利法人",
+      "newPosition": "秋田支店支店長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "ea0f789be7a3cc0aada12645e5c50b76481debe0ba278c5ba600d6ac0ef899b2",
+      "dedupeKey": "e66c66966f25b703654439c28f897a946714bb5825b34be6ac25dd5864ecd755",
+      "personName": "町井 浩一",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "秋田県警察本部刑事部長",
+      "retirementDate": "2025-03-07",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 25,
+      "corporationName": "公益財団法人日本防災通信協会",
+      "corporationType": "公益財団法人",
+      "newPosition": "秋田支部支部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "26ce306b9cb5d4edeaf25ad0c98ebd43094c594daaba9e9748106055d93d356f",
+      "dedupeKey": "7f6deeb9a343708b1f2d573f269febdc489200a808a1aee50ea4d86c4b6235d3",
+      "personName": "河合 潤一郎",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "香川県警察本部刑事部長",
+      "retirementDate": "2025-03-11",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 21,
+      "corporationName": "株式会社たいよう共済",
+      "corporationType": "営利法人",
+      "newPosition": "香川支店長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "8ca259654145bea1c8b0d2df42b46022e00e5206aaee7928ae238c4d64eda834",
+      "dedupeKey": "98ef9f324394e38979248d641266270f1c5e9c56b4cee98960a0b91bfbd4708c",
+      "personName": "荻野 英俊",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "岡山県警察本部刑事部長",
+      "retirementDate": "2025-03-13",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 19,
+      "corporationName": "西日本旅客鉄道株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "岡山支社調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "db4b04f3591524f37af3a34b9ca4fd47e5ee17596ffbbd8b7241560c78c60fdd",
+      "dedupeKey": "1c9280683d12ae5210a6022d6b06a7e996d48e5aaf737b80b3ed53b7b2888708",
+      "personName": "河合 弘文",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "岡山県警察本部生活安全部長",
+      "retirementDate": "2025-03-13",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 19,
+      "corporationName": "おかやま信用金庫",
+      "corporationType": "",
+      "newPosition": "コンプライアンス部嘱託",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "46a1ae1005e45e60013a8c96ebcc14bc212cf9f865337443d794bf6ecfaf825d",
+      "dedupeKey": "4acb373ec41cd0cdffd6cc48d62fd50af6d6d6072a620c465ddbbc07cbd510be",
+      "personName": "山根 勇",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "岡山県岡山中央警察署長",
+      "retirementDate": "2025-03-13",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 19,
+      "corporationName": "株式会社中国銀行",
+      "corporationType": "営利法人",
+      "newPosition": "お客さま相談センター参事役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "772709c9d5b67c241d258c51d2259641d5d6d75cdd736f468ffe06f784a28931",
+      "dedupeKey": "e5f4d1f1be0df58ef7b9778bc2d6f04dbc535a75b6c05c79f4f5beac7e7435e2",
+      "personName": "佐藤 雅人",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "栃木県警察本部生活安全部長",
+      "retirementDate": "2025-03-14",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 18,
+      "corporationName": "東日本電信電話株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "埼玉事業部栃木支店調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "9fc9f44edabc47f0ce4052ca36a26b2a10ea4ae3cb9919a7db1ad2a2e2e855e2",
+      "dedupeKey": "2e940ff94b8a7287818e726fa8cf0e66206b4f5a8b610ee27d92ccbc604ec477",
+      "personName": "髙木 克尚",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "栃木県警察本部交通部長",
+      "retirementDate": "2025-03-14",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 18,
+      "corporationName": "株式会社足利銀行",
+      "corporationType": "営利法人",
+      "newPosition": "コンプライアンス統括部嘱託参与",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "b22c7f98aad92fffbf21d7b0cbfb6e91b33161f07ad9229317c23378b903949e",
+      "dedupeKey": "395354028de9b7a44f859582e8df9cbc664ae28a03438ecb35944f6baa69f96e",
+      "personName": "阿部 吉晴",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "新潟県警察本部刑事部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "あいおいニッセイ同和損害保険株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "新潟支店顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "ff3288ced79b7a39384d82d553a564fa9bb6d1d4daee3fc301f606e93fccdf70",
+      "dedupeKey": "3c03560fe928c2ffc6688b2cd11b9d655dcbdc7e7d9923e5e67cd6f6eff2b888",
+      "personName": "石坂 達雄",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "長野県警察本部警備部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "長野県信用組合",
+      "corporationType": "",
+      "newPosition": "上席調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "53a03f6fa81d477972301d152445fbf19c215cb74fb0e2a4e26a531909fadd6b",
+      "dedupeKey": "8c3ea332097057dd2c3193f2e3c939b423372f39c22873d60efb68ad7af99e1b",
+      "personName": "市橋 貴敏",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福井県警察本部刑事部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "公益財団法人日本防災通信協会",
+      "corporationType": "公益財団法人",
+      "newPosition": "福井県支部支部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "262bf6d0959168a6f8288c2a89e02ac0b691a7e7b4a10fd44cd37b2cb65dbcdd",
+      "dedupeKey": "7cf7bff867ff6abc2506f658177c637bc103086593f5f179e5f463fa0303a244",
+      "personName": "内田 義朗",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "熊本県警察本部交通部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "株式会社えがお",
+      "corporationType": "営利法人",
+      "newPosition": "顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "21a1b789e96523a2cfd5cea66113f7d63ea6dfce451521b20e8e490bf8758946",
+      "dedupeKey": "52065d7bd3b13cde761ccd5a8d47d06860d096c320389bb2590ac71fb0186516",
+      "personName": "内山 竜男",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "山口県警察本部交通部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "公益財団法人日本防災通信協会",
+      "corporationType": "公益財団法人",
+      "newPosition": "山口県支部支部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "fd021e873d69b6464e33536ee3a8fcbe6f940c271b9e66ab466eb10171e22f86",
+      "dedupeKey": "3ab9b94a366c4d43b83e4b1fe5d33a42e6d171ca4dad85f4168677b3436a8a29",
+      "personName": "帰山 尚樹",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福井県福井警察署長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "株式会社福井村田製作所",
+      "corporationType": "営利法人",
+      "newPosition": "管理部部長付調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "8e42886868c10c5ff25104b0d45cb590bb182c0d61d0691df066f9d709a3e67f",
+      "dedupeKey": "852d26f06eb1aa940abd1ef76b80c7fc92936853943a093d6b37389ef484e378",
+      "personName": "川原 重樹",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "佐賀県警察本部刑事部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "一般財団法人佐賀県交通安全協会",
+      "corporationType": "一般財団法人",
+      "newPosition": "事務局長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "b75c2e71c5416b0518aa9be88fdde7e8fb5e82568c7a04e5ddeca14d631cb63f",
+      "dedupeKey": "5b27284853928eea8f3d918f3f120e8638e9d7cd8edea47c995c2ca384a4b4ed",
+      "personName": "齊藤 誠一郎",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福井県警察本部生活安全部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "一般社団法人福井県トラック協会",
+      "corporationType": "一般社団法人",
+      "newPosition": "専務理事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "f955d7ec1a649dfdba1e68a1d16a7769a243875dc5f19b74860c9fbc1b177f21",
+      "dedupeKey": "404e2ed3fe246fb657bf71050286de2968464900fb37eb4ea86e5f1ab096f33e",
+      "personName": "助永 恒男",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "広島県警察学校長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "広島県信用組合",
+      "corporationType": "",
+      "newPosition": "保安本部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "1dacae2597369159cd1cab40b9f38f6e0a1290a22d7b9328e1384b473cc1eaf7",
+      "dedupeKey": "00b4dbc8a04ba0876d887b8d7f0e8ca5277c0d938424d7822ff38679a872f3f1",
+      "personName": "仙田 嘉昭",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "新潟県新潟警察署長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "公益財団法人新潟県交通安全協会",
+      "corporationType": "公益財団法人",
+      "newPosition": "専務理事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "f2ff0078d1d680d3db3ad63d812e6c45ebe9d0c9d3a9ef820d77df9800bc1bbb",
+      "dedupeKey": "ffc99c6c2f3465bf2b8e9ac6ca50503d9efb11152053032e89f9c47d68307146",
+      "personName": "田中 弘哉",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "熊本県熊本南警察署長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "綜合警備保障株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "熊本支社総務部担当部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "45a52940d966207702b9ca149ec64143c3d0a9011ced620071c54369478148c9",
+      "dedupeKey": "850402d15f12d5e40ff88e06d20d26bbc3ebee7f9f777b5ca7880fa44f8838ab",
+      "personName": "中上 敏彦",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "広島県警察本部地域部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "株式会社ゆうちょ銀行",
+      "corporationType": "営利法人",
+      "newPosition": "参事（広島駐在）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "8f581b091d6939559ab72fd45e163452af211775cf59ec21a522288ae4ce37fa",
+      "dedupeKey": "851ce5c9fb612d283c6317fa257a7bf8efe21358ad09509ee37c1cc898fba2aa",
+      "personName": "西岡 達也",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "広島県警察本部刑事部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "広島県信用農業協同組合連合会",
+      "corporationType": "",
+      "newPosition": "保安対策本部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "bed6bee305098205ec9b8c75bd320d7a933087adb1f09e97dff279951526dd48",
+      "dedupeKey": "2d9889ce2a7f6bf8316613488c032515e236beeea2217d98397083d45fa97ae9",
+      "personName": "野口 裕明",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "佐賀県警察本部警備部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "損害保険料率算出機構",
+      "corporationType": "",
+      "newPosition": "九州本部長付調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "b3d3e45ac01f88856f0919b33506c45ee67d59dd7dd40128dcd272b9e5543d57",
+      "dedupeKey": "0ec121dcdcf2ef238e6d8a29601026f302b6e7e55d35e7c33d41193d65703071",
+      "personName": "原田 聖哉",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "熊本県熊本中央警察署長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "自動車安全運転センター",
+      "corporationType": "",
+      "newPosition": "熊本県事務所長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "7fbca9b54124ddabd0f10faa7ab1de5de179e648ab1d3979ad480d82ce8fd6e5",
+      "dedupeKey": "f885bc799ac2986062fee95821cb604338ac0e563e4c6f5d26460c40d90c3a68",
+      "personName": "福澤 政徳",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "長野県警察本部交通部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "東日本旅客鉄道株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "長野支社企画・総務部調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "44e5e6be34f926ad92041a7a3a1925df333eb3153f8af8f67d2ef3fbabfb5830",
+      "dedupeKey": "fd3b69f952a2517772dbcbfdcd13f0ec4e58cf8f093dfcc19eef3a1c2000a573",
+      "personName": "松永 透",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "熊本県警察本部刑事部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "株式会社たいよう共済",
+      "corporationType": "営利法人",
+      "newPosition": "熊本支店支店長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "c352d7af50f9f83a581c3bf9f31a1442998e92227bd90c51c67a8cffef3d6120",
+      "dedupeKey": "e4fd06215ceb5c3b4159a454968ff607ebdeb63b6563731d8853b57872e950e9",
+      "personName": "三上 達也",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "広島県広島中央警察署長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "株式会社広島銀行",
+      "corporationType": "営利法人",
+      "newPosition": "防災・防犯対策推進本部事務局長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "b04dff8a79b5f7e141cc6764f9b33dac2f60bf3978c005f2e4f1c5d6579222a6",
+      "dedupeKey": "06ad4df0c0cf0e99acf8211c922b1f4fbbce03e6810ef9dad0cbf1c9537eaa67",
+      "personName": "吉澤 敏",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "長野県警察本部刑事部長",
+      "retirementDate": "2025-03-17",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 15,
+      "corporationName": "株式会社たいよう共済",
+      "corporationType": "営利法人",
+      "newPosition": "長野支店長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "4946a2eeee47d2c44be1da06cf7c6b6e711392f6a0edccd9154dc73d337cbb9d",
+      "dedupeKey": "d417bde3df3288d22d913c9184e1dd6c3922bd2c97467a9e63297de4621acaa7",
+      "personName": "田村 正男",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "群馬県警察本部刑事部長",
+      "retirementDate": "2025-03-18",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 14,
+      "corporationName": "医療法人社団田口会新橋病院",
+      "corporationType": "医療法人",
+      "newPosition": "総務部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "666bd9bd1e74605eadc34e7ee4fa9cc8778a5e3a24838a7b14fc740e998910e4",
+      "dedupeKey": "36e5823bb21cbdb16b88a0a219e7269ce9b3b3b5f09b7195783575bf1fc091a5",
+      "personName": "田村 宗二",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "群馬県前橋警察署長",
+      "retirementDate": "2025-03-18",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 14,
+      "corporationName": "東日本旅客鉄道株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "高崎支社企画・総務部調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "5a14c1f99f9e3867156958a2905d21afd9b8c14f70a9ce0402612561698464d0",
+      "dedupeKey": "df131541c749dc814766da62a27c6398901e0da46debb3e34f254396265a8db0",
+      "personName": "西山 徹",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "群馬県警察本部生活安全部長",
+      "retirementDate": "2025-03-18",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 14,
+      "corporationName": "株式会社メモリード",
+      "corporationType": "営利法人",
+      "newPosition": "本社総務部部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "cd2e2e7059de532fcde25fa60c232feb596cf2238081429cd0f9adf574ffe6d0",
+      "dedupeKey": "9ad5d4d50e3d2707fbd641ddea04ceb04ecbee8e9e59d7d06d09d9d3fa5c5c99",
+      "personName": "久留米 英樹",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "宮崎県警察本部刑事部長",
+      "retirementDate": "2025-03-19",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 13,
+      "corporationName": "セコム宮崎株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "採用 兼 業務担当取締役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "16f4132cfe6f1d85fb47c7b104220170461279d89e3c5bfdf930bbdabfdd0fc4",
+      "dedupeKey": "e187b299312821dfd726bf38fe1b2349e0b6bb946f3c6611df3c8d5f200dd771",
+      "personName": "湯浅 晴之",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "宮崎県警察本部警備部長",
+      "retirementDate": "2025-03-19",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 13,
+      "corporationName": "東京海上日動火災保険株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "九州損害サービス第二部宮崎損害サービス課損害サービス主任（環境整備担当）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "5febc7630583e35b41dc24ed2b89dee828bcfa1708b2c23389419ad949184965",
+      "dedupeKey": "5f1d60e2ec0bd5c835d2b16def6c62f66abedc3a110c8c6620f162a2d0f86b16",
+      "personName": "秋本 剛",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "神奈川県警察学校長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "相鉄ホールディングス株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "常勤嘱託（部長待遇）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "79bbfc6268394fe54766ee418f56ed69dd6f60379d4616af1ea020bb9155f24b",
+      "dedupeKey": "bedc87e869bd695c6837d572e84cfe88a8f08f33626fd9e0be813d6fe21eff8a",
+      "personName": "石飛 昇",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "島根県警察本部警備部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "自動車安全運転センター",
+      "corporationType": "",
+      "newPosition": "島根県事務所所長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "f6b6131537d353f76303844e327663b1b18da4815597a9425d6ea63658d1395f",
+      "dedupeKey": "35bee481156893c39f5d044f6d26af868ca515ce9f29d24195dd65f2568849b0",
+      "personName": "市川 光浩",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "埼玉県川越警察署長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "イオンリテール株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "北関東カンパニー保安担当部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "32a00f01ddbb9918152910253d27d157ac2ffe821ecdaf97a4753635d82c5c01",
+      "dedupeKey": "117b03c67f58f52c2efdb8aacd8c90096b4b3fa9ea773d771a98a17800ea224c",
+      "personName": "岡本 茂",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "京都府下京警察署長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "株式会社村田製作所",
+      "corporationType": "営利法人",
+      "newPosition": "総務部調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "50ccc5041a9baff73b92ee952d465618ce2c2c3ec212c03a8194f14fbf49cf4f",
+      "dedupeKey": "06c2b3b29eeaa1279f8ae502c64a85da09c55d4b1c4b50279e3e49fd092c7f4b",
+      "personName": "荻野 長武",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "埼玉県警察本部交通部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "セコム株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "76a5a63bdab5c02a2a25883d239593569489449d83d0734f8b52e7dd99fbb30e",
+      "dedupeKey": "6c09b779b8280b241dd989cd1462bba9d3e24cf7ff2486a41dba30fce8e228fb",
+      "personName": "鍜冶 幸正",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "島根県警察本部警務部付",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "株式会社松江浜乃木自動車教習所",
+      "corporationType": "営利法人",
+      "newPosition": "管理者（校長）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "91226187bcb29c8208a510b8cb4b2eed75d7833b4da0c474d1db67e2ab0e531f",
+      "dedupeKey": "13141bfb2d88ca2a1fb272f17c7912ea7ee4aaaddbbec27138a52820b0a427c1",
+      "personName": "加藤 和男",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "神奈川県川崎警察署長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "日本KFCホールディングス株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "66192744d00e11cab28d88ef4cb42811536deb99bb2d1e26231053bc72b85166",
+      "dedupeKey": "5356864ed72a5fbfa6b12d4760cabf6ea36c43f3b7fb27b652db42af8ceedce4",
+      "personName": "上條 浩一",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "埼玉県警察本部総務部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "日本郵便株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "関東支社企画役（スペシャリスト契約社員）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "8bbbd9902d1c2f6b9eace15a1a2b86003313091e79626ff7329fe5d11ad89942",
+      "dedupeKey": "ede9f7ca0a1a8ad60c2c544a8592374aa259b0411883db9b98c6f2457f712607",
+      "personName": "倉林 徹",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "神奈川県警察本部交通部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "三井不動産株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "横浜支店参事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "484f9c14a2677a4d533bc4c5526f83ea63a4f668132d53ade02bac6e91799c2e",
+      "dedupeKey": "e3940704e84757147b0f8ecb4892e593de465278535ac307746c85debc726461",
+      "personName": "小林 千秋",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "神奈川県警察本部生活安全部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "日揮ホールディングス株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "総務担当部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "7f3be214a008d7f212846ca206e1024d788c3d9147f543dc9484c2c580374ed2",
+      "dedupeKey": "df70f5175d85e84484ba4a13362be5531a68ca02ecfdc48ed6e8ae1f563fb328",
+      "personName": "相模 稔",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "山梨県警察本部警備部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "損害保険料率算出機構",
+      "corporationType": "",
+      "newPosition": "関越本部長付調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "1578ce068ef3af6ee1d2725889d4d6aa9d48c87293f5c7585187c70a93bd5149",
+      "dedupeKey": "daee5de58c5591c2a3febcb7f9418ed02a32c39318569bff601e763eb4b3c611",
+      "personName": "坂本 雅彦",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "埼玉県警察本部地域部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "損害保険料率算出機構",
+      "corporationType": "",
+      "newPosition": "さいたま自賠責損害調査事務所調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "4843b8cf00a6f833fbd7901de32dd3a0b4bccffa6a18f930746fcd535861e442",
+      "dedupeKey": "cd2cb5f61e1b0793b2b28d83ef7c943bb8d5a2d1e7658a96691237d9333f8e2c",
+      "personName": "佐藤 拓也",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "埼玉県大宮警察署長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "一般社団法人埼玉県指定自動車教習所協会",
+      "corporationType": "一般社団法人",
+      "newPosition": "運転免許更新時講習所所長代理（上席講師）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "0c44a05f2dca1e1089838bec1fab04db42b1b1e54a20b3e7e389422860852e88",
+      "dedupeKey": "3fcdb917fb67351b87a86969884e68bcab52b7b57ec8f2ad079786a54d55ec3d",
+      "personName": "谷口 剛",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "石川県警察本部刑事部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "一般社団法人日本自動車販売協会連合会",
+      "corporationType": "一般社団法人",
+      "newPosition": "石川県支部専務理事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "22b670925f58acc2a6b4b77b08c883e6abfcf1a722991db9a7f70b89cfc5cd7d",
+      "dedupeKey": "510b493345ca3df33f6b8ab77eafd8d008f861044c4bcef8d823a260ddba325d",
+      "personName": "谷口 剛",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "石川県警察本部刑事部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "石川県自動車販売店協会",
+      "corporationType": "",
+      "newPosition": "専務理事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "1fb3eac801d7aeb783df9a225223f75397e7917242b60ab78e660d21f1262678",
+      "dedupeKey": "a99cdd457c3a981d85b0c77af3cb06318bba3fcf5247a71228ea37aae6bc4c70",
+      "personName": "長 達男",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "滋賀県警察本部警備部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "公益財団法人競馬保安協会",
+      "corporationType": "公益財団法人",
+      "newPosition": "関西支所栗東分室長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "50d3065bd8e341995dd43feae79bc9a9607ba8078c9ade16bd5e4104ee22c8ca",
+      "dedupeKey": "41145b759d42423adb1ceb044f6d1ef63648d30e22c6bcf89b37e536964c73f4",
+      "personName": "塚本 英吉",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "埼玉県浦和警察署長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "一般財団法人埼玉県交通教育協会",
+      "corporationType": "一般財団法人",
+      "newPosition": "常務理事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "05a7b8d26b1837f756acb4090c31183e671f69c0f6f772b37c0cd106af5ae86d",
+      "dedupeKey": "e04f1d0b8233b1a894426241006c8fe32e30b7202e490c06dd7b08bc3779f6e4",
+      "personName": "寺﨑 富美",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "神奈川県警察横浜市警察部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "株式会社日新",
+      "corporationType": "営利法人",
+      "newPosition": "業務顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "a38e95804e518453efc2ad3933e35e223fb666f39b2f3854db96268b024b6940",
+      "dedupeKey": "a40f66d4611e188801c57b14ac98cb35f80828d4c1aca1143b1d71ba137464db",
+      "personName": "仲川 徹",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "京都府警察本部総務部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "株式会社三菱UFJ銀行",
+      "corporationType": "営利法人",
+      "newPosition": "総務部参事役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "90e8401afd85881d1067370f5784ec7b58a99e3fdddfbf2e74b40b1ce278a0af",
+      "dedupeKey": "3fa9573b699701b19801893c61f9aa8dd6648cfbe0a41288b1637d5e0836925e",
+      "personName": "永野 進",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "神奈川県小田原警察署長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "東急電鉄株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "参事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "bda91ca5b630579404c82df2945d5d90e1fb177f9c7b20b675429b83c00c71ce",
+      "dedupeKey": "568b26f51c48c6fb9454fa586d5128397056f18e0f305af0fd5f2616b2bdf9ae",
+      "personName": "野村 正明",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "滋賀県大津警察署長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "自動車安全運転センター",
+      "corporationType": "",
+      "newPosition": "滋賀県事務所長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "7ef8209cc2f83fef771dc67cb0a71b751996513c71c2b77411ce4f55792b3811",
+      "dedupeKey": "ad6c52d06c0c4eea21865743efb1bbd3eae67361f28e8d4c3c0bea2e8eb592e1",
+      "personName": "馬場 真一",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "石川県警察本部警備部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "株式会社北國フィナンシャルホールディングス",
+      "corporationType": "営利法人",
+      "newPosition": "経営管理部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "d06b4562c91e084f2af14da4cda28259d6e7e14f90df54f6da6214b87e76a8d9",
+      "dedupeKey": "6401faa80b67c3cda37216b705d6d69ebb2c3cd1190f82c35eca3a0591a738d6",
+      "personName": "久島 泰志",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "石川県金沢中警察署長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "北陸綜合警備保障株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "営業推進部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "d6c28cbc16e2286cb5a3d975c0cdf64b6c16e3ea4381044f04589e374a1dcc64",
+      "dedupeKey": "3207623bc6a47861795eb1bd52e701c833201c4f1c5d4b46e85eed93abfba3c4",
+      "personName": "平井 親一",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "山梨県甲府警察署長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "株式会社エフ・ジェイ",
+      "corporationType": "営利法人",
+      "newPosition": "嘱託職員",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "e58479d7df6dccc5920236f02c17d5599ee42e79985a8872cb861228a193b44d",
+      "dedupeKey": "5cf5dc557d7819afe7eedb98d51ba00901f0d12aae7ac839ce9e0ea4db30e95d",
+      "personName": "福見 竜也",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "京都府警察学校長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "自動車安全運転センター",
+      "corporationType": "",
+      "newPosition": "京都府事務所長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "00f147f602db25f9aaeee1fed3715963c1058550447856d6133723042a059e8b",
+      "dedupeKey": "817caca42b5337f68165ea3d94a0a0001d8f0f51db6f8cb6215a9ab00a26664e",
+      "personName": "藤原 哲也",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "京都府東山警察署長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "株式会社GSユアサ",
+      "corporationType": "営利法人",
+      "newPosition": "総務部担当部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "dd7e99273588fb95120fd761acce5b73d38ddc9daa10b754b454a6f88fd04ac4",
+      "dedupeKey": "de88db35ca8e3076ba0b663b1f04830940185983c00111449063e14694355af0",
+      "personName": "松永 安則",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "神奈川県警察相模原市警察部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "小田急電鉄株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "嘱託（顧問）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "84d505bc0feac5c01478c9ce2e19d1a5d67bc06e7df5c37bf3bcfff4861f635b",
+      "dedupeKey": "6fd35d2249ab9c574ab57c009b6e8f2b9b0b713efb82547839e87db9b565123c",
+      "personName": "横田 和道",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "神奈川県厚木警察署長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "首都高パトロール株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "神奈川事業本部参与",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "bebdf4c1ba00ace1508ce4b0e1f3310e24cad38f7915d376624354c6cab435ff",
+      "dedupeKey": "8a04522d78170b887f22bef178f27ad073323010a5c93516595be9e56502a062",
+      "personName": "和田 弘記",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "山梨県警察本部交通部長",
+      "retirementDate": "2025-03-21",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 11,
+      "corporationName": "株式会社ドコモCS",
+      "corporationType": "営利法人",
+      "newPosition": "山梨支店専任部長（渉外交渉）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "da5c9ba9cbfe9f9ec523ee2544d86c38bb0b4b832ed3d9c040cffe318be229d5",
+      "dedupeKey": "86dbfa04d30add4d99b539baff71ee5d7e2a0fe5ef66c233764ae580a6b5980e",
+      "personName": "板垣 靖志",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福島県福島警察署長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "公益財団法人日本防災通信協会",
+      "corporationType": "公益財団法人",
+      "newPosition": "福島県支部統括支部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "7cddb70c1f82a929ca0120168f555cdbcaacc49b8c537fcc447c2e2e706cdc72",
+      "dedupeKey": "7f448c94cb3dd019b77198c16891576afc6737af902ea8364634e1c75393753d",
+      "personName": "遠藤 勉",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福島県警察本部刑事部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "株式会社東邦銀行",
+      "corporationType": "営利法人",
+      "newPosition": "総務部担当部長 兼 人事部担当部長 兼 コンプライアンス・リスク統括部担当部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "b67e9bb00457efb0bd68ccbf7f22b3b40ad45c2cbd774a1fde5d448dc6f58fb0",
+      "dedupeKey": "98b72075b7062f2b6b92292b997c6ca093c9bab27405f45e2abffef2b91986f9",
+      "personName": "大林 昌弘",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "三重県警察本部刑事部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "一般社団法人三重県安全運転管理協議会",
+      "corporationType": "一般社団法人",
+      "newPosition": "専務理事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "6b20a710fdd1ff816396b7cde7e0bd2095c41d801ee99be3f59f85feeecae32e",
+      "dedupeKey": "64413f837942f63b6953654cc97556e04e25bfbbbda12d74e5df549965bf6ad6",
+      "personName": "岡﨑 健一",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "北海道函館方面函館中央警察署長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "株式会社北陸銀行",
+      "corporationType": "営利法人",
+      "newPosition": "管理担当部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "f1b0a6f8c2fed393a1eab2789087ec13b98b04150e9bf1bc692424c7af66694b",
+      "dedupeKey": "73dc656df81df9be03bd7c4ec0b1ec0f175359cd7c949ee8f79acecb99993ecb",
+      "personName": "小田桐 勝行",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "青森県警察本部刑事部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "株式会社たいよう共済",
+      "corporationType": "営利法人",
+      "newPosition": "青森支店支店長代理",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "104090990b5f8891865a754447fd8e19d89d4643ffe072781b4b00cf554b2b39",
+      "dedupeKey": "1c5d1102088a17599409372af0d0c222a27f08e35b460b8ef61450aeb392ebb9",
+      "personName": "笠田 孝二",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "鳥取県鳥取警察署長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "自動車安全運転センター",
+      "corporationType": "",
+      "newPosition": "鳥取県事務所長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "43975fa726f6cf87456b700f088c5d93b450a43c15843abacd3e600cb59d2fe2",
+      "dedupeKey": "0527be7878ccf100f3969557b2237a84a5d04d47aeef15b0fe8a2206a9736592",
+      "personName": "金﨑 将樹",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "岩手県警察本部警備部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "公益財団法人日本防災通信協会",
+      "corporationType": "公益財団法人",
+      "newPosition": "岩手県支部支部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "8f4f8c749cf8500b3d34d7f494b5886e0b97cb30a1c5ee4a3bb2d6dc91f93f08",
+      "dedupeKey": "f4e594f67a06ad50280e4c58ad742dffe1ba5ccd3eaa6b358da70ec81a71f7d5",
+      "personName": "菊地 健司",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "北海道警察本部総務部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "伊藤組土建株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "18514744354fb71c40a871bc0564cc039d4eabc34be41938d131bdaff1d17db9",
+      "dedupeKey": "871a33a0d9e68851a3f91489a96c403dfc3461ceaa8e3837642185135af8fc72",
+      "personName": "工藤 昭幸",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "青森県警察本部生活安全部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "一般財団法人青森県警察協会",
+      "corporationType": "一般財団法人",
+      "newPosition": "事務局長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "5f21f727b3c0bb96917fefe2d9b08edf75089f7158dad49ca84c2a99687ec26b",
+      "dedupeKey": "ac5d7238642f7a4e7b5ebbf76e8f6dc6bfa2ce4b3af90004b493eee4f5d861a9",
+      "personName": "車 康之",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "長崎県佐世保警察署長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "株式会社JR長崎シティ",
+      "corporationType": "営利法人",
+      "newPosition": "総務部防犯担当部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "fef1f46d94ac8a3597594da6be6fdcf7229d1962ee42cb7a34392dee2b230d56",
+      "dedupeKey": "ed70a96f56a5430645dbffe6a81243eae4d4055656717d4e717d77f3a8958518",
+      "personName": "車 康之",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "長崎県佐世保警察署長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "九州旅客鉄道株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "長崎支社非常勤",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "ec9fca922ea764564865f873464f81e150127faf03c0795ed0305d972f0d401f",
+      "dedupeKey": "f35c247ec8ade642f768e3c8ee4862ac6f59b43312a57f03c40167337214d701",
+      "personName": "斉藤 栄誉",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "青森県警察本部交通部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "東日本電信電話株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "宮城事業部青森支店渉外担当部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "4e7660f542bdbe767339c13eb24ab3a54e81e43b119f179cd41e8d24f3af111e",
+      "dedupeKey": "4402d0d632578d2392ec5d9767cb93208904e0a4d4033b2f2443cfa8f1215a33",
+      "personName": "多田 浩之",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "長崎県長崎警察署長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "自動車安全運転センター",
+      "corporationType": "",
+      "newPosition": "長崎県事務所長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "b5086f4d3647a6ceb4482e88921b9f499db6a1561e3337734922b9bb3faf648a",
+      "dedupeKey": "fe7db92db6d19ae12061513570a9c7ec55f62b17da7d3bda9fb6b0d7265b5ea5",
+      "personName": "仲田 亮",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "愛媛県警察本部生活安全部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "愛媛県信用農業協同組合連合会",
+      "corporationType": "",
+      "newPosition": "参与",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "c2ee8091487dc62b31d6eec7547689a788d3880e67c391cbb29e38874769a2d9",
+      "dedupeKey": "6eed7f1e505377962ad350dbb4aee25c56b87a616d07a4b5dec7cbe4e1194be3",
+      "personName": "中山 健治",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "青森県警察本部警備部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-05-29",
+      "waitingDays": 66,
+      "corporationName": "一般社団法人青森県指定自動車教習所協会",
+      "corporationType": "一般社団法人",
+      "newPosition": "専務理事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": false
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "72154b00233c9f3c5d20ab04ca354048aa99b0c9d943db98baa9a5f5006c1e25",
+      "dedupeKey": "0eb3260fb4a0c7f6156edace52606c6f2fb2649937f4f20f5bf28994a73c2a81",
+      "personName": "野手 敏光",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "北海道警察旭川方面本部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "Rapidus株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "オペレーション本部オペレーション本部長付",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "a5d5c4b9612c936051b1e68c52c88e5c8952dbee814fc5ad9933601c5e9c213a",
+      "dedupeKey": "a2bd3c78551ccb642657f4a867a4fa8d0fb45992310f44aac9388cd1a4bde93f",
+      "personName": "早瀬 直樹",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "愛媛県警察本部交通部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "株式会社たいよう共済",
+      "corporationType": "営利法人",
+      "newPosition": "愛媛支店長代理",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "cb592bbe3529d62220624a127e610f97d05c7305454bcc79421e47d8f87cc59e",
+      "dedupeKey": "045602ce064e9c562a56a6b543d8bbacd77288f8265ddda57cbbabee981ee171",
+      "personName": "久田 悟",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "北海道警察本部生活安全部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "株式会社たいよう共済",
+      "corporationType": "営利法人",
+      "newPosition": "北海道支店長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "2140bd2e7b01ad27aef5e4dcff5bc24a7dd6a12c8ad371bcc6df62233b8fbe5c",
+      "dedupeKey": "130752fdc46e78bfd5c252eeec021939de0594db762bb2ce7920f3a0260d24aa",
+      "personName": "藤原 陸実",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "北海道警察北見方面本部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "自動車安全運転センター",
+      "corporationType": "",
+      "newPosition": "北海道事務所所長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "3e84b832a1f54bbdccd8537f074158d003598da8c4881dd1e87e4a44a1716768",
+      "dedupeKey": "4e487c73cabbf2d106dc15171939da5e8d6332597614915cfc9ed0efd7125d51",
+      "personName": "保科 直樹",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "福島県警察本部警備部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "東日本旅客鉄道株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "東北本部企画・総務部（福島支店）調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "68e66c1cfd68d2a4c28e9f4a2cd140937414c14ada16eb5de1393d095da1be30",
+      "dedupeKey": "0b4498ff0b36622299563e0450360431c428c4268a619e5cccab72c1eb01f0f2",
+      "personName": "前田 貴寿",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "鳥取県警察本部刑事部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "学校法人東雲学園",
+      "corporationType": "学校法人",
+      "newPosition": "イナバ自動車学校管理者",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "c0f2ca105d47b6f89b90e3ea54bd30cc150440a3ef378d63cb07c2a5bc01188e",
+      "dedupeKey": "5ede4584889e2c9798f466109b20f79efb9745571d87b89aecb05451873fcfc5",
+      "personName": "見世 明久",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "青森県青森警察署長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "株式会社青森みちのく銀行",
+      "corporationType": "営利法人",
+      "newPosition": "業務顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "171cfbc0308511f2d8d48c6637a378e12e537f7bb420e8a7158a122d200f2a7c",
+      "dedupeKey": "443d823600861338c7b6ec39dcf01b963213d5117baa6288f5a84657b47e939b",
+      "personName": "山本 清昭",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "鳥取県警察本部交通部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "株式会社ドコモCS中国",
+      "corporationType": "営利法人",
+      "newPosition": "鳥取支店渉外担当専任部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "c7448fb03a111edc21b0dd50632fb53bfb44eacf18cdfafb5b054c00773d95cd",
+      "dedupeKey": "39b549f114b1eb7d5d6370d1f773fcb55cb39cb33a39abd5b47de8a7e4875040",
+      "personName": "渡邉 良浩",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "愛媛県警察本部警備部長",
+      "retirementDate": "2025-03-24",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 8,
+      "corporationName": "太陽石油株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "四国事業所環境安全部付部長待遇",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "d38d8b0002e8733d3f0dd572ab8718948819292fb6385b1ec69597ba18cf575f",
+      "dedupeKey": "bfa6ca962a0d0a45ebc023e75acf2ab500ce37aa7984a2e972d85a08ecef9163",
+      "personName": "川村 剛",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "高知県高知警察署長",
+      "retirementDate": "2025-03-25",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 7,
+      "corporationName": "三井住友海上火災保険株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "損害サポート特別嘱託",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "cde6972f3e25c23188767df6e64d7e1bc520902dc97f49b4c2c057e39cb2c018",
+      "dedupeKey": "32b34571ee4ab3aab96d0c91ee50fbd3e9c2e56ed1052402ad1d70578fc74129",
+      "personName": "北村 昌巳",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "高知県警察本部警備部長",
+      "retirementDate": "2025-03-25",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 7,
+      "corporationName": "株式会社高知中央自動車学校",
+      "corporationType": "営利法人",
+      "newPosition": "専務取締役 兼 校長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "f7688ee8c9dc2b2323d00e0b718d05f28960cf11c00204b8b24e0d409d48046d",
+      "dedupeKey": "60e4c7278933410807a683ee067f935592bb5483c0a8ef784b69e3eadae9d275",
+      "personName": "高島 秀之",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "富山県警察本部交通部長",
+      "retirementDate": "2025-03-25",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 7,
+      "corporationName": "関西電力株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "北陸支社参事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "8c310cb5767bf37c6408a94120c5b1852289c8ad635c2dcd90ff7706a1a0b060",
+      "dedupeKey": "eeb15c217efd22e7b16ff349a28abc271f482c0e86e9a28276316857c05c0202",
+      "personName": "宮島 秀和",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "富山県富山中央警察署長",
+      "retirementDate": "2025-03-25",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 7,
+      "corporationName": "公益財団法人富山県暴力追放運動推進センター",
+      "corporationType": "公益財団法人",
+      "newPosition": "専務理事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "acb8d3c0b572f5702141419ebc60049e61755f55a2543f99b2c86a8dd0273531",
+      "dedupeKey": "1015dcb0fd2701d5c00aa9d67bdaf40fcec2d474d0af2f5f4ccfe75281b40b38",
+      "personName": "室津 康博",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "高知県警察本部刑事部長",
+      "retirementDate": "2025-03-25",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 7,
+      "corporationName": "公益財団法人日本防災通信協会",
+      "corporationType": "公益財団法人",
+      "newPosition": "高知県支部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "2f1c2e89dc3d52de52e5760b3da134e5f3228d04713c2a0bd1247d53a152355c",
+      "dedupeKey": "d8f46cc450cc24c19a13a7d10bce4c708ac1c12a81176a29cca73706fe4266e4",
+      "personName": "柳瀬 泰明",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "高知県警察本部交通部長",
+      "retirementDate": "2025-03-25",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 7,
+      "corporationName": "警察職員生活協同組合",
+      "corporationType": "",
+      "newPosition": "主幹",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "e93c8469418e4986afe2a4296741aafee91e4979d2202d25eab0b4ec27c7626b",
+      "dedupeKey": "e706aa5da37977044632e26641b1999ffd3ddc35decbdb68379e625d16b4e142",
+      "personName": "安里 準",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "沖縄県警察本部刑事部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "沖縄土地住宅株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "相談役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "0c0aa61cf4699ad7994cc272b9da4a4946b6f89bba0657e0cab67e10a60c8ace",
+      "dedupeKey": "3f76ef0238e980803e0e53e3067cdb7d7015b1ca80622da567a1908d52bf3ff3",
+      "personName": "奥田 栄男",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大阪府警察本部地域部参事官",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "日本郵便株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "経営管理本部総務部企画役（近畿支社）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "c01e9578d3480226c080e925cadc5d0b030eff0a0779c758197e8caddaacf657",
+      "dedupeKey": "ab5fb45f87ca404b93d0379a280dc83685532614e4311076989801a5262f1451",
+      "personName": "香川 剛志",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大阪府警察第四方面本部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "自動車安全運転センター",
+      "corporationType": "",
+      "newPosition": "大阪府事務所長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "e514049b2eea75bce706a8893f01bc52921d722fd5da789a1642dcb306036299",
+      "dedupeKey": "f08d78961528931ae6b3176fa3fe840ac9423b62e62bcd55cbc710f2ea0c6b47",
+      "personName": "景山 健治",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "愛知県一宮警察署長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "一般社団法人愛知県警備業協会",
+      "corporationType": "一般社団法人",
+      "newPosition": "専務理事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "dbb7e364ef23b8be7a833cfcbe3bcb43dc00b1a6ae7a532ee6ba41276c217e6e",
+      "dedupeKey": "5465869fed7bf60f7f19572bec0368c94280dacaaa04d2f59817f0712e6e2f2b",
+      "personName": "加藤 久幸",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "愛知県千種警察署長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-05-01",
+      "waitingDays": 36,
+      "corporationName": "愛知県警察信用組合",
+      "corporationType": "",
+      "newPosition": "専務理事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": false
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "8daed24efb7296699a6bd2757b9878c3c9f5b863b19f3d0b620753dfd2afafab",
+      "dedupeKey": "5ddbe6189b035d01c6d66a7ef0f46e1c620a2f7b92bd62ec0ca499f9d05d816e",
+      "personName": "河合 竜司",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "静岡県警察本部総務部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "静岡鉄道株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "e022f8558788132a64447fe329634835ace056d5f2b982535790041fb115d28e",
+      "dedupeKey": "326ebdea264e6c47228a81ce6eabd2e58588b3ea20ee7b2441ac2a0b951bef11",
+      "personName": "河野 清仁",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "愛知県警察学校長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "一般社団法人愛知県トラック協会",
+      "corporationType": "一般社団法人",
+      "newPosition": "常務理事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "6197ecfb964e8b96e3d3d0689c78948ea522aaefafe893364191c6b4862b2812",
+      "dedupeKey": "ddf094b1bfff984841427851442b9bb125d15ddadafe2787cde2d86bf1705e22",
+      "personName": "小林 洋一",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大阪府警察本部生活安全部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "積水ハウス株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "総務企画室長付アドバイザー",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "05acb5105d7d898f1770bc67b51bbe9c2de5194e2ed14d3f72c360190a73ecc1",
+      "dedupeKey": "8ac628928d9bb07bb16d7c49898a38f39b49ea4e134335e59c30f7edea0e4214",
+      "personName": "佐々木 好三",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "愛知県警察本部警備部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "株式会社豊田自動織機",
+      "corporationType": "営利法人",
+      "newPosition": "参事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "e199bd293828a133a4417539983f1ed9c70aa1114efba6f6cfd63c0c25917844",
+      "dedupeKey": "032d117db70a31e3692193e2b63d3d602e11e5b780b17db7ccee499687397d97",
+      "personName": "鈴木 彰",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "愛知県警察本部総務部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "野村證券株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "参与",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "30e321ed341365cb1e5a9cb12a4d756c9bf008fe0f67a25060661b92503d9fab",
+      "dedupeKey": "3e82bca5ea2a7582dca81ab443b464c4e85fe011f52579844073dae2cc8d385e",
+      "personName": "髙橋 誠",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "静岡県警察本部警備部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "セコム株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "静岡本部顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "21ce417de0ea83b4e74525d39f572710546ab2fcc6f918876f8d429360643fc6",
+      "dedupeKey": "001904f4bb057b775b5026e1185f47d9bb0ba4ffa71ab827c4930c740f682eaa",
+      "personName": "田畑 修治",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大阪府警察本部地域部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "セコム株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "顧問（大阪本部）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "c92f4b984bfad38b25f83e6c122029b9c2d6b6faa9295b0edd1b1886cd0b20fd",
+      "dedupeKey": "ad6eb3dc987d11fb83e2fe65f94c280feca22795cef04847ab7bd9c4537b34b1",
+      "personName": "辻 英樹",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大阪府警察学校長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "株式会社博報堂",
+      "corporationType": "営利法人",
+      "newPosition": "関西支社顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "3491ed98121fa8450632827ec07af42ea92456c9e4bf64987428539eb3379238",
+      "dedupeKey": "995d9bf6a3154a5f7ebcf5eca06de09a9b0244a7a60cba59e8d7e60967a8835b",
+      "personName": "利岡 孝一朗",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大阪府警察第五方面本部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "株式会社たいよう共済",
+      "corporationType": "営利法人",
+      "newPosition": "本社審査部付部長 兼 支店長代理",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "17d50989f9bbafa3c5afa8930d59856fa8aa2d269d34d013fb2501d05962a4ab",
+      "dedupeKey": "1414468873ca160d20aadc729afbc178c0eed2aa8b1b35390d31d88011618a9a",
+      "personName": "西平 隆",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大阪府西成警察署長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "公益財団法人競馬保安協会",
+      "corporationType": "公益財団法人",
+      "newPosition": "関西本部調査部上席調査監",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "40c9ac271c661abfad9f987f1d04418ac3ace733a7f1796fc73833c6b2980c8b",
+      "dedupeKey": "9c5dccd6155792e7c786a565bb45d61f30b24b2894495a9f63358f29f5b763fb",
+      "personName": "野村 喜之",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "愛知県警察本部交通部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "愛知県自動車販売店協会",
+      "corporationType": "",
+      "newPosition": "事務長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "26f5d14f0ab49bb0a1af97cd3225b2d0cf8d83f15937632afa18fae779585c75",
+      "dedupeKey": "2e23969b1259431da958468e60b01af044fe8d3b75dcf233765b38deff875185",
+      "personName": "野村 喜之",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "愛知県警察本部交通部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "一般社団法人日本自動車販売協会連合会",
+      "corporationType": "一般社団法人",
+      "newPosition": "愛知県支部事務長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "8d1bc2ee9c5d5daabb01580b232e412230bf8b91b8da6d9fd6af33a301a7500f",
+      "dedupeKey": "97f750898b7ee75776430b7072f72cbbb99a2cf0328fb74f58ce2907b4a2c4ef",
+      "personName": "平井 伸英",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "静岡県警察本部刑事部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "公益財団法人日本防災通信協会",
+      "corporationType": "公益財団法人",
+      "newPosition": "静岡県支部統括支部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "84a79f268df455954008b3e5bbde885a8746680d2bf1eb351df9b78102d2582a",
+      "dedupeKey": "ebaf005632d7545a7e887dbf508eadcb8995910ac427481664af453290922055",
+      "personName": "前田 時彦",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大阪府警察第一方面本部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "全日本空輸株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "参与",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "228cf02feabeed1b64b8e1e8f6c8c180f265b22aed0ad1b4113c5a61c3c4c034",
+      "dedupeKey": "fcf0cbe8252f7a44a2f2c118e3b7a92521c5c5c19d3561681f48f0d7c7a7ff18",
+      "personName": "宮﨑 亘",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大阪府警察本部総務部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "西日本旅客鉄道株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "近畿統括本部阪奈支社調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "f62d36d09bf6d2462dda09ad816d1f75a6c867620ffd521aae5316065f0525e0",
+      "dedupeKey": "0fdab5d1578922914c566abf1e64d766e41d7cf895c8c075ec9984870ce0cb9c",
+      "personName": "森實 昌宏",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大阪府警察本部警備部参事官",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "株式会社三菱UFJ銀行",
+      "corporationType": "営利法人",
+      "newPosition": "参事役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "a70ba9e71ecffe1d59f0295aaa6a40dab8f026922e1b6a556c204b628cd38842",
+      "dedupeKey": "ace1da1bfdcc6f31ef5d30f0a58c5f2800f01cdb8326e4809f60aa93a031a48d",
+      "personName": "守部 泰裕",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "愛知県警察本部生活安全部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-05-01",
+      "waitingDays": 36,
+      "corporationName": "株式会社デンソー",
+      "corporationType": "営利法人",
+      "newPosition": "参事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": false
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "8672e4dc67c146f924ca121b7ea94211a70691314c017821e71ddc689d7f91db",
+      "dedupeKey": "a62e7c6f74e7c4d4c6e3f6ac056d06cd86bbfee3f676d9291f19b91d7fb11b22",
+      "personName": "山野 聡",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大阪府警察大阪市警察部長 兼 犯罪対策戦略本部長",
+      "retirementDate": "2025-03-26",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 6,
+      "corporationName": "株式会社阪急阪神百貨店",
+      "corporationType": "営利法人",
+      "newPosition": "総務室専任部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "3f3f07671b472290ddc41edd47109f231c5ea842a9c698677d933a9f9eff50de",
+      "dedupeKey": "03b5c2eada62dfdce671ae199e6ff21472343b7541ec6b7bce4fa4a3a9381f29",
+      "personName": "伊藤 博文",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "兵庫県警察本部警備部長",
+      "retirementDate": "2025-03-27",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 5,
+      "corporationName": "西日本旅客鉄道株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "近畿統括本部兵庫支社調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "2e287df758c42d55f78d6480c794976b743c48e9cb00478b02970ab19c6f4a07",
+      "dedupeKey": "82453e1c8ac4e9dd78f4a7be1aae06fd986f50b7204410ffad2d347845914bbf",
+      "personName": "大石 洋己",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "兵庫県警察神戸市警察部長 兼 兵庫県警察本部警務部首席監察官 兼 第一方面本部長",
+      "retirementDate": "2025-03-27",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 5,
+      "corporationName": "株式会社メディセオ",
+      "corporationType": "営利法人",
+      "newPosition": "顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "7bfdad9625f7bf480d6ad24262ec8ef1a01cbc21a6566ceab11a887a0b180609",
+      "dedupeKey": "2e8ed50d9f2164e8bcb6bcf854079afeac85f44507ea69f3c0dd74d9b5c132ec",
+      "personName": "大垣 博資",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "兵庫県警察本部総務部長",
+      "retirementDate": "2025-03-27",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 5,
+      "corporationName": "株式会社神戸製鋼所",
+      "corporationType": "営利法人",
+      "newPosition": "顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "686c99d9d59f8da90d29b5ceeaa45f3ae5ccf5e12338fee01bf28db1accc3313",
+      "dedupeKey": "12c9e2f0c847d6955f963451e4376828f501bc4ad1c7110b56c6c882dc4d47db",
+      "personName": "中野 誠",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "鹿児島県警察本部刑事部長",
+      "retirementDate": "2025-03-27",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 5,
+      "corporationName": "公益財団法人慈愛会",
+      "corporationType": "公益財団法人",
+      "newPosition": "危機管理室長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "ee88bc302e21d0ea7d6b46e4e661d9715bb1ff43fd26b0c73b89eeb3f5a6ce6d",
+      "dedupeKey": "88a65a6549498c18c393784565789e4212dd9d2e4a79d84433031fca7361850f",
+      "personName": "橋詰 英夫",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "兵庫県警察学校長",
+      "retirementDate": "2025-03-27",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 5,
+      "corporationName": "日本ユーティリティサブウェイ株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "関西センター課長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "473466114c9e0f34e7d10703c084a88f1cbc6849710db08ea108533d6f994774",
+      "dedupeKey": "6d55713f0abcf87ac2f520046db695f977c17ff8a7151fbb55d4d3515c2ee819",
+      "personName": "蓮井 賢一",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "兵庫県生田警察署長",
+      "retirementDate": "2025-03-27",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 5,
+      "corporationName": "UCCジャパン株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "総務本部参与",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "9bedd3a29da6debe40c77d9682c0db468bd557097388d523216f28ca95034731",
+      "dedupeKey": "690f6596c14b524dd19e81626dea22975ed871a38172d2dba55e76648ca4cea9",
+      "personName": "真鍋 克巳",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "兵庫県警察本部地域部長",
+      "retirementDate": "2025-03-27",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 5,
+      "corporationName": "株式会社アシックス",
+      "corporationType": "営利法人",
+      "newPosition": "顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "2be7b1a8e37fa2cd402bf6b8513443221d3b34f48a97d4cf62f46f474ed390be",
+      "dedupeKey": "97d35f292f0e5b7ef75248c75efff92a553bdc836b0bf22d4f4c46c727979427",
+      "personName": "南 茂昭",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "鹿児島県警察本部生活安全部長",
+      "retirementDate": "2025-03-27",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 5,
+      "corporationName": "公益財団法人日本防災通信協会",
+      "corporationType": "公益財団法人",
+      "newPosition": "鹿児島県支部支部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "74427e13f89a25d2dd4d59571233199b20d74f92c1aa91906393b37fbb1b76aa",
+      "dedupeKey": "995de6184fc8ebc4d49ecdfc281b0b64faf22297b55ec36c36eab56b7263b25d",
+      "personName": "阿部 徹",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "宮城県警察本部刑事部長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "株式会社ゆうちょ銀行",
+      "corporationType": "営利法人",
+      "newPosition": "参事（仙台駐在）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "53c47ca16ea1873a0e6d1326168f76e75f99b738756ac8f8e49c266194d40132",
+      "dedupeKey": "ba13e7f13d2c3e2403374c7fd2b97eeb33661932a791b43e0b7bba56a6222108",
+      "personName": "板宮 伸司",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "宮城県仙台中央警察署長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "清水建設株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "東北支店顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "55a86f486bfb1111c4f2a4cd9ef1b6c2fbf94f556ae7de55513eec5ddabe9dfb",
+      "dedupeKey": "9bcf17226396327ac758c0689fd355eb594c13f151800288c67b9046de61aa20",
+      "personName": "小畑 浩康",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "奈良県奈良警察署長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "シャープ株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "渉外担当参事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "e5b76928c57377b6d6ccc507491ab96ea28fc1d98460e577e6c251855d8b4182",
+      "dedupeKey": "9b3c20d46d0d551c446e97fafa62b6c82d9c89ed53ab3ca2834c3c73b9a681f9",
+      "personName": "葛飾 孝彦",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "岐阜県警察本部生活安全部長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "株式会社たいよう共済",
+      "corporationType": "営利法人",
+      "newPosition": "岐阜支店長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "e4978c7f05670c170380f0ad66cf1e7112a2922e561c4cb48d040a0a9d3c71c6",
+      "dedupeKey": "3c34b8115568061ffc8cd340803c278d091c8d4e0150eb2971b72966348f4690",
+      "personName": "小森 正彦",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "茨城県水戸警察署長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "セコム株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "11e7bed16425c5be61d0afc78dabb7623758ce0abf3339546b7db131069dcc3e",
+      "dedupeKey": "977557419019c7e13ddf76d536c47af113793793fbf7d928cf22fc84270d5bf9",
+      "personName": "櫻井 検二",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "茨城県警察本部地域部長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "株式会社常陽銀行",
+      "corporationType": "営利法人",
+      "newPosition": "庶務部嘱託担当部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "8fe2d56c6d67d486de1bc646583e3637ac81414de5716d6f55733ba32df62565",
+      "dedupeKey": "20bffb9321c55752075b65469c2a24b3771874bbadc9aa408bca9e5b48ae533a",
+      "personName": "佐藤 孝一",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "宮城県警察本部警備部長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "株式会社大林組",
+      "corporationType": "営利法人",
+      "newPosition": "東北支店総務部参与",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "920a486921546a12b3ad573e1539040f28e7515728fa8bdf44043b413ca1caef",
+      "dedupeKey": "5ce4cdea363f1ad3be22a9bde3eb65bb4860a8c47862c68cc95281fa2845d4f9",
+      "personName": "鈴木 孝彦",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "宮城県警察本部総務部長 兼 仙台市警察部長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "野村證券株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "参与（仙台支店駐在）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "e1bd5ade6088d1a445993574dcbdeeed52873b3c91da6d1219333d45116c389e",
+      "dedupeKey": "1313ee32b9f5a0c692eba035b25b685aa56d77d26043471abc4046ad84b4e471",
+      "personName": "砂町 朗",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "宮城県警察本部地域部長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "セキスイハイム東北株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "顧問",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "48888663f395537620450088d7fcb5dc106436c7d42ceae0b6d77ead9129da62",
+      "dedupeKey": "1bd992eb08019a337b8f8a135bdbb7c6bf02c6164596c918ede2f2636166b244",
+      "personName": "立石 薫",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "岐阜県警察本部刑事部長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "学校法人聖徳学園",
+      "corporationType": "学校法人",
+      "newPosition": "聖徳自動車学園校長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "694ab7a49e53d222f0ff1e24097cbca6eee83e41b3d7ee800eda15554bc7d0fb",
+      "dedupeKey": "2d915b37a67ab8d23b37fc23422a2fe46f57811293dcac0ff59d293e5f628648",
+      "personName": "松井 高志",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "奈良県警察本部交通部長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "関西電力送配電株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "参事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "317fcc2663924e86f65ed95d1559420d4a73771bf47b336af965f49db900a99c",
+      "dedupeKey": "2988e165513150e6a1a44d40ba0e9f3064266e27fece92b22c687ea46ceb1107",
+      "personName": "山田 代幸",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "宮城県警察本部生活安全部長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "自動車安全運転センター",
+      "corporationType": "",
+      "newPosition": "宮城県事務所長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "5dfc84dc413f871aca25e0da94485514c4c04541e4872961722fbc717a351b97",
+      "dedupeKey": "8dac64197bf04b03fc124b5a930bdbeeb14b7e87defe6f87b56c71951d6ea5d0",
+      "personName": "山野 勝彦",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "奈良県警察本部刑事部長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "株式会社たいよう共済",
+      "corporationType": "営利法人",
+      "newPosition": "奈良支店長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "19b5e0d26110362fff74ad8a27c31e941129dd2bc1ab63aa92068a3eb00bd2a6",
+      "dedupeKey": "381155149deb45e3ecc79fe960f89f59745f031539525c9652088d5001d3f52b",
+      "personName": "吉田 浩司",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "岐阜県大垣警察署長",
+      "retirementDate": "2025-03-28",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 4,
+      "corporationName": "岐建株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "調査部部長",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": false,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "e7a6adda3c0870512ff0d3ba85cd77fd37a2c7ae47d43a47618f8cce8c3f072f",
+      "dedupeKey": "33d0d3f019215d05c43d59ca9856f874d2104fbf6f5cdda95ca6b2f4f9c2643a",
+      "personName": "足達 竜二",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大分県大分中央警察署長",
+      "retirementDate": "2025-03-31",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 1,
+      "corporationName": "株式会社三井E＆S",
+      "corporationType": "営利法人",
+      "newPosition": "大分事業場主管",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": true,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "48bb3c7f33d44f5f1d56680363f800fb859d4265c64478678aee142699adfcd5",
+      "dedupeKey": "3ac2f262bebf1d7e6aab912846d9d467e83590337cab7610cd6f29bde113819b",
+      "personName": "生原 敬",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "徳島県徳島中央警察署長",
+      "retirementDate": "2025-03-31",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 1,
+      "corporationName": "徳島県警察職員互助会",
+      "corporationType": "",
+      "newPosition": "非常勤職員",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": true,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type source column was not found and could not be inferred."
+      ]
+    },
+    {
+      "rawId": "1887aa4bcf29a934e650fd37f76bd6f166d376579fb368e4d8a83da6c1af4461",
+      "dedupeKey": "713082142ca3534a3c082ae096eea2fc7d312bc60ac891f14dae615a9123e995",
+      "personName": "川井 伸",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "山形県警察本部刑事部長",
+      "retirementDate": "2025-03-31",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 1,
+      "corporationName": "東北電力株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "山形支店調査役",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": true,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "22017dbe0cac520179153e5d22dc72aeab96711f973cfb52c1f1ce4f3cb12c39",
+      "dedupeKey": "6d4b06c095a82a0ae0af0985883f322fb930ed3666f4bd57b00f58366d7959fd",
+      "personName": "幸野 俊行",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "大分県警察本部刑事部長",
+      "retirementDate": "2025-03-31",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 1,
+      "corporationName": "株式会社トキハ",
+      "corporationType": "営利法人",
+      "newPosition": "理事",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": true,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    },
+    {
+      "rawId": "8c8e8530950541d78669166f3b0b77c19fded9782ebb9270d92c93ef9d7a47f3",
+      "dedupeKey": "2a5811575288981319054a5abd67d5e7f375e52f7cc534d71fc2a08fa953725b",
+      "personName": "多田 卓司",
+      "originMinistry": "警察庁",
+      "titleAtRetirement": "徳島県警察本部刑事部長",
+      "retirementDate": "2025-03-31",
+      "reemploymentDate": "2025-04-01",
+      "waitingDays": 1,
+      "corporationName": "JR四国ステーション開発株式会社",
+      "corporationType": "営利法人",
+      "newPosition": "嘱託社員（SC事業副本部長）",
+      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
+      "sourceId": "cabinet-office-r06-1-2-20250926",
+      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
+      "publishedDate": "2025-09-26",
+      "flags": {
+        "nextDay": true,
+        "within30Days": true
+      },
+      "status": "draft",
+      "approved": false,
+      "notes": [
+        "Origin ministry was inferred from the retirement title.",
+        "Corporation type was inferred from the corporation name."
+      ]
+    }
+  ]
+}

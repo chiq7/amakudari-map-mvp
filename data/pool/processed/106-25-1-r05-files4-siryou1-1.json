@@ -13,6 +13,10 @@
       "memo": "国家公務員法第106条の25第1項等に基づく報告"
     }
   ],
+  "updatedAt": "2026-12-10",
+  "rowsRead": 47,
+  "draftCount": 47,
+  "skippedCount": 0,
   "records": [
     {
       "rawId": "d8459a4868028d3627e865b53aed583a69cc3436688af870f99339f05e074cb2",
@@ -119,10 +123,10 @@
       ]
     },
     {
-      "rawId": "a3b89a66257facc2f6a1e5762527e15a95b2105b87f8b7c8e26b730e9c0f9bb1",
-      "dedupeKey": "55fd8e15d5e94a491cf5fd45a861bfdab3615b61cb0f9f67569098059ac976a3",
+      "rawId": "332c40380a489dad3882d6d18a9d5c292b1231e8d9420d1d4e3e9380f0b15dec",
+      "dedupeKey": "a8e31db80a678819ca2acc17aaaa8fc14e5d31432efc93b986264a940ddb4a25",
       "personName": "河尻 恵",
-      "originMinistry": "法務省",
+      "originMinistry": "こども家庭庁",
       "titleAtRetirement": "国立武蔵野学院長",
       "retirementDate": "2024-03-31",
       "reemploymentDate": "2024-04-01",
@@ -131,14 +135,16 @@
       "corporationType": "学校法人",
       "newPosition": "日本福祉大学福祉経営学部特命教授",
       "sourceTitle": "国家公務員法第106条の25第1項等に基づく報告（令和6年1月1日～3月31日分）",
+      "sourceName": "国家公務員法第106条の25第1項等に基づく報告（令和6年1月1日～3月31日分）",
       "sourceId": "cabinet-office-106-25-1-r05-files4",
       "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-1/r05/files4/siryou1-1.xlsx",
-      "publishedDate": "",
+      "publishedDate": null,
       "flags": {
-        "nextDay": false,
+        "nextDay": true,
         "within30Days": true
       },
       "status": "draft",
+      "approved": false,
       "notes": [
         "Origin ministry was inferred from the retirement title.",
         "Corporation type was inferred from the corporation name."

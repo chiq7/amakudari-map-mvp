@@ -1,5 +1,5 @@
 {
-  "description": "掲載しない記録（本人からの申し出などで非表示にしたもの）。dedupeKey と rawId で照合し、候補の取り込み・プール作成から除外する。氏名は書かない。",
+  "description": "掲載しない記録（本人からの申し出などで非表示にしたもの）。dedupeKey・rawId と、氏名・再就職先・再就職日から作った照合キー（matchKeys、ハッシュ）で照合し、候補の取り込み・プール作成から除外する。氏名は書かない。",
   "records": [
     {
       "dedupeKey": "c638667f46c0e66834363cae5d215fcb7e775865ffdc44b890759ef81b51ea37",
@@ -7,7 +7,10 @@
         "ef010510d2191c7211e8938a07e1ed675bcb0800a7f8a14e14c4a39dadeb8d86",
         "337044ff2f22fd9f6ee13c817e972adb0b0879d019cd968b3994504b3a7de73f"
       ],
-      "suppressedAt": "2026-12-09"
+      "suppressedAt": "2026-12-09",
+      "matchKeys": [
+        "b79a62db85b27953584a4a52d671a06c5b05dc6585840f5ac7dd81b8e0e0307a"
+      ]
     }
   ]
 }

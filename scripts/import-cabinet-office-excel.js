@@ -310,83 +310,138 @@ function rowValue(row, columnMap, field) {
   return columnIndex === undefined ? "" : row[columnIndex];
 }
 
-function inferOriginMinistry(titleAtRetirement) {
-  if (
-    /^(?:北海道|東北|関東|中部|近畿|中国四国|九州)管区警察/.test(
-      titleAtRetirement,
-    )
-  ) {
-    return "警察庁";
-  }
-  if (/^消防庁/.test(titleAtRetirement)) return "総務省";
-  if (/^(?:独立行政法人統計センター)/.test(titleAtRetirement)) return "総務省";
-  if (
-    /^(?:最高検察庁|.+高等検察庁|.+地方検察庁|.+区検察庁|.+刑務所|.+拘置所|.+少年刑務所|.+少年鑑別所|.+少年院|法務局|.+法務局|国立武蔵野学院|.+地方更生保護委員会|法務総合研究所)/.test(
-      titleAtRetirement,
-    )
-  ) {
-    return "法務省";
-  }
-  if (
-    /^(?:財務総合政策研究所|.+財務局|.+財務支局|.+税関|国税庁|.+国税局)/.test(
-      titleAtRetirement,
-    )
-  ) {
-    return "財務省";
-  }
-  if (/^科学技術・学術政策研究所/.test(titleAtRetirement)) return "文部科学省";
-  if (
-    /^(?:国立障害者リハビリテーションセンター|.+検疫所|国立社会保障・人口問題研究所|国立.+療養所|国立感染症研究所|国立医薬品食品衛生研究所)/.test(
-      titleAtRetirement,
-    )
-  ) {
-    return "厚生労働省";
-  }
-  if (/^(?:.+森林管理局|動物検疫所)/.test(titleAtRetirement)) {
-    return "農林水産省";
-  }
-  if (/^(?:特許庁|中小企業庁|.+経済産業局)/.test(titleAtRetirement)) {
-    return "経済産業省";
-  }
-  if (
-    /^(?:海上保安庁|運輸安全委員会|海難審判所|国土技術政策総合研究所|.+運輸局|神戸運輸監理部)/.test(
-      titleAtRetirement,
-    )
-  ) {
-    return "国土交通省";
-  }
+// 離職時の官職から出身の府省庁を決める。上から順に照らし、最初に当たった決まりを使う。
+// 年度の公表Excelには府省庁の列が無いので、官職名の頭で見分ける。
+// ここで決まらない行は、importExcel で前後の行（表は府省庁の順に並んでいる）から決める。
+const MINISTRY_TITLE_RULES = [
+  // 事務次官・〇〇審議官（省名を縮めた形で始まる）
+  [/^(?:財務|外務|総務|法務|文部科学|厚生労働|農林水産|経済産業|国土交通|環境|防衛)(?:事務次官|審議官)/, (title) => `${title.match(/^(財務|外務|総務|法務|文部科学|厚生労働|農林水産|経済産業|国土交通|環境|防衛)/)[1]}省`],
+  [/^復興事務次官/, "復興庁"],
 
-  const authorities = [
-    "内閣官房",
-    "内閣法制局",
-    "人事院",
-    "内閣府",
-    "宮内庁",
-    "公正取引委員会",
-    "国家公安委員会",
-    "個人情報保護委員会",
-    "カジノ管理委員会",
-    "金融庁",
-    "消費者庁",
-    "こども家庭庁",
-    "デジタル庁",
-    "復興庁",
-    "警察庁",
-    "総務省",
-    "法務省",
-    "外務省",
-    "財務省",
-    "文部科学省",
-    "厚生労働省",
-    "農林水産省",
-    "経済産業省",
-    "国土交通省",
-    "環境省",
-    "原子力規制委員会",
-    "防衛省",
-    "会計検査院",
-  ];
-  return authorities.find((authority) => titleAtRetirement.startsWith(authority)) ?? "";
+  // 警察（県警の幹部＝特定地方警務官を含む）
+  [/^(?:北海道|東北|関東|中部|近畿|中国四国|九州)管区警察/, "警察庁"],
+  [/^(?:警視総監|警視庁|皇宮警察|警察大学校|科学警察研究所|北海道警察|.{2,3}[都道府県]警察|.{2,3}[都道府県].+警察署)/, "警察庁"],
+
+  // 内閣府（外局・地方機関）
+  [/^(?:沖縄総合事務局|迎賓館)/, "内閣府"],
+  [/^(?:独立行政法人)?国立公文書館/, "内閣府"],
+
+  // 金融庁
+  [/^(?:証券取引等監視委員会|公認会計士・監査審査会)/, "金融庁"],
+
+  // 総務省
+  [/^(?:消防庁|公害等調整委員会|政治資金適正化委員会|情報通信政策研究所|.+総合通信局|沖縄総合通信事務所|.*管区行政評価局|.+行政評価(?:支局|事務所)|自治大学校|統計研究研修所)/, "総務省"],
+  [/^(?:独立行政法人)?統計センター/, "総務省"],
+
+  // 法務省
+  [/^(?:検事総長|次長検事|最高検察庁|.+高等検察庁|.+地方検察庁|.+区検察庁|.+刑務所|.+拘置所|.+少年刑務所|.+少年鑑別所|.+少年院|.*矯正管区|矯正研修所|.+保護観察所|法務局|.+法務局|.*地方更生保護委員会|法務総合研究所|出入国在留管理庁|.+出入国在留管理局|公安調査庁|.+公安調査局)/, "法務省"],
+
+  // 外務省（在外公館）
+  [/^在.+(?:大使館|総領事館|領事事務所|政府代表部|代表部)/, "外務省"],
+
+  // 財務省
+  [/^(?:財務官|会計センター|財務総合政策研究所|.+財務局|.+財務支局|.*税関|国税庁|.+国税局|沖縄国税事務所|.+税務署|税務大学校|関税中央分析所)/, "財務省"],
+  [/^(?:独立行政法人)?(?:造幣局|国立印刷局)/, "財務省"],
+
+  // 文部科学省
+  [/^(?:スポーツ庁|文化庁|科学技術・学術政策研究所|国立教育政策研究所|日本学士院)/, "文部科学省"],
+
+  // こども家庭庁（国立の児童自立支援施設は2023年4月から）
+  [/^(?:国立武蔵野学院|国立きぬ川学院)/, "こども家庭庁"],
+
+  // 農林水産省（「検疫所」より先に照らす）
+  [/^(?:林野庁|水産庁|農林水産技術会議|.+森林管理局|森林技術総合研修所|.+農政局|北海道農政事務所|.*動物検疫所|.*植物防疫所|農林水産政策研究所|農林水産研修所)/, "農林水産省"],
+  [/^(?:独立行政法人)?農林水産消費安全技術センター/, "農林水産省"],
+
+  // 厚生労働省
+  [/^(?:中央労働委員会|.+労働局|.+厚生局|.+厚生支局|国立障害者リハビリテーションセンター|.+検疫所|国立社会保障・人口問題研究所|国立療養所|国立.+療養所|国立感染症研究所|国立医薬品食品衛生研究所|国立保健医療科学院)/, "厚生労働省"],
+
+  // 経済産業省
+  [/^(?:特許庁|中小企業庁|資源エネルギー庁|.+経済産業局|.+産業保安監督部|経済産業研修所)/, "経済産業省"],
+  [/^(?:独立行政法人)?製品評価技術基盤機構/, "経済産業省"],
+
+  // 国土交通省
+  [/^(?:海上保安庁|.*管区海上保安本部|海上保安大学校|海上保安学校|観光庁|気象庁|気象大学校|気象衛星センター|気象研究所|.+管区気象台|.+地方気象台|運輸安全委員会|海難審判所|国土地理院|国土技術政策総合研究所|国土交通大学校|.+地方整備局|北海道開発局|.+航空局|.+航空交通管制部|航空保安大学校|.+運輸局|神戸運輸監理部)/, "国土交通省"],
+
+  // 環境省
+  [/^(?:.+地方環境事務所|環境調査研修所)/, "環境省"],
+
+  // 防衛省（行政執行法人）
+  [/^(?:独立行政法人)?駐留軍等労働者労務管理機構/, "防衛省"],
+];
+
+const MINISTRY_AUTHORITIES = [
+  "内閣官房",
+  "内閣法制局",
+  "人事院",
+  "内閣府",
+  "宮内庁",
+  "公正取引委員会",
+  "国家公安委員会",
+  "個人情報保護委員会",
+  "カジノ管理委員会",
+  "金融庁",
+  "消費者庁",
+  "こども家庭庁",
+  "デジタル庁",
+  "復興庁",
+  "警察庁",
+  "総務省",
+  "法務省",
+  "外務省",
+  "財務省",
+  "文部科学省",
+  "厚生労働省",
+  "農林水産省",
+  "経済産業省",
+  "国土交通省",
+  "環境省",
+  "原子力規制委員会",
+  "防衛省",
+  "会計検査院",
+];
+
+function inferOriginMinistry(titleAtRetirement) {
+  const title = cleanString(titleAtRetirement);
+  const authority = MINISTRY_AUTHORITIES.find((name) => title.startsWith(name));
+  if (authority) return authority;
+
+  for (const [pattern, ministry] of MINISTRY_TITLE_RULES) {
+    if (pattern.test(title)) {
+      return typeof ministry === "function" ? ministry(title) : ministry;
+    }
+  }
+  return "";
+}
+
+// 府省庁を官職名で決められなかった行を、前後の行から決める。
+// 年度の公表Excelは府省庁の順に並ぶので、前と後ろで最も近い決まった行が
+// 同じ府省庁なら、その間の行も同じ府省庁とみなす。前後で食い違う行は決めない。
+function fillMinistriesFromNeighbors(ministries) {
+  const filled = [...ministries];
+  const fromNeighbors = new Set();
+  for (let index = 0; index < ministries.length; index += 1) {
+    if (ministries[index]) continue;
+    let previous = "";
+    for (let cursor = index - 1; cursor >= 0; cursor -= 1) {
+      if (ministries[cursor]) {
+        previous = ministries[cursor];
+        break;
+      }
+    }
+    let next = "";
+    for (let cursor = index + 1; cursor < ministries.length; cursor += 1) {
+      if (ministries[cursor]) {
+        next = ministries[cursor];
+        break;
+      }
+    }
+    if (previous && previous === next) {
+      filled[index] = previous;
+      fromNeighbors.add(index);
+    }
+  }
+  return { ministries: filled, fromNeighbors };
 }
 
 function inferCorporationType(corporationName) {
@@ -423,6 +478,7 @@ function convertRow(
   sourceId,
   sourceUrl,
   publishedDate,
+  resolvedMinistry = null,
 ) {
   const personName = cleanString(rowValue(row, columnMap, "personName"));
   const titleAtRetirement = cleanString(
@@ -432,7 +488,9 @@ function convertRow(
     rowValue(row, columnMap, "originMinistry"),
   );
   const originMinistry =
-    sourceOriginMinistry || inferOriginMinistry(titleAtRetirement);
+    sourceOriginMinistry ||
+    resolvedMinistry?.ministry ||
+    inferOriginMinistry(titleAtRetirement);
   const corporationName = cleanString(
     rowValue(row, columnMap, "corporationName"),
   );
@@ -473,7 +531,13 @@ function convertRow(
     columnMap.originMinistry === undefined &&
     originMinistry
   ) {
-    notes.push("Origin ministry was inferred from the retirement title.");
+    notes.push(
+      resolvedMinistry?.source === "neighbors"
+        ? "Origin ministry was inferred from neighboring rows (the sheet is ordered by ministry)."
+        : resolvedMinistry?.source === "sheet"
+          ? "Origin ministry was set from the sheet type (特定地方警務官 = 警察庁)."
+          : "Origin ministry was inferred from the retirement title.",
+    );
   } else if (columnMap.originMinistry === undefined) {
     notes.push("Origin ministry source column was not found and could not be inferred.");
   }
@@ -679,6 +743,28 @@ function importExcel(filePath, options) {
   const dataRows = rows
     .slice(headerRowIndex + 1)
     .filter((row) => isDataRow(row, columnMap));
+  // 府省庁の列が無い表では、官職名で決め、決まらない行は前後の行から決める。
+  // 特定地方警務官の表（県警の幹部）は、すべて警察庁とする。
+  const sheetDefaultMinistry = /特定地方警務官/.test(sheetName) ? "警察庁" : "";
+  const titleMinistries = dataRows.map((row) =>
+    columnMap.originMinistry === undefined
+      ? inferOriginMinistry(cleanString(rowValue(row, columnMap, "titleAtRetirement")))
+      : "",
+  );
+  const neighborResult =
+    columnMap.originMinistry === undefined
+      ? fillMinistriesFromNeighbors(titleMinistries)
+      : { ministries: titleMinistries, fromNeighbors: new Set() };
+  const resolvedMinistries = dataRows.map((_, index) => {
+    if (columnMap.originMinistry !== undefined) return null;
+    if (titleMinistries[index]) return { ministry: titleMinistries[index], source: "title" };
+    if (neighborResult.fromNeighbors.has(index)) {
+      return { ministry: neighborResult.ministries[index], source: "neighbors" };
+    }
+    if (sheetDefaultMinistry) return { ministry: sheetDefaultMinistry, source: "sheet" };
+    return null;
+  });
+
   const records = [];
   const skippedRows = [];
   const importedDedupeKeys = new Set();
@@ -697,6 +783,7 @@ function importExcel(filePath, options) {
       sourceId,
       sourceUrl,
       publishedDate,
+      resolvedMinistries[index],
     );
     const missingValues = findMissingRequiredRecordValues(record);
 

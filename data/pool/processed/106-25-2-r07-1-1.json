@@ -18,6 +18,7 @@
       "memo": "国家公務員法第106条の25第1項等に基づく報告"
     }
   ],
+  "updatedAt": "2026-12-10",
   "records": [
     {
       "rawId": "0cb871afd6c5fa92cf7c7412588e9bf585633ce008872d2887c11c082b5a1eac",
@@ -2456,10 +2457,10 @@
       ]
     },
     {
-      "rawId": "580a944ec586907f3c1ab7d0b8955478f87775f561cb561e3a5d562702e96ba8",
-      "dedupeKey": "bb0269d3cf80280ebdc3fa26e4542fc448f9b6efb8e9f7f1d3cf501c1d6ad170",
+      "rawId": "176187707797582a037b1f90fec9b5989f3a1c8ab2d1f40fde757bf617a7d9bb",
+      "dedupeKey": "e8ab6fd1e94fe1f562856889c283d7ea4bd80f0724d70f9ad768c462d9aaceb9",
       "personName": "小岩井 正博",
-      "originMinistry": "厚生労働省",
+      "originMinistry": "農林水産省",
       "titleAtRetirement": "動物検疫所神戸支所長",
       "retirementDate": "2025-03-31",
       "reemploymentDate": "2025-04-01",
@@ -2473,7 +2474,7 @@
       "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
       "publishedDate": "2025-09-26",
       "flags": {
-        "nextDay": false,
+        "nextDay": true,
         "within30Days": true
       },
       "status": "draft",

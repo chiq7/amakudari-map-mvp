@@ -2,6 +2,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const { loadSuppression } = require("../lib/suppressed-records.js");
+const { recordMatchKey } = require("../lib/record-match.js");
 
 function readJson(filePath) {
   return JSON.parse(fs.readFileSync(filePath, "utf8"));
@@ -38,6 +39,9 @@ function buildPool() {
   const productionDedupeKeys = new Set(
     productionRecords.map((record) => record.dedupeKey),
   );
+  const productionMatchKeys = new Set(
+    productionRecords.map(recordMatchKey).filter(Boolean),
+  );
 
   const processedFiles = fs
     .readdirSync(processedDirectory)
@@ -54,6 +58,7 @@ function buildPool() {
   let poolDuplicateCount = 0;
   const seenRawIds = new Set();
   const seenDedupeKeys = new Set();
+  const seenMatchKeys = new Set();
 
   const isSuppressed = loadSuppression(root);
   for (const fileName of processedFiles) {
@@ -66,20 +71,23 @@ function buildPool() {
       if (isSuppressed(record)) continue;
       if (
         productionRawIds.has(record.rawId) ||
-        productionDedupeKeys.has(record.dedupeKey)
+        productionDedupeKeys.has(record.dedupeKey) ||
+        productionMatchKeys.has(recordMatchKey(record))
       ) {
         productionDuplicateCount += 1;
         continue;
       }
       if (
         seenRawIds.has(record.rawId) ||
-        seenDedupeKeys.has(record.dedupeKey)
+        seenDedupeKeys.has(record.dedupeKey) ||
+        seenMatchKeys.has(recordMatchKey(record))
       ) {
         poolDuplicateCount += 1;
         continue;
       }
       seenRawIds.add(record.rawId);
       seenDedupeKeys.add(record.dedupeKey);
+      seenMatchKeys.add(recordMatchKey(record));
       records.push({
         ...record,
         // Excel imports use originMinistry, while production records use
