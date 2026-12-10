@@ -1,7 +1,17 @@
-import { formatDate } from "@/lib/display-text";
+import { formatCurrency, formatDate } from "@/lib/display-text";
 import Link from "next/link";
 import type { Metadata } from "next";
-import type { Corporation, GbizInfoCollection, ReemploymentRecord } from "@/lib/types";
+import type { Corporation, GbizInfoCollection, PublicSpendingMinistry, ReemploymentRecord } from "@/lib/types";
+import {
+  isOriginDepartment,
+  ministryDisplayName,
+  originMinistries,
+  parentMinistry,
+  spendingTiming,
+  spendingTimingLabel,
+  splitSpendingByOrigin,
+  subsidyTiming,
+} from "@/lib/public-spending";
 import CorporationBusinessContext from "@/components/CorporationBusinessContext";
 import { Breadcrumb, DataNotice, HighlightStatCard, StatCard, TagChip } from "@/components/ui";
 import ShareButton from "@/components/ShareButton";
@@ -11,6 +21,7 @@ import {
   corporations,
   getCorporation,
   getCorporationPersonHighlights,
+  publicSpending,
   records,
   selfEmployedCanonicalSlug,
   selfEmployedSlugs,
@@ -24,15 +35,11 @@ function formatNumber(value: number) {
   return numberFormatter.format(value);
 }
 
-// 大きな金額は億・万で丸めて読みやすくする
-function formatCurrency(value: number) {
-  const absolute = Math.abs(value);
-  if (absolute >= 100_000_000) {
-    return `${(value / 100_000_000).toLocaleString("ja-JP", { maximumFractionDigits: absolute >= 10_000_000_000 ? 0 : 1 })}億円`;
-  }
-  if (absolute >= 10_000) return `${Math.round(value / 10_000).toLocaleString("ja-JP")}万円`;
-  return `${formatNumber(value)}円`;
-}
+// 「出身の役所」の札と、再就職の前後を示す札
+const originBadge =
+  "inline-flex shrink-0 items-center rounded-full border border-secondary/30 bg-secondary-fixed px-2 py-0.5 text-[11px] font-extrabold text-secondary";
+const neutralBadge =
+  "inline-flex shrink-0 items-center rounded-full border border-outline-variant bg-white px-2 py-0.5 text-[11px] font-bold text-on-surface-variant";
 
 function getFormerPositionLabels(value: string) {
   return value
@@ -45,10 +52,15 @@ function PublicDataCollection({
   title,
   collection,
   showAmount = false,
+  origins,
+  records: relatedRecords = [],
 }: {
   title: string;
   collection: GbizInfoCollection;
   showAmount?: boolean;
+  // 渡すと、出身の役所からの分と、再就職の前後の札を付ける
+  origins?: Set<string>;
+  records?: ReemploymentRecord[];
 }) {
   return (
     <div className="rounded border border-outline-variant bg-surface-container-low p-4">
@@ -64,34 +76,153 @@ function PublicDataCollection({
       {collection.departments?.length ? (
         <p className="mt-2 text-sm leading-6 text-primary">
           <span className="font-semibold text-on-surface-variant">主な相手先：</span>
-          {collection.departments.map((department) => `${department.name}（${formatNumber(department.count)}件）`).join("・")}
+          {collection.departments
+            .map((department) =>
+              `${department.name}（${formatNumber(department.count)}件${origins && isOriginDepartment(department.name, origins) ? "・出身の役所" : ""}）`)
+            .join("・")}
         </p>
       ) : null}
       <ul className="mt-3 space-y-3">
-        {collection.examples.map((example, index) => (
-          <li
-            key={`${example.title}-${index}`}
-            className="border-t border-outline-variant pt-3 first:border-t-0 first:pt-0"
-          >
-            <p className="text-sm font-semibold leading-relaxed">{example.title}</p>
-            <p className="mt-1 text-xs leading-relaxed text-on-surface-variant">
-              {[
-                formatDate(example.date || example.applicationDate || ""),
-                example.governmentDepartment,
-                example.registrationNumber
-                  ? `登録番号 ${example.registrationNumber}`
-                  : "",
-                showAmount && example.amount !== undefined
-                  ? formatCurrency(example.amount)
-                  : "",
-              ]
-                .filter(Boolean)
-                .join(" / ")}
-            </p>
-          </li>
-        ))}
+        {collection.examples.map((example, index) => {
+          const fromOrigin = Boolean(origins) && isOriginDepartment(example.governmentDepartment, origins as Set<string>);
+          const timing = origins ? subsidyTiming(example.date, relatedRecords) : null;
+          return (
+            <li
+              key={`${example.title}-${index}`}
+              className="border-t border-outline-variant pt-3 first:border-t-0 first:pt-0"
+            >
+              <p className="text-sm font-semibold leading-relaxed">{example.title}</p>
+              <p className="mt-1 text-xs leading-relaxed text-on-surface-variant">
+                {[
+                  formatDate(example.date || example.applicationDate || ""),
+                  example.governmentDepartment,
+                  example.registrationNumber
+                    ? `登録番号 ${example.registrationNumber}`
+                    : "",
+                  showAmount && example.amount !== undefined
+                    ? formatCurrency(example.amount)
+                    : "",
+                ]
+                  .filter(Boolean)
+                  .join(" / ")}
+              </p>
+              {fromOrigin || timing ? (
+                <p className="mt-1.5 flex flex-wrap gap-1.5">
+                  {fromOrigin ? <span className={originBadge}>出身の役所</span> : null}
+                  {timing ? <span className={neutralBadge}>{timing === "after" ? "再就職の後" : "再就職の前"}</span> : null}
+                </p>
+              ) : null}
+            </li>
+          );
+        })}
       </ul>
     </div>
+  );
+}
+
+// 国の事業の支出先（行政事業レビュー）。再就職した人の出身の役所の事業と、ほかの役所の事業に分けて見せる
+function PublicSpendingSection({
+  corporation,
+  records: relatedRecords,
+}: {
+  corporation: Corporation;
+  records: ReemploymentRecord[];
+}) {
+  if (!corporation.publicSpending) return null;
+  const { fromOrigin, fromOthers } = splitSpendingByOrigin(corporation, relatedRecords);
+  const originNames = Array.from(new Set(relatedRecords.map((record) => record.fromMinistry)));
+  const originsWithoutSpending = originNames.filter(
+    (name) => !fromOrigin.some((ministry) => ministry.name === parentMinistry(name)),
+  );
+  const othersTotal = fromOthers.reduce((total, ministry) => total + ministry.amount, 0);
+  const peopleFrom = (ministry: PublicSpendingMinistry) =>
+    Array.from(
+      relatedRecords
+        .filter((record) => parentMinistry(record.fromMinistry) === ministry.name)
+        .reduce((people, record) => {
+          const current = people.get(record.personSlug);
+          if (!current || record.reemploymentDate < current.reemploymentDate) people.set(record.personSlug, record);
+          return people;
+        }, new Map<string, ReemploymentRecord>())
+        .values(),
+    );
+
+  return (
+    <section aria-labelledby="public-spending-title" className="border-t-4 border-secondary bg-surface-container-lowest shadow-card ring-1 ring-outline-variant/70">
+      <div className="border-b border-outline-variant px-5 py-5 md:px-6">
+        <p className="text-xs font-extrabold tracking-[0.08em] text-secondary">出身の役所からのお金</p>
+        <h2 id="public-spending-title" className="mt-1 text-2xl font-extrabold text-primary">
+          国の事業からこの法人への支出（{publicSpending.fiscalYear}）
+        </h2>
+        <p className="mt-2 max-w-3xl text-sm leading-6 text-on-surface-variant">
+          国の事業ごとの支出先の記録を法人番号で照らし、再就職した人の出身の役所の事業と、ほかの役所の事業に分けました。支出があること自体は違法ではありません。
+        </p>
+      </div>
+
+      <div className="grid gap-3 p-4 md:grid-cols-2">
+        {fromOrigin.map((ministry) => {
+          const people = peopleFrom(ministry);
+          return (
+            <article key={ministry.name} className="border border-secondary/30 bg-secondary-fixed/30 p-4">
+              <div className="flex items-start justify-between gap-3">
+                <p className="text-xs font-bold text-on-surface-variant">{ministryDisplayName(ministry)}の事業から</p>
+                <span className={originBadge}>出身の役所</span>
+              </div>
+              <p className="mt-2 flex items-baseline gap-2 text-primary">
+                <span className="text-3xl font-extrabold tracking-tight">{formatCurrency(ministry.amount)}</span>
+                <span className="text-xs font-bold text-on-surface-variant">{formatNumber(ministry.count)}件</span>
+              </p>
+              {people.length > 0 ? (
+                <ul className="mt-3 border-t border-outline-variant pt-3 text-xs leading-5 text-on-surface-variant">
+                  {people.slice(0, 3).map((record) => (
+                    <li key={record.personSlug}>
+                      {compactName(record.name)}氏の再就職（{yearMonth(record.reemploymentDate)}）：
+                      {spendingTimingLabel[spendingTiming(record.reemploymentDate, publicSpending.sheetYear)]}
+                    </li>
+                  ))}
+                  {people.length > 3 ? <li>ほか{people.length - 3}人</li> : null}
+                </ul>
+              ) : null}
+              <ul className="mt-3 space-y-2 border-t border-outline-variant pt-3">
+                {ministry.examples.map((example) => (
+                  <li key={example.project} className="flex items-baseline justify-between gap-3">
+                    <p className="text-sm font-semibold leading-relaxed text-primary">{example.project}</p>
+                    <p className="shrink-0 text-xs leading-relaxed text-on-surface-variant">
+                      {formatCurrency(example.amount)}
+                      {example.count > 1 ? `（${formatNumber(example.count)}件）` : ""}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </article>
+          );
+        })}
+        {originsWithoutSpending.length > 0 ? (
+          <p className="border border-outline-variant bg-white p-4 text-sm leading-6 text-on-surface-variant md:col-span-2">
+            出身の役所のうち{originsWithoutSpending.join("・")}の事業からの支出は、{publicSpending.fiscalYear}の記録にありません。
+          </p>
+        ) : null}
+      </div>
+
+      {fromOthers.length > 0 ? (
+        <details className="border-t border-outline-variant px-5 py-4 md:px-6">
+          <summary className="cursor-pointer text-sm font-bold text-primary">
+            ほかの役所の事業からの支出（{fromOthers.length}省庁・合計 {formatCurrency(othersTotal)}）
+          </summary>
+          <ul className="mt-3 divide-y divide-outline-variant">
+            {fromOthers.map((ministry) => (
+              <li key={ministry.name} className="flex items-baseline justify-between gap-3 py-2 text-sm">
+                <span className="text-primary">{ministryDisplayName(ministry)}</span>
+                <span className="shrink-0 font-bold text-primary">
+                  {formatCurrency(ministry.amount)}{" "}
+                  <span className="text-xs font-semibold text-on-surface-variant">{formatNumber(ministry.count)}件</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ) : null}
+    </section>
   );
 }
 
@@ -323,6 +454,7 @@ export default async function CorporationDetailPage(props: { params: Promise<{ s
     ? { "@context": "https://schema.org", "@type": "WebPage", name: "公表表の再就職先「自営」の記録", url: canonicalUrl(`/corporations/${selfEmployedCanonicalSlug}`) }
     : { "@context": "https://schema.org", "@type": "Organization", name: corporation.name, url: pageUrl };
   const relatedRecords = getRelatedRecords(corporation);
+  const origins = originMinistries(corporation, relatedRecords);
   const relatedArticles = newsArticles.filter((article) => article.relatedLinks.some((link) => link.href === `/corporations/${corporation.slug}`));
   const ministryCounts = relatedRecords.reduce<Map<string, number>>((counts, record) => {
     counts.set(record.fromMinistry, (counts.get(record.fromMinistry) ?? 0) + 1);
@@ -449,6 +581,7 @@ export default async function CorporationDetailPage(props: { params: Promise<{ s
       )}
 
       {relatedRecords.length > 0 ? <ReemploymentRecordList entries={relatedRecords} /> : null}
+      {isSelfEmployedPage ? null : <PublicSpendingSection corporation={corporation} records={relatedRecords} />}
       {relatedArticles.length ? <section aria-label="この法人に関する解説"><h2 className="text-xl font-bold text-primary">この法人に関する解説</h2>
         <ul className="mt-3 grid gap-2 md:grid-cols-2">{relatedArticles.map((article) => <li key={article.slug}><Link href={`/news/${article.slug}`} className="block h-full rounded-lg border border-outline-variant bg-white px-4 py-3 text-sm font-bold leading-6 text-primary transition hover:border-secondary hover:text-secondary">{article.title}</Link></li>)}</ul>
       </section> : null}
@@ -525,6 +658,8 @@ export default async function CorporationDetailPage(props: { params: Promise<{ s
                 title="補助金"
                 collection={corporation.gbizInfo.subsidies}
                 showAmount
+                origins={origins}
+                records={relatedRecords}
               />
             )}
             {corporation.gbizInfo.procurements && (
@@ -532,6 +667,8 @@ export default async function CorporationDetailPage(props: { params: Promise<{ s
                 title="調達"
                 collection={corporation.gbizInfo.procurements}
                 showAmount
+                origins={origins}
+                records={relatedRecords}
               />
             )}
             {corporation.gbizInfo.certifications && (

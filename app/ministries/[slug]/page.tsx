@@ -5,8 +5,9 @@ import { pageMetadata } from "@/lib/seo";
 import { Breadcrumb } from "@/components/ui";
 import ShareButton from "@/components/ShareButton";
 import MinistryRecordFinder from "@/components/MinistryRecordFinder";
-import { corporations, records } from "@/lib/static-content";
-import { formatDate, isSelfEmployed } from "@/lib/display-text";
+import { corporations, publicSpending, records } from "@/lib/static-content";
+import { formatCurrency, formatDate, isSelfEmployed } from "@/lib/display-text";
+import { spendingFromMinistry } from "@/lib/public-spending";
 import { ministryPages } from "@/lib/ministry-pages";
 import { newsArticles } from "@/lib/news";
 import { buttonLink } from "@/lib/ui-classes";
@@ -97,11 +98,20 @@ export default async function MinistryPage(props: PageProps) {
       return (leftPriority === -1 ? priority.length : leftPriority) - (rightPriority === -1 ? priority.length : rightPriority);
     })
     .slice(0, 4);
-  const renderCorporation = ({ corporation, people, waitingLabel }: (typeof matchingCorporations)[number]) => (
+  const renderCorporation = ({ corporation, people, waitingLabel }: (typeof matchingCorporations)[number]) => {
+    const spending = spendingFromMinistry(corporation, ministry.name);
+    return (
     <article key={corporation.slug} className="rounded-xl bg-white p-4 ring-1 ring-outline-variant/60">
       <Link href={`/corporations/${corporation.slug}`} className="font-extrabold leading-6 text-primary hover:text-secondary">
         {corporation.name}
       </Link>
+      {spending ? (
+        <p className="mt-1.5">
+          <span className="inline-flex items-center rounded-full border border-secondary/30 bg-secondary-fixed px-2 py-0.5 text-[11px] font-extrabold text-secondary">
+            {ministry.name}の事業から {formatCurrency(spending.amount)}（{publicSpending.fiscalYear}）
+          </span>
+        </p>
+      ) : null}
       <p className="mt-2 text-sm leading-6 text-on-surface-variant">
         {people.map((person, index) => (
           <span key={person.slug}>
@@ -112,7 +122,8 @@ export default async function MinistryPage(props: PageProps) {
         <span className="ml-2 whitespace-nowrap text-xs">待機 {waitingLabel}</span>
       </p>
     </article>
-  );
+    );
+  };
   const disclosureGuide = newsArticles.find(
     (article) => article.slug === "how-to-read-national-public-servant-reemployment-disclosure-2025",
   );

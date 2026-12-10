@@ -130,6 +130,27 @@ function validateData() {
     errors.push(`Duplicate record dedupeKey: ${dedupeKey}`);
   }
 
+  // 国の事業の支出先（public-spending.json）が、今の法人と法人番号で合っているか
+  if (fileExists("public-spending.json")) {
+    const publicSpending = readJson("public-spending.json");
+    const corporationBySlug = new Map(corporations.map((corporation) => [corporation.slug, corporation]));
+    if (!publicSpending || typeof publicSpending.corporations !== "object") {
+      errors.push("public-spending.json must contain a corporations object.");
+    } else {
+      for (const [slug, entry] of Object.entries(publicSpending.corporations)) {
+        const corporation = corporationBySlug.get(slug);
+        if (!corporation) {
+          errors.push(`public-spending.json references unknown corporation: ${slug}`);
+        } else if (corporation.basicInfo?.corporateNumber !== entry.corporateNumber) {
+          errors.push(`public-spending.json corporate number mismatch: ${slug}`);
+        }
+        if (!Array.isArray(entry.ministries) || entry.ministries.length === 0) {
+          errors.push(`public-spending.json[${slug}].ministries must be a non-empty array.`);
+        }
+      }
+    }
+  }
+
   // 本人の申し出などで非表示にした記録が戻っていないか
   const isSuppressed = loadSuppression();
   for (const record of records.filter(isSuppressed)) {

@@ -12,6 +12,7 @@ import type {
   DataMeta,
   Person,
   PersonData,
+  PublicSpendingData,
   RankingDisplayItem,
   RankingItem,
   RankingsData,
@@ -20,9 +21,12 @@ import type {
   Topic,
 } from "@/lib/types";
 import metaData from "@/data/production/meta.json";
+import publicSpendingData from "@/data/production/public-spending.json";
 
 const rawCorporations = corporationsData as CorporationData[];
 const rawPersons = personsData as PersonData[];
+// 国の事業の支出先（令和6年度）。法人番号で照らした法人だけ入っている
+export const publicSpending = publicSpendingData as unknown as PublicSpendingData;
 
 const officialSourceFiles: Record<string, string> = {
   "cabinet-office-r06-2-20250926": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/files/siryou2_20250926.xlsx",
@@ -94,6 +98,7 @@ export const corporations: Corporation[] = rawCorporations.map((corporation) => 
   sources: corporation.sources,
   basicInfo: corporation.basicInfo,
   gbizInfo: corporation.gbizInfo,
+  publicSpending: publicSpending.corporations[corporation.slug],
   publicOfficers: corporation.publicOfficers ?? [],
 }));
 

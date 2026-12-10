@@ -2,7 +2,7 @@ import InternationalDataGuide from "@/components/InternationalDataGuide";
 import { formatDate } from "@/lib/display-text";
 import Link from "next/link";
 import InformationProvisionForm from "@/components/InformationProvisionForm";
-import { records, recordCoverage, sources, corporations, persons, publicOfficers, meta } from "@/lib/static-content";
+import { records, recordCoverage, sources, corporations, persons, publicOfficers, meta, publicSpending } from "@/lib/static-content";
 import { newsArticles } from "@/lib/news";
 import { SITE_OPERATOR, CONTACT_EMAIL, CONTACT_EMAIL_HREF } from "@/lib/site-contact";
 import { buttonLink } from "@/lib/ui-classes";
@@ -19,6 +19,7 @@ const isCorporationRegistrySource = (source: { id: string; url: string }) =>
 const registrySourceCount = sources.filter((source) => usedSourceIds.has(source.id) && isCorporationRegistrySource(source)).length;
 const usedSources = sources.filter((source) => usedSourceIds.has(source.id) && new URL(source.url).pathname !== "/" && !isCorporationRegistrySource(source));
 const recordCorporations = new Set(records.map((record) => record.corporationSlug)).size;
+const publicSpendingCorporations = Object.keys(publicSpending.corporations).length;
 const allSources = [...new Map<string, {url: string; title: string; publisher: string}>([
   ...usedSources.map((source) => [source.url, source] as const),
   ...newsArticles.flatMap((article) => article.sources.map((source) => [source.url, source] as const)),
@@ -50,10 +51,11 @@ export default function DataPolicyPage() {
         <h2 className="text-2xl font-extrabold text-primary">元資料・情報の提供元</h2>
         <p className="mt-3 leading-8 text-on-surface-variant">内閣官房などが公表した再就職情報、Gビズインフォの法人情報、法人の公式発表、制度に関する行政資料をもとに、天下りマップが検索・集計・解説用に整理しています。</p>
         <details className="mt-5 rounded-xl border border-outline-variant bg-white p-5">
-          <summary className="cursor-pointer font-bold text-primary">人物・法人・解説で使っている資料を見る（{allSources.length + (registrySourceCount > 0 ? 1 : 0)}件）</summary>
+          <summary className="cursor-pointer font-bold text-primary">人物・法人・解説で使っている資料を見る（{allSources.length + (registrySourceCount > 0 ? 1 : 0) + (publicSpendingCorporations > 0 ? 1 : 0)}件）</summary>
           <ul className="mt-4 divide-y divide-outline-variant">
             {allSources.map((source) => <li key={source.url}><a href={source.url} data-analytics-event="source_link" data-analytics-location="data_sources" className="block rounded-lg px-3 py-3 transition hover:bg-surface-container-low"><span className="block text-xs text-on-surface-variant">{source.publisher}</span><span className="mt-1 block text-sm font-bold leading-6 text-primary">{source.title}</span></a></li>)}
             {registrySourceCount > 0 ? <li><a href="https://info.gbiz.go.jp/" className="block rounded-lg px-3 py-3 transition hover:bg-surface-container-low"><span className="block text-xs text-on-surface-variant">経済産業省・国税庁</span><span className="mt-1 block text-sm font-bold leading-6 text-primary">Gビズインフォ・法人番号公表サイトの法人情報（{registrySourceCount}法人）</span></a></li> : null}
+            {publicSpendingCorporations > 0 ? <li><a href={publicSpending.sourceUrl} data-analytics-event="source_link" data-analytics-location="data_sources" className="block rounded-lg px-3 py-3 transition hover:bg-surface-container-low"><span className="block text-xs text-on-surface-variant">出典：{publicSpending.sourceName}（{publicSpending.sourceUrl}）</span><span className="mt-1 block text-sm font-bold leading-6 text-primary">{publicSpending.sheetYear}年度の行政事業レビューシート「支出先」の情報（{publicSpending.fiscalYear}の支出）。天下りマップが法人番号で法人と照らし、府省庁ごとに集計して編集・加工したものです（{publicSpendingCorporations}法人{publicSpending.dataAsOf ? `、${formatDate(publicSpending.dataAsOf)}時点のデータ` : ""}）</span></a></li> : null}
           </ul>
         </details>
       </section>
@@ -65,6 +67,7 @@ export default function DataPolicyPage() {
           <a href="https://www.cas.go.jp/jp/tyosakuken/index.html" className={buttonLink}>内閣官房のコピーライトポリシー</a>
           <a href="https://help.info.gbiz.go.jp/hc/ja/articles/4795140981406-%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84" className={buttonLink}>Gビズインフォの利用規約</a>
           <a href="https://info.gbiz.go.jp/" className={buttonLink}>Gビズインフォのトップページ</a>
+          <a href="https://rssystem.go.jp/terms" className={buttonLink}>行政事業レビュー見える化サイトの利用規約</a>
           <Link href="/terms" className={buttonLink}>利用規約</Link>
           <Link href="/link-to-us" className={buttonLink}>リンク・紹介素材</Link>
         </div>

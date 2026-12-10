@@ -29,7 +29,8 @@
     "audit:corporation-profiles": "node scripts/audit-corporation-profiles.js",
     "notify:indexnow": "node scripts/notify-indexnow.js",
     "sync:social-queue": "node scripts/generate-social-queue.js",
-    "validate:social-queue": "node scripts/validate-social-queue.js"
+    "validate:social-queue": "node scripts/validate-social-queue.js",
+    "build:public-spending": "node scripts/build-public-spending.js"
   },
   "dependencies": {
     "@next/third-parties": "16.3.1",

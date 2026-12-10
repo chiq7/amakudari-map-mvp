@@ -1,15 +1,34 @@
 import Link from "next/link";
-import { corporations, rankingLists, records } from "@/lib/static-content";
+import { corporations, publicSpending, rankingLists, records } from "@/lib/static-content";
 import RankingExplorer, { type ComparisonGroup } from "@/components/RankingExplorer";
 import { ArrowRightIcon, MinistryIcon } from "@/components/icons";
 import { pageMetadata } from "@/lib/seo";
-import { formatDate, isSelfEmployed } from "@/lib/display-text";
+import { formatCurrency, formatDate, isSelfEmployed } from "@/lib/display-text";
 import { getMinistryPath } from "@/lib/ministry-pages";
+import { ministryDisplayName, splitSpendingByOrigin } from "@/lib/public-spending";
 
 const corporationRows = corporations
   .filter((corporation) => !isSelfEmployed(corporation.name) && corporation.count > 1)
   .sort((left, right) => right.count - left.count || left.name.localeCompare(right.name, "ja"))
   .slice(0, 30);
+
+// 再就職した人の出身の役所の事業から、お金が出ている法人（令和6年度の支出額順）
+const originSpendingRows = corporations
+  .filter((corporation) => corporation.publicSpending && !isSelfEmployed(corporation.name))
+  .map((corporation) => {
+    const { fromOrigin } = splitSpendingByOrigin(
+      corporation,
+      records.filter((record) => record.corporationSlug === corporation.slug),
+    );
+    return {
+      corporation,
+      ministries: fromOrigin,
+      amount: fromOrigin.reduce((total, ministry) => total + ministry.amount, 0),
+    };
+  })
+  .filter((row) => row.amount > 0)
+  .sort((left, right) => right.amount - left.amount || left.corporation.name.localeCompare(right.corporation.name, "ja"));
+const originSpendingTop = originSpendingRows.slice(0, 20);
 
 const ministryRows = Array.from(
   records.reduce((groups, record) => {
@@ -107,6 +126,34 @@ export default function RankingsPage() {
           ))}
         </ol>
       </section>
+
+      {originSpendingTop.length > 0 ? (
+        <section id="origin-spending" aria-labelledby="origin-spending-title" className="scroll-mt-24">
+          <h2 id="origin-spending-title" className="text-2xl font-extrabold text-primary">出身の役所の事業からお金が出ている再就職先</h2>
+          <p className="mt-1 text-sm leading-6 text-on-surface-variant">
+            再就職した人の出身の役所の事業から、{publicSpending.fiscalYear}にその法人へ支出された額の多い順です。国の事業ごとの支出先の記録を法人番号で照らした{originSpendingRows.length}法人から、上位{originSpendingTop.length}法人を並べています。支出があること自体は違法ではありません。
+          </p>
+          <ol className="mt-4 divide-y divide-outline-variant border-y border-outline-variant bg-surface-container-lowest">
+            {originSpendingTop.map(({ corporation, ministries, amount }, index) => (
+              <li key={corporation.slug}>
+                <Link href={`/corporations/${corporation.slug}`} className="group grid min-h-16 grid-cols-[40px_1fr_auto] items-center gap-3 px-3 py-3 hover:bg-surface-container-low">
+                  <span className="font-mono text-xs font-extrabold text-on-surface-variant">{String(index + 1).padStart(2, "0")}</span>
+                  <span className="min-w-0">
+                    <span className="block font-bold leading-6 text-primary group-hover:text-secondary">{corporation.name}</span>
+                    <span className="block text-xs text-on-surface-variant">
+                      {ministries.map((ministry) => `${ministryDisplayName(ministry)}の事業から${ministries.length > 1 ? ` ${formatCurrency(ministry.amount)}` : ""}`).join("・")}
+                    </span>
+                  </span>
+                  <span className="flex items-center gap-3 text-on-surface-variant">
+                    <strong className="text-lg text-primary">{formatCurrency(amount)}</strong>
+                    <ArrowRightIcon className="transition group-hover:translate-x-1" size={16} />
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ) : null}
 
       <section aria-labelledby="ministry-ranking-title">
         <h2 id="ministry-ranking-title" className="text-2xl font-extrabold text-primary">再就職の記録が多い省庁</h2>

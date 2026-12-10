@@ -117,6 +117,9 @@ function SearchIntentSection() {
           <Link href="/corporations" className={listLink}>
             企業・法人一覧 <ArrowRightIcon size={15} />
           </Link>
+          <Link href="/rankings#origin-spending" className={listLink}>
+            出身の役所からお金が出ている再就職先 <ArrowRightIcon size={15} />
+          </Link>
         </div>
       </div>
     </section>

@@ -2,6 +2,16 @@ export function formatDate(value: string) {
   return value.slice(0, 10).replaceAll("-", "/");
 }
 
+// 大きな金額は億・万で丸めて読みやすくする
+export function formatCurrency(value: number) {
+  const absolute = Math.abs(value);
+  if (absolute >= 100_000_000) {
+    return `${(value / 100_000_000).toLocaleString("ja-JP", { maximumFractionDigits: absolute >= 10_000_000_000 ? 0 : 1 })}億円`;
+  }
+  if (absolute >= 10_000) return `${Math.round(value / 10_000).toLocaleString("ja-JP")}万円`;
+  return `${value.toLocaleString("ja-JP")}円`;
+}
+
 // The Cabinet Office sheet uses a horizontal bar in this bank's name.
 // The bank writes it with a long vowel mark. Keep identifiers and source records intact.
 export function corporationDisplayName(name: string) {

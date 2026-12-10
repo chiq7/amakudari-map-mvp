@@ -133,6 +133,40 @@ export interface GbizInfo {
   fetchedAt: string;
 }
 
+// 行政事業レビュー見える化サイトの支出先情報（法人番号で照らしたもの）
+// 事業名ごとにまとめた例（金額の大きい順に3つ）
+export interface PublicSpendingExample {
+  project: string;
+  amount: number;
+  count: number;
+}
+
+export interface PublicSpendingMinistry {
+  name: string;
+  agencies: string[];
+  count: number;
+  amount: number;
+  examples: PublicSpendingExample[];
+}
+
+export interface CorporationPublicSpending {
+  corporateNumber: string;
+  count: number;
+  amount: number;
+  ministries: PublicSpendingMinistry[];
+}
+
+export interface PublicSpendingData {
+  sourceName: string;
+  sourceUrl: string;
+  sheetYear: number;
+  fiscalYear: string;
+  dataAsOf?: string;
+  builtAt: string;
+  matchedBy: string;
+  corporations: Record<string, CorporationPublicSpending>;
+}
+
 export interface PersonData {
   person_slug: string;
   name: string;
@@ -239,6 +273,7 @@ export interface Corporation {
   sources: string[];
   basicInfo?: CorporationBasicInfo;
   gbizInfo?: GbizInfo;
+  publicSpending?: CorporationPublicSpending;
   publicOfficers: PublicOfficerProfile[];
 }
 
