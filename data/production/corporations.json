@@ -29393,18 +29393,20 @@
       "count": 1
     },
     "counts": {
-      "publicRecords": 1,
+      "publicRecords": 2,
       "nextDay": 0,
-      "within30Days": 0
+      "within30Days": 1
     },
     "waitingDays": {
-      "average": 91
+      "average": 60
     },
     "relatedPersons": [
-      "person-a5063c293d6570ef"
+      "person-a5063c293d6570ef",
+      "person-95a38ecf18f2fd9b"
     ],
     "sources": [
-      "cabinet-office-r06-3-1-20250926"
+      "cabinet-office-r06-3-1-20250926",
+      "cabinet-office-r06-1-2-20250926"
     ],
     "topics": [],
     "basicInfo": {

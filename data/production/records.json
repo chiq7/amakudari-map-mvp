@@ -14334,5 +14334,21 @@
     "waitingDays": 591,
     "sourceId": "cabinet-office-r06-3-1-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "b1b1ffaadc74dcedb4643b6c72bb2731cbca504800f19e89f35ba70de30399b6",
+    "dedupeKey": "71fbebf00dc85c2b3f99152e2d81a2e896569fc46ba739775550bcc4d7bc8da3",
+    "personSlug": "person-95a38ecf18f2fd9b",
+    "name": "杵渕 賢二",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "千葉県警察本部総務部長",
+    "corporationSlug": "corporation-f06a05687b8da6de",
+    "corporationName": "成田国際空港株式会社",
+    "newPosition": "嘱託",
+    "retirementDate": "2025-03-03",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 29,
+    "sourceId": "cabinet-office-r06-1-2-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]

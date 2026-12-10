@@ -4,15 +4,15 @@
     "/ministries/meti": "2026-12-10T02:41:20.328Z",
     "/data-policy": "2026-12-10T02:41:20.328Z",
     "/retirement-estimator": "2026-08-03T17:00:00+09:00",
-    "/": "2026-12-10T02:41:20.328Z",
-    "/rankings": "2026-12-10T02:41:20.328Z",
-    "/corporations": "2026-12-09T05:26:31.514Z",
+    "/": "2026-12-10T09:19:07.232Z",
+    "/rankings": "2026-12-10T09:19:07.232Z",
+    "/corporations": "2026-12-10T09:19:07.232Z",
     "/ministries/npa": "2026-12-10T02:41:20.328Z",
     "/ministries/mic": "2026-12-10T02:41:20.328Z",
     "/persons/person-976d95e664e0913e": "2026-10-30T00:43:07.837Z",
     "/persons/person-52ff2a4059e36a01": "2026-08-20T18:36:03+09:00",
-    "/persons": "2026-12-09T05:26:31.514Z",
-    "/organizations": "2026-12-09T05:26:31.514Z",
+    "/persons": "2026-12-10T09:19:07.232Z",
+    "/organizations": "2026-12-10T09:19:07.232Z",
     "/persons/person-b14a2349e05a9a96": "2026-07-28T22:11:43.541Z",
     "/corporations/corporation-422fcd4b721a97db": "2026-12-10T02:41:20.328Z",
     "/corporations/corporation-83ba7ab290ca473c": "2026-08-03T22:13:08.607Z",
@@ -1046,7 +1046,7 @@
     "/corporations/corporation-ca1db65afbe00471": "2026-12-10T02:41:20.328Z",
     "/corporations/corporation-e88c21ee3d488259": "2026-11-26T14:51:12.470Z",
     "/corporations/corporation-ee53c712837ecc68": "2026-12-10T02:41:20.328Z",
-    "/corporations/corporation-f06a05687b8da6de": "2026-12-10T02:41:20.328Z",
+    "/corporations/corporation-f06a05687b8da6de": "2026-12-10T09:19:07.232Z",
     "/corporations/corporation-f5cb58a1fa091f43": "2026-11-26T14:51:12.470Z",
     "/corporations/corporation-7e5d20d3e02c2dd1": "2026-11-26T14:51:12.470Z",
     "/corporations/corporation-da6a17d78c7fa163": "2026-11-26T14:51:12.470Z",
@@ -1368,6 +1368,7 @@
     "/corporations/corporation-ed9bb6fc87f2cfe5": "2026-12-10T02:41:20.328Z",
     "/corporations/corporation-c0c04a1a1c5aac07": "2026-12-10T02:41:20.328Z",
     "/corporations/corporation-135a1b46a1549dd5": "2026-12-10T02:41:20.328Z",
-    "/corporations/corporation-9a5f13b06911e809": "2026-12-10T02:41:20.328Z"
+    "/corporations/corporation-9a5f13b06911e809": "2026-12-10T02:41:20.328Z",
+    "/persons/person-95a38ecf18f2fd9b": "2026-12-10T09:19:07.232Z"
   }
 }

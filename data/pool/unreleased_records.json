@@ -5,7 +5,7 @@
   "inputCount": 1789,
   "productionDuplicateCount": 899,
   "poolDuplicateCount": 0,
-  "remainingCount": 889,
+  "remainingCount": 888,
   "sources": [
     {
       "id": "cabinet-office-106-25-1-r05-files4",
@@ -65,35 +65,6 @@
     }
   ],
   "records": [
-    {
-      "rawId": "b1b1ffaadc74dcedb4643b6c72bb2731cbca504800f19e89f35ba70de30399b6",
-      "dedupeKey": "71fbebf00dc85c2b3f99152e2d81a2e896569fc46ba739775550bcc4d7bc8da3",
-      "personName": "杵渕 賢二",
-      "originMinistry": "都道府県警察",
-      "titleAtRetirement": "千葉県警察本部総務部長",
-      "retirementDate": "2025-03-03",
-      "reemploymentDate": "2025-04-01",
-      "waitingDays": 29,
-      "corporationName": "成田国際空港株式会社",
-      "corporationType": "営利法人",
-      "newPosition": "嘱託",
-      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
-      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
-      "sourceId": "cabinet-office-r06-1-2-20250926",
-      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
-      "publishedDate": "2025-09-26",
-      "flags": {
-        "nextDay": false,
-        "within30Days": true
-      },
-      "status": "draft",
-      "approved": false,
-      "notes": [
-        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
-        "Corporation type was inferred from the corporation name."
-      ],
-      "fromMinistry": "都道府県警察"
-    },
     {
       "rawId": "2c35cd83b3822a9f50ddefba2e39e6e084d2961ae1715530a0b921fceaa78752",
       "dedupeKey": "0b627e0191bb80ae6300cd7f1e3c1eee0108acce3e76d8385215f3be0141a840",
