@@ -14080,5 +14080,25 @@
     "sources": [
       "cabinet-office-r06-1-2-20250926"
     ]
+  },
+  {
+    "person_slug": "person-4dc28b82c5e747e6",
+    "name": "齋藤 誠",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "千葉県警察本部地域部長",
+    "corporationSlug": "corporation-fc333ddcc16a7bc1",
+    "corporationName": "日本郵便株式会社",
+    "newPosition": "関東支社経営管理本部総務部企画役",
+    "retirementDate": "2025-03-03",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 29,
+    "tags": [
+      "都道府県警察",
+      "再就職情報",
+      "30日以内"
+    ],
+    "sources": [
+      "cabinet-office-r06-1-2-20250926"
+    ]
   }
 ]
