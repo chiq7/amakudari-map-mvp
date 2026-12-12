@@ -14100,5 +14100,25 @@
     "sources": [
       "cabinet-office-r06-1-2-20250926"
     ]
+  },
+  {
+    "person_slug": "person-f5ee820547b219c9",
+    "name": "高原 清久",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "千葉県柏警察署長",
+    "corporationSlug": "corporation-0c75c324a0bbca7d",
+    "corporationName": "セコム株式会社",
+    "newPosition": "東関東本部顧問",
+    "retirementDate": "2025-03-03",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 29,
+    "tags": [
+      "都道府県警察",
+      "再就職情報",
+      "30日以内"
+    ],
+    "sources": [
+      "cabinet-office-r06-1-2-20250926"
+    ]
   }
 ]
