@@ -4,15 +4,15 @@
     "/ministries/meti": "2026-12-10T02:41:20.328Z",
     "/data-policy": "2026-12-10T02:41:20.328Z",
     "/retirement-estimator": "2026-08-03T17:00:00+09:00",
-    "/": "2026-12-13T09:02:01.571Z",
-    "/rankings": "2026-12-13T09:02:01.571Z",
-    "/corporations": "2026-12-13T09:02:01.571Z",
+    "/": "2026-12-14T09:26:30.935Z",
+    "/rankings": "2026-12-14T09:26:30.935Z",
+    "/corporations": "2026-12-14T09:26:30.935Z",
     "/ministries/npa": "2026-12-10T02:41:20.328Z",
     "/ministries/mic": "2026-12-10T02:41:20.328Z",
     "/persons/person-976d95e664e0913e": "2026-10-30T00:43:07.837Z",
     "/persons/person-52ff2a4059e36a01": "2026-08-20T18:36:03+09:00",
-    "/persons": "2026-12-13T09:02:01.571Z",
-    "/organizations": "2026-12-13T09:02:01.571Z",
+    "/persons": "2026-12-14T09:26:30.935Z",
+    "/organizations": "2026-12-14T09:26:30.935Z",
     "/persons/person-b14a2349e05a9a96": "2026-07-28T22:11:43.541Z",
     "/corporations/corporation-422fcd4b721a97db": "2026-12-10T02:41:20.328Z",
     "/corporations/corporation-83ba7ab290ca473c": "2026-08-03T22:13:08.607Z",
@@ -1375,6 +1375,8 @@
     "/persons/person-f5ee820547b219c9": "2026-12-12T10:55:52.464Z",
     "/corporations/corporation-0c75c324a0bbca7d": "2026-12-12T10:55:52.464Z",
     "/persons/person-7b3f50d313824ba0": "2026-12-13T09:02:01.571Z",
-    "/corporations/corporation-aece16971b5ce21c": "2026-12-13T09:02:01.571Z"
+    "/corporations/corporation-aece16971b5ce21c": "2026-12-13T09:02:01.571Z",
+    "/persons/person-4ddca96e868a0ebe": "2026-12-14T09:26:30.935Z",
+    "/corporations/corporation-75d0edb86eb9a0d0": "2026-12-14T09:26:30.935Z"
   }
 }
