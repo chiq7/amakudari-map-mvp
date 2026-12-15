@@ -14160,5 +14160,25 @@
     "sources": [
       "cabinet-office-r06-1-2-20250926"
     ]
+  },
+  {
+    "person_slug": "person-da5672fd93b19945",
+    "name": "磯辺 芳文",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "福岡県小倉北警察署長",
+    "corporationSlug": "corporation-715c9adaa86d612b",
+    "corporationName": "株式会社JR博多シティ",
+    "newPosition": "社長付顧問",
+    "retirementDate": "2025-03-04",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 28,
+    "tags": [
+      "都道府県警察",
+      "再就職情報",
+      "30日以内"
+    ],
+    "sources": [
+      "cabinet-office-r06-1-2-20250926"
+    ]
   }
 ]

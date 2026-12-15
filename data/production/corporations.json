@@ -43682,6 +43682,31 @@
     "topics": []
   },
   {
+    "slug": "corporation-715c9adaa86d612b",
+    "name": "株式会社JR博多シティ",
+    "type": "営利法人",
+    "prefecture": "不明",
+    "ministry": {
+      "name": "都道府県警察",
+      "count": 1
+    },
+    "counts": {
+      "publicRecords": 1,
+      "nextDay": 0,
+      "within30Days": 1
+    },
+    "waitingDays": {
+      "average": 28
+    },
+    "relatedPersons": [
+      "person-da5672fd93b19945"
+    ],
+    "sources": [
+      "cabinet-office-r06-1-2-20250926"
+    ],
+    "topics": []
+  },
+  {
     "slug": "corporation-luup",
     "name": "株式会社Luup",
     "aliases": [

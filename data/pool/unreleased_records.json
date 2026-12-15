@@ -5,7 +5,7 @@
   "inputCount": 1789,
   "productionDuplicateCount": 899,
   "poolDuplicateCount": 0,
-  "remainingCount": 884,
+  "remainingCount": 883,
   "sources": [
     {
       "id": "cabinet-office-106-25-1-r05-files4",
@@ -65,35 +65,6 @@
     }
   ],
   "records": [
-    {
-      "rawId": "6be5741c3a3564f6e40f72d58aff513eb4a37ca4dc8a5c92f007626382bbdb12",
-      "dedupeKey": "79a2a19eec539a5b699b9ae564b330111d007985b88b9500750ddc8b7efda3e6",
-      "personName": "磯辺 芳文",
-      "originMinistry": "都道府県警察",
-      "titleAtRetirement": "福岡県小倉北警察署長",
-      "retirementDate": "2025-03-04",
-      "reemploymentDate": "2025-04-01",
-      "waitingDays": 28,
-      "corporationName": "株式会社JR博多シティ",
-      "corporationType": "営利法人",
-      "newPosition": "社長付顧問",
-      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
-      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
-      "sourceId": "cabinet-office-r06-1-2-20250926",
-      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
-      "publishedDate": "2025-09-26",
-      "flags": {
-        "nextDay": false,
-        "within30Days": true
-      },
-      "status": "draft",
-      "approved": false,
-      "notes": [
-        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
-        "Corporation type was inferred from the corporation name."
-      ],
-      "fromMinistry": "都道府県警察"
-    },
     {
       "rawId": "5c7bf0dfe8189f3373b21febb98f3ec98b0ddfef8f3be2ec006315ee3244654a",
       "dedupeKey": "e8ed72fbe67c949cf94ca31fd7fe6c9dcf1f25b7ad7d312055520433e738f49c",

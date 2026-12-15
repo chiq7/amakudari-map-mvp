@@ -1,9 +1,9 @@
 {
   "totals": {
-    "publicRecords": 901,
-    "corporations": 760,
+    "publicRecords": 902,
+    "corporations": 761,
     "nextDayCorporations": 116,
-    "within30DaysCorporations": 171
+    "within30DaysCorporations": 172
   },
   "rankings": {
     "publicRecords": [
@@ -3041,6 +3041,10 @@
       },
       {
         "corporationSlug": "corporation-75d0edb86eb9a0d0",
+        "value": 1
+      },
+      {
+        "corporationSlug": "corporation-715c9adaa86d612b",
         "value": 1
       }
     ],
@@ -6080,6 +6084,10 @@
       {
         "corporationSlug": "corporation-75d0edb86eb9a0d0",
         "value": 0
+      },
+      {
+        "corporationSlug": "corporation-715c9adaa86d612b",
+        "value": 0
       }
     ],
     "within30Days": [
@@ -6765,6 +6773,10 @@
       },
       {
         "corporationSlug": "corporation-75d0edb86eb9a0d0",
+        "value": 1
+      },
+      {
+        "corporationSlug": "corporation-715c9adaa86d612b",
         "value": 1
       },
       {
@@ -9688,6 +9700,10 @@
       {
         "corporationSlug": "corporation-399f4748f1e88f0f",
         "value": 26
+      },
+      {
+        "corporationSlug": "corporation-715c9adaa86d612b",
+        "value": 28
       },
       {
         "corporationSlug": "corporation-fc333ddcc16a7bc1",
