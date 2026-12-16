@@ -16577,19 +16577,21 @@
       "count": 2
     },
     "counts": {
-      "publicRecords": 2,
+      "publicRecords": 3,
       "nextDay": 0,
-      "within30Days": 0
+      "within30Days": 1
     },
     "waitingDays": {
-      "average": 85
+      "average": 66
     },
     "relatedPersons": [
       "person-329770138e3a87de",
-      "person-c8c4f3c1778702fd"
+      "person-c8c4f3c1778702fd",
+      "person-dae0d7ee230ac30f"
     ],
     "sources": [
       "cabinet-office-r06-3-1-20250926",
+      "cabinet-office-r06-1-2-20250926",
       "corporation-info-2010005004175"
     ],
     "topics": [],
