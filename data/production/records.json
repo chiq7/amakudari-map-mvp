@@ -14462,5 +14462,21 @@
     "waitingDays": 28,
     "sourceId": "cabinet-office-r06-1-2-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "573d2f368b62aeeafe0d1fa81475cf2b3369881e255ce50de3e5a6937119992a",
+    "dedupeKey": "db38d1c62d33b0c2215d86afd625e1e50f8b591cdb71a7ad33c0b99d0b6238bb",
+    "personSlug": "person-6648604bdd747f66",
+    "name": "南島 彰夫",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "福岡県警察本部生活安全部長",
+    "corporationSlug": "corporation-176cdae4f82cd17c",
+    "corporationName": "株式会社たいよう共済",
+    "newPosition": "福岡支店長",
+    "retirementDate": "2025-03-04",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 28,
+    "sourceId": "cabinet-office-r06-1-2-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]
