@@ -68,6 +68,12 @@ export default function RootLayout({
       <head>
         {/* 動きの前提。スクリプトが動かない環境では区画を隠さない */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        {/* AdSense の自動広告。置く場所と量は AdSense の管理画面で決める */}
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT_ID}`}
+          crossOrigin="anonymous"
+        />
       </head>
       <body className="flex min-h-screen flex-col overflow-x-hidden bg-background text-on-background antialiased">
         <AnalyticsListener />
