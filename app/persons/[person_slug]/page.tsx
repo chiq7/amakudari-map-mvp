@@ -9,6 +9,7 @@ import OnizukaReemployment, { onizukaSlug } from "@/components/OnizukaReemployme
 import ShareButton from "@/components/ShareButton";
 import { getCorporationEditorialContext } from "@/lib/corporation-contexts";
 import { getCorporation, getPerson, persons, records, sources } from "@/lib/static-content";
+import AdSlot from "@/components/AdSlot";
 
 export function generateStaticParams() {
   return persons.map((person) => ({ person_slug: person.slug }));
@@ -144,6 +145,8 @@ export default async function PersonDetailPage(props: { params: Promise<{ person
         corporation={corporation}
         connection={`${person.name}氏が${person.ministry}の「${person.formerPosition}」から、${person.newPosition}として${corporation.name}へ再就職した記録が公表されています。`}
       />
+
+      <AdSlot />
 
       <section>
         <h2 className="mb-2 text-sm font-bold text-on-surface-variant">関連タグ</h2>

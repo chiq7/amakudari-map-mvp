@@ -9,6 +9,7 @@ import { SITE_OPERATOR } from "@/lib/site-contact";
 import { getNewsArticle, newsArticles } from "@/lib/news";
 import { records } from "@/lib/static-content";
 import { buttonLink } from "@/lib/ui-classes";
+import AdSlot from "@/components/AdSlot";
 const metiRecords = records.filter((record) => record.fromMinistry === "経済産業省");
 
 export function generateStaticParams() {
@@ -151,6 +152,8 @@ export default async function NewsArticlePage(props: { params: Promise<{ slug: s
       </header>
 
       {article.readingGuideHeading ? readingGuideSection : null}
+
+      <AdSlot />
 
       <section className="rounded-lg border border-outline-variant bg-surface-container-low p-5">
         <h2 className="text-xl font-bold text-primary">この記事で確認できた事実</h2>

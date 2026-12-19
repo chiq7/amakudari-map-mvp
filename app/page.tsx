@@ -15,6 +15,7 @@ import { ArrowRightIcon } from "@/components/icons";
 import { getMinistryPath, ministryPages } from "@/lib/ministry-pages";
 import { splitSpendingByOrigin } from "@/lib/public-spending";
 import { buttonLink } from "@/lib/ui-classes";
+import AdSlot from "@/components/AdSlot";
 
 const homeTitle = "天下りはなぜ悪い？｜財務省・警察庁など省庁別の天下り先一覧";
 export const metadata = {
@@ -197,6 +198,8 @@ export default function Home() {
           内閣官房などが公表した再就職の記録を、人・法人・省庁のページにつなげています。
         </p>
       </section>
+
+      <AdSlot />
 
       {/* 省庁の棒 と 解説 */}
       <section className="grid gap-10 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-12">

@@ -7,6 +7,7 @@ import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { SHARE_IMAGE } from "@/lib/seo";
 import "./globals.css";
+import AdSlot from "@/components/AdSlot";
 
 const title = "天下りマップ";
 const description =
@@ -81,6 +82,7 @@ export default function RootLayout({
         <main className="mx-auto w-full max-w-[1280px] flex-grow px-4 py-8 md:px-8 md:py-12">
           {children}
         </main>
+        <AdSlot className="mx-auto w-full max-w-[1280px] px-4 pb-8 md:px-8" />
         <SiteFooter />
         {isVercel ? <Analytics /> : null}
         {isVercel ? <SpeedInsights /> : null}

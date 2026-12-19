@@ -1,5 +1,6 @@
 import { formatCurrency, formatDate } from "@/lib/display-text";
 import Link from "next/link";
+import AdSlot from "@/components/AdSlot";
 import type { Metadata } from "next";
 import type { Corporation, GbizInfoCollection, PublicSpendingMinistry, ReemploymentRecord } from "@/lib/types";
 import {
@@ -586,6 +587,8 @@ export default async function CorporationDetailPage(props: { params: Promise<{ s
         <ul className="mt-3 grid gap-2 md:grid-cols-2">{relatedArticles.map((article) => <li key={article.slug}><Link href={`/news/${article.slug}`} className="block h-full rounded-lg border border-outline-variant bg-white px-4 py-3 text-sm font-bold leading-6 text-primary transition hover:border-secondary hover:text-secondary">{article.title}</Link></li>)}</ul>
       </section> : null}
 
+      <AdSlot />
+
       {(corporation.basicInfo || corporation.gbizInfo) && (
         <section className="rounded-lg border border-outline-variant bg-surface-container-lowest p-4">
           <h2 className="text-xl font-bold text-primary">法人概要</h2>
@@ -809,6 +812,8 @@ export default async function CorporationDetailPage(props: { params: Promise<{ s
           </div>
         </section>
       )}
+
+      <AdSlot />
 
       <section className="rounded-lg border border-outline-variant bg-surface-container-lowest p-4">
         <h2 className="mb-3 text-2xl font-bold text-primary">関連情報</h2>

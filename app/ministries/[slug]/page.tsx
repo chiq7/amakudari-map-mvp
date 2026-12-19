@@ -11,6 +11,7 @@ import { spendingFromMinistry } from "@/lib/public-spending";
 import { ministryPages } from "@/lib/ministry-pages";
 import { newsArticles } from "@/lib/news";
 import { buttonLink } from "@/lib/ui-classes";
+import AdSlot from "@/components/AdSlot";
 
 const INITIAL_CORPORATIONS = 24;
 
@@ -191,6 +192,8 @@ export default async function MinistryPage(props: PageProps) {
           </div>
         </section>
       ) : null}
+
+      <AdSlot />
 
       <section>
         <div className="flex flex-wrap items-end justify-between gap-3">
