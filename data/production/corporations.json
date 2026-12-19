@@ -43590,18 +43590,19 @@
     "prefecture": "不明",
     "ministry": {
       "name": "都道府県警察",
-      "count": 1
+      "count": 2
     },
     "counts": {
-      "publicRecords": 1,
+      "publicRecords": 2,
       "nextDay": 0,
-      "within30Days": 1
+      "within30Days": 2
     },
     "waitingDays": {
       "average": 29
     },
     "relatedPersons": [
-      "person-4dc28b82c5e747e6"
+      "person-4dc28b82c5e747e6",
+      "person-f979109f138b0466"
     ],
     "sources": [
       "cabinet-office-r06-1-2-20250926"
