@@ -87,3 +87,8 @@ textarea {
     text-wrap: pretty;
   }
 }
+
+/* 広告が付かなかった枠は畳んで、白い空きを残さない */
+ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}
