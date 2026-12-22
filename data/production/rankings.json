@@ -1,6 +1,6 @@
 {
   "totals": {
-    "publicRecords": 908,
+    "publicRecords": 909,
     "corporations": 765,
     "nextDayCorporations": 116,
     "within30DaysCorporations": 177
@@ -413,6 +413,10 @@
       },
       {
         "corporationSlug": "corporation-fc333ddcc16a7bc1",
+        "value": 2
+      },
+      {
+        "corporationSlug": "corporation-176cdae4f82cd17c",
         "value": 2
       },
       {
@@ -3049,10 +3053,6 @@
       },
       {
         "corporationSlug": "corporation-53edebc4db2d4f63",
-        "value": 1
-      },
-      {
-        "corporationSlug": "corporation-176cdae4f82cd17c",
         "value": 1
       },
       {
@@ -6180,6 +6180,10 @@
         "value": 2
       },
       {
+        "corporationSlug": "corporation-176cdae4f82cd17c",
+        "value": 2
+      },
+      {
         "corporationSlug": "corporation-e03e9788f561e8dc",
         "value": 1
       },
@@ -6817,10 +6821,6 @@
       },
       {
         "corporationSlug": "corporation-53edebc4db2d4f63",
-        "value": 1
-      },
-      {
-        "corporationSlug": "corporation-176cdae4f82cd17c",
         "value": 1
       },
       {
@@ -9750,15 +9750,15 @@
         "value": 26
       },
       {
+        "corporationSlug": "corporation-176cdae4f82cd17c",
+        "value": 27
+      },
+      {
         "corporationSlug": "corporation-715c9adaa86d612b",
         "value": 28
       },
       {
         "corporationSlug": "corporation-53edebc4db2d4f63",
-        "value": 28
-      },
-      {
-        "corporationSlug": "corporation-176cdae4f82cd17c",
         "value": 28
       },
       {

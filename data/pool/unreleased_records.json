@@ -5,7 +5,7 @@
   "inputCount": 1789,
   "productionDuplicateCount": 899,
   "poolDuplicateCount": 0,
-  "remainingCount": 877,
+  "remainingCount": 876,
   "sources": [
     {
       "id": "cabinet-office-106-25-1-r05-files4",
@@ -65,35 +65,6 @@
     }
   ],
   "records": [
-    {
-      "rawId": "0614dc73ddb118accec8b42f96c037a655c21a15f34e72b4bd5040c6dfdbf585",
-      "dedupeKey": "c782494ae0fd4f6a2a5ff09f960c75661e1a2c7ec03f46c3d4ad39b861994e79",
-      "personName": "佐藤 雅宏",
-      "originMinistry": "都道府県警察",
-      "titleAtRetirement": "秋田県秋田中央警察署長",
-      "retirementDate": "2025-03-07",
-      "reemploymentDate": "2025-04-01",
-      "waitingDays": 25,
-      "corporationName": "株式会社たいよう共済",
-      "corporationType": "営利法人",
-      "newPosition": "秋田支店支店長",
-      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
-      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
-      "sourceId": "cabinet-office-r06-1-2-20250926",
-      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
-      "publishedDate": "2025-09-26",
-      "flags": {
-        "nextDay": false,
-        "within30Days": true
-      },
-      "status": "draft",
-      "approved": false,
-      "notes": [
-        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
-        "Corporation type was inferred from the corporation name."
-      ],
-      "fromMinistry": "都道府県警察"
-    },
     {
       "rawId": "0a06066e47055d81ed84d364635b2d4d3e8ddffc2f4277015dc2c1adea5ca2db",
       "dedupeKey": "92e76266bd87f85fb0cf5caaf49e213d15c9e2224a3e88d3af7ff6e5933217c9",
