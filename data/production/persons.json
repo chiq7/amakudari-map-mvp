@@ -14320,5 +14320,25 @@
     "sources": [
       "cabinet-office-r06-1-2-20250926"
     ]
+  },
+  {
+    "person_slug": "person-7739b25cf97cbc98",
+    "name": "町井 浩一",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "秋田県警察本部刑事部長",
+    "corporationSlug": "corporation-ce04d4c6ad1d0adf",
+    "corporationName": "公益財団法人日本防災通信協会",
+    "newPosition": "秋田支部支部長",
+    "retirementDate": "2025-03-07",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 25,
+    "tags": [
+      "都道府県警察",
+      "再就職情報",
+      "30日以内"
+    ],
+    "sources": [
+      "cabinet-office-r06-1-2-20250926"
+    ]
   }
 ]

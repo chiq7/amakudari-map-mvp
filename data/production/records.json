@@ -14542,5 +14542,21 @@
     "waitingDays": 25,
     "sourceId": "cabinet-office-r06-1-2-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "0a06066e47055d81ed84d364635b2d4d3e8ddffc2f4277015dc2c1adea5ca2db",
+    "dedupeKey": "92e76266bd87f85fb0cf5caaf49e213d15c9e2224a3e88d3af7ff6e5933217c9",
+    "personSlug": "person-7739b25cf97cbc98",
+    "name": "町井 浩一",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "秋田県警察本部刑事部長",
+    "corporationSlug": "corporation-ce04d4c6ad1d0adf",
+    "corporationName": "公益財団法人日本防災通信協会",
+    "newPosition": "秋田支部支部長",
+    "retirementDate": "2025-03-07",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 25,
+    "sourceId": "cabinet-office-r06-1-2-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]
