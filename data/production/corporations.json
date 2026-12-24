@@ -43741,19 +43741,20 @@
     "prefecture": "不明",
     "ministry": {
       "name": "都道府県警察",
-      "count": 2
+      "count": 3
     },
     "counts": {
-      "publicRecords": 2,
+      "publicRecords": 3,
       "nextDay": 0,
-      "within30Days": 2
+      "within30Days": 3
     },
     "waitingDays": {
-      "average": 27
+      "average": 25
     },
     "relatedPersons": [
       "person-6648604bdd747f66",
-      "person-3354b2a19bce8118"
+      "person-3354b2a19bce8118",
+      "person-3e2291b3c3141e1a"
     ],
     "sources": [
       "cabinet-office-r06-1-2-20250926"

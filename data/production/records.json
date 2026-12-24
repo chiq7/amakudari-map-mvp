@@ -14558,5 +14558,21 @@
     "waitingDays": 25,
     "sourceId": "cabinet-office-r06-1-2-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "93e53c76f035f00aa4b15943fb634990d5838e1b2f56e061804ad037f1c63dca",
+    "dedupeKey": "1cff8b58f0e7d53c9ae586a5d3b1ccd3533d4c083f21e64b65221f77ae47b4fa",
+    "personSlug": "person-3e2291b3c3141e1a",
+    "name": "河合 潤一郎",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "香川県警察本部刑事部長",
+    "corporationSlug": "corporation-176cdae4f82cd17c",
+    "corporationName": "株式会社たいよう共済",
+    "newPosition": "香川支店長",
+    "retirementDate": "2025-03-11",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 21,
+    "sourceId": "cabinet-office-r06-1-2-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]
