@@ -5,7 +5,7 @@
   "inputCount": 1789,
   "productionDuplicateCount": 899,
   "poolDuplicateCount": 0,
-  "remainingCount": 874,
+  "remainingCount": 873,
   "sources": [
     {
       "id": "cabinet-office-106-25-1-r05-files4",
@@ -65,35 +65,6 @@
     }
   ],
   "records": [
-    {
-      "rawId": "3791dc343177027fa315f44622cef89eb1eaea426ca058a898536e1fba09b7e4",
-      "dedupeKey": "0a0800a19b4b66a12043302f95698a537139b9045a29d74ea27a9ef3ea708c5c",
-      "personName": "荻野 英俊",
-      "originMinistry": "都道府県警察",
-      "titleAtRetirement": "岡山県警察本部刑事部長",
-      "retirementDate": "2025-03-13",
-      "reemploymentDate": "2025-04-01",
-      "waitingDays": 19,
-      "corporationName": "西日本旅客鉄道株式会社",
-      "corporationType": "営利法人",
-      "newPosition": "岡山支社調査役",
-      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
-      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
-      "sourceId": "cabinet-office-r06-1-2-20250926",
-      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
-      "publishedDate": "2025-09-26",
-      "flags": {
-        "nextDay": false,
-        "within30Days": true
-      },
-      "status": "draft",
-      "approved": false,
-      "notes": [
-        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
-        "Corporation type was inferred from the corporation name."
-      ],
-      "fromMinistry": "都道府県警察"
-    },
     {
       "rawId": "248263d0546c7a253064684344f10e16e9aaa6608eb2bcc6cad38a35000ef3ee",
       "dedupeKey": "ae57ad9b141fa0645125e8aece0ce4147fef65d9b63b6b85a1369eab5b26440c",

@@ -14574,5 +14574,21 @@
     "waitingDays": 21,
     "sourceId": "cabinet-office-r06-1-2-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "3791dc343177027fa315f44622cef89eb1eaea426ca058a898536e1fba09b7e4",
+    "dedupeKey": "0a0800a19b4b66a12043302f95698a537139b9045a29d74ea27a9ef3ea708c5c",
+    "personSlug": "person-da2fdcf9da0079bf",
+    "name": "荻野 英俊",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "岡山県警察本部刑事部長",
+    "corporationSlug": "corporation-de025ae3ad29c312",
+    "corporationName": "西日本旅客鉄道株式会社",
+    "newPosition": "岡山支社調査役",
+    "retirementDate": "2025-03-13",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 19,
+    "sourceId": "cabinet-office-r06-1-2-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]
