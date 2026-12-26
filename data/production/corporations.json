@@ -43862,6 +43862,31 @@
     "topics": []
   },
   {
+    "slug": "corporation-bd80c4291779923e",
+    "name": "おかやま信用金庫",
+    "type": "未分類",
+    "prefecture": "不明",
+    "ministry": {
+      "name": "都道府県警察",
+      "count": 1
+    },
+    "counts": {
+      "publicRecords": 1,
+      "nextDay": 0,
+      "within30Days": 1
+    },
+    "waitingDays": {
+      "average": 19
+    },
+    "relatedPersons": [
+      "person-ccce5bd5cd9c37a0"
+    ],
+    "sources": [
+      "cabinet-office-r06-1-2-20250926"
+    ],
+    "topics": []
+  },
+  {
     "slug": "corporation-luup",
     "name": "株式会社Luup",
     "aliases": [
