@@ -5,7 +5,7 @@
   "inputCount": 1789,
   "productionDuplicateCount": 899,
   "poolDuplicateCount": 0,
-  "remainingCount": 872,
+  "remainingCount": 871,
   "sources": [
     {
       "id": "cabinet-office-106-25-1-r05-files4",
@@ -65,35 +65,6 @@
     }
   ],
   "records": [
-    {
-      "rawId": "b4ce628c7510739c17ecdcf36c93fc341f48855e22df92706b144d90718e928d",
-      "dedupeKey": "e58e3952de55418f8bc86b0ac8163e7d5a72c2643301ee853db7745fdbfde629",
-      "personName": "山根 勇",
-      "originMinistry": "都道府県警察",
-      "titleAtRetirement": "岡山県岡山中央警察署長",
-      "retirementDate": "2025-03-13",
-      "reemploymentDate": "2025-04-01",
-      "waitingDays": 19,
-      "corporationName": "株式会社中国銀行",
-      "corporationType": "営利法人",
-      "newPosition": "お客さま相談センター参事役",
-      "sourceTitle": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
-      "sourceName": "国家公務員の再就職状況（令和6年度分）・在職中の届出（特定地方警務官）",
-      "sourceId": "cabinet-office-r06-1-2-20250926",
-      "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html",
-      "publishedDate": "2025-09-26",
-      "flags": {
-        "nextDay": false,
-        "within30Days": true
-      },
-      "status": "draft",
-      "approved": false,
-      "notes": [
-        "Origin ministry was set from the sheet type (特定地方警務官 = 都道府県警察).",
-        "Corporation type was inferred from the corporation name."
-      ],
-      "fromMinistry": "都道府県警察"
-    },
     {
       "rawId": "ffbc5d87484dc433b8c38d2e675618aea41805ffb2b005b5919d30d0925e4d57",
       "dedupeKey": "f443470b369ea0f5637815dc87db9f9f3b97cc75ee4c5b26dd9717eb7c181318",
