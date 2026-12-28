@@ -14622,5 +14622,21 @@
     "waitingDays": 19,
     "sourceId": "cabinet-office-r06-1-2-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "ffbc5d87484dc433b8c38d2e675618aea41805ffb2b005b5919d30d0925e4d57",
+    "dedupeKey": "f443470b369ea0f5637815dc87db9f9f3b97cc75ee4c5b26dd9717eb7c181318",
+    "personSlug": "person-fbbd895df3ec290f",
+    "name": "佐藤 雅人",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "栃木県警察本部生活安全部長",
+    "corporationSlug": "corporation-9ee19ccae765cdd5",
+    "corporationName": "東日本電信電話株式会社",
+    "newPosition": "埼玉事業部栃木支店調査役",
+    "retirementDate": "2025-03-14",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 18,
+    "sourceId": "cabinet-office-r06-1-2-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]
