@@ -14460,5 +14460,25 @@
     "sources": [
       "cabinet-office-r06-1-2-20250926"
     ]
+  },
+  {
+    "person_slug": "person-99a2cfd97070a87d",
+    "name": "阿部 吉晴",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "新潟県警察本部刑事部長",
+    "corporationSlug": "corporation-c7272e75ab2bb662",
+    "corporationName": "あいおいニッセイ同和損害保険株式会社",
+    "newPosition": "新潟支店顧問",
+    "retirementDate": "2025-03-17",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 15,
+    "tags": [
+      "都道府県警察",
+      "再就職情報",
+      "30日以内"
+    ],
+    "sources": [
+      "cabinet-office-r06-1-2-20250926"
+    ]
   }
 ]
