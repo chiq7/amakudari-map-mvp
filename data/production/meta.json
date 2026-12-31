@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "sourceDescription": "内閣官房の国家公務員再就職状況公表Excelから生成したproduction候補",
-  "productionRecordCount": 917,
-  "corporationCount": 772,
-  "personCount": 751,
+  "productionRecordCount": 918,
+  "corporationCount": 773,
+  "personCount": 752,
   "rankingCount": 4,
   "note": "公表資料から生成。元府省庁と法人種別の一部は名称から推定。"
 }

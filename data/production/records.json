@@ -14670,5 +14670,21 @@
     "waitingDays": 15,
     "sourceId": "cabinet-office-r06-1-2-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "7f57c6d3011cfe51d4d76d65e2ce00ee72024aa80007ca21029c7c3259bf3f90",
+    "dedupeKey": "c55962d401013bc809bcf4da8aad409f676beecccdcce78f27235dea94c3d423",
+    "personSlug": "person-10e1b3c708f47e51",
+    "name": "石坂 達雄",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "長野県警察本部警備部長",
+    "corporationSlug": "corporation-5274ae8d07b15279",
+    "corporationName": "長野県信用組合",
+    "newPosition": "上席調査役",
+    "retirementDate": "2025-03-17",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 15,
+    "sourceId": "cabinet-office-r06-1-2-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]
