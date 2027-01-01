@@ -43818,18 +43818,19 @@
     "prefecture": "不明",
     "ministry": {
       "name": "都道府県警察",
-      "count": 1
+      "count": 2
     },
     "counts": {
-      "publicRecords": 1,
+      "publicRecords": 2,
       "nextDay": 0,
-      "within30Days": 1
+      "within30Days": 2
     },
     "waitingDays": {
-      "average": 25
+      "average": 20
     },
     "relatedPersons": [
-      "person-7739b25cf97cbc98"
+      "person-7739b25cf97cbc98",
+      "person-c27198cc9e3ca46e"
     ],
     "sources": [
       "cabinet-office-r06-1-2-20250926"
