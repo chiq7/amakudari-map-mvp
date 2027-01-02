@@ -14702,5 +14702,21 @@
     "waitingDays": 15,
     "sourceId": "cabinet-office-r06-1-2-20250926",
     "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
+  },
+  {
+    "rawId": "73a98aa448a539f4636b4373ac7be8a95bad50f82f016c79d3760102873c0c9d",
+    "dedupeKey": "0cce6a7181f06e7fddb6b38aac545fb3a9ca236f8a44824bc7031a0f7abac249",
+    "personSlug": "person-c59ff2c8cfdd3863",
+    "name": "内田 義朗",
+    "fromMinistry": "都道府県警察",
+    "previousPosition": "熊本県警察本部交通部長",
+    "corporationSlug": "corporation-e630914476899535",
+    "corporationName": "株式会社えがお",
+    "newPosition": "顧問",
+    "retirementDate": "2025-03-17",
+    "reemploymentDate": "2025-04-01",
+    "waitingDays": 15,
+    "sourceId": "cabinet-office-r06-1-2-20250926",
+    "sourceUrl": "https://www.cas.go.jp/jp/gaiyou/jimu/jinjikyoku/106-25-2/r07/kouhyou_0926.html"
   }
 ]
